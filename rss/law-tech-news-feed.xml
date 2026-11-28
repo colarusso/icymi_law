@@ -5,8 +5,16 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 28 Nov 2026 14:55:47 -0500</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 15:55:53 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>NY’s Highest Court Says Social Media Services Aren’t Liable for Buffalo Shooting</title>
+      <link>https://blog.ericgoldman.org/archives/2026/11/nys-highest-court-says-social-media-services-arent-liable-for-buffalo-shooting.htm</link>
+      <guid isPermaLink="true">https://blog.ericgoldman.org/archives/2026/11/nys-highest-court-says-social-media-services-arent-liable-for-buffalo-shooting.htm</guid>
+      <description>[Note: I&amp;amp;#8217;m imminently embarking on a four-stop, 2.5-week-long European trip (Prague, Krakow, Copenhagen, &amp;amp;#38; Lisbon), so the blog likely will be quiet through mid-December.] I previously summarized these cases: You may recall the 2022 Buffalo mass-shooting, which was committed by... The post NY&amp;amp;#8217;s Highest Court Says Social Media Services Aren&amp;amp;#8217;t Liable for Buffalo Shooting appeared first on Technology &amp;amp;amp; Marketing Law Blog.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://blog.ericgoldman.org/feed&lt;/small&gt;</description>
+      <pubDate>Sat, 28 Nov 2026 19:32:26 +0000</pubDate>
+      <source url="https://blog.ericgoldman.org">blog.ericgoldman.org</source>
+    </item>
     <item>
       <title>OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’</title>
       <link>https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/</link>
@@ -4376,14 +4384,6 @@
       <media:content url="https://substackcdn.com/image/fetch/$s_!wAVc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F72ebc127-a405-42e0-8086-f5db8d444a0f_2912x1632.png" medium="image" type="image/png" />
       <enclosure url="https://substackcdn.com/image/fetch/$s_!wAVc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F72ebc127-a405-42e0-8086-f5db8d444a0f_2912x1632.png" type="image/png" length="0" />
       <source url="https://www.oneusefulthing.org">www.oneusefulthing.org</source>
-    </item>
-    <item>
-      <title>Womble Bond Dickinson Launches ‘AI Labs’</title>
-      <link>https://www.artificiallawyer.com/2026/10/20/womble-bond-dickinson-launches-ai-labs/</link>
-      <guid isPermaLink="true">https://www.artificiallawyer.com/2026/10/20/womble-bond-dickinson-launches-ai-labs/</guid>
-      <description>Transatlantic law firm Womble Bond Dickinson has launched ‘Womble AI Labs&amp;amp;#8217;, which will build AI solutions for the firm and its clients. It is led ...&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.artificiallawyer.com/feed/&lt;/small&gt;</description>
-      <pubDate>Tue, 20 Oct 2026 15:04:13 +0000</pubDate>
-      <source url="https://www.artificiallawyer.com">www.artificiallawyer.com</source>
     </item>
   </channel>
 </rss>
