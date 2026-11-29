@@ -5,8 +5,18 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 28 Nov 2026 19:55:45 -0500</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 20:55:47 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Trump’s crypto company scrambles to save a loan backed by its own token</title>
+      <link>https://www.citationneeded.news/world-liberty-dolomite-loan/</link>
+      <guid isPermaLink="true">https://www.citationneeded.news/world-liberty-dolomite-loan/</guid>
+      <description>To save a loan backed by its own token, World Liberty sold its ETH at a loss and borrowed its own stablecoin — raising questions about how much money it actually has.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.citationneeded.news/rss/&lt;/small&gt;</description>
+      <pubDate>Sun, 29 Nov 2026 01:34:00 +0000</pubDate>
+      <media:content url="https://www.citationneeded.news/content/images/2026/11/wlfi-crash.jpg" medium="image" type="image/jpeg" />
+      <enclosure url="https://www.citationneeded.news/content/images/2026/11/wlfi-crash.jpg" type="image/jpeg" length="0" />
+      <source url="https://www.citationneeded.news">www.citationneeded.news</source>
+    </item>
     <item>
       <title>NY’s Highest Court Says Social Media Services Aren’t Liable for Buffalo Shooting</title>
       <link>https://blog.ericgoldman.org/archives/2026/11/nys-highest-court-says-social-media-services-arent-liable-for-buffalo-shooting.htm</link>
@@ -4374,16 +4384,6 @@
       <description>RelFest asked the key question -- who is doing the innovating. The post AI Innovation On Trial appeared first on Above the Law.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://abovethelaw.com/feed/&lt;/small&gt;</description>
       <pubDate>Tue, 20 Oct 2026 17:01:00 +0000</pubDate>
       <source url="https://abovethelaw.com">abovethelaw.com</source>
-    </item>
-    <item>
-      <title>30 Months on the Exponential (in Charts)</title>
-      <link>https://www.oneusefulthing.org/p/30-months-on-the-exponential-in-charts</link>
-      <guid isPermaLink="true">https://www.oneusefulthing.org/p/30-months-on-the-exponential-in-charts</guid>
-      <description>My new book is out today... what happened since the last one&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.oneusefulthing.org/feed&lt;/small&gt;</description>
-      <pubDate>Tue, 20 Oct 2026 15:57:59 +0000</pubDate>
-      <media:content url="https://substackcdn.com/image/fetch/$s_!wAVc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F72ebc127-a405-42e0-8086-f5db8d444a0f_2912x1632.png" medium="image" type="image/png" />
-      <enclosure url="https://substackcdn.com/image/fetch/$s_!wAVc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F72ebc127-a405-42e0-8086-f5db8d444a0f_2912x1632.png" type="image/png" length="0" />
-      <source url="https://www.oneusefulthing.org">www.oneusefulthing.org</source>
     </item>
   </channel>
 </rss>
