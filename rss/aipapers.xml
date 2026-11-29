@@ -5,8 +5,54 @@
     <link>https://icymilaw.org/#aipapers</link>
     <description>Popular AI paper-like links shared recently on Bluesky.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 28 Nov 2026 05:08:38 -0500</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 05:07:40 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/aipapers.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Why is AI-generated language so hard to understand?</title>
+      <link>https://arxiv.org/html/2610.29162v1</link>
+      <guid isPermaLink="true">https://arxiv.org/html/2610.29162v1</guid>
+      <description>&lt;br&gt;&lt;br&gt;&lt;small&gt; 🔥🔥🔥🔥 · reposts: 2 · likes: 19&lt;/small&gt;</description>
+      <pubDate>Sun, 29 Nov 2026 05:07:40 -0500</pubDate>
+      <source url="https://arxiv.org">arxiv.org</source>
+    </item>
+    <item>
+      <title>TWICE: Toward a digital twin of ICU patients with a generative event model for forecasting trajectories and simulating treatment response</title>
+      <link>https://arxiv.org/abs/2611.27028</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.27028</guid>
+      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreifjufb4zfjjk5y42wd3n5y7rltnzxp77q2svenkwj4znwc7yvv25m" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;ArXiv link for TWICE: Toward a digital twin of ICU patients with a generative event model for forecasting trajectories and simulating treatment response&lt;br&gt;&lt;br&gt;&lt;small&gt;reposts: 1 · likes: 2&lt;/small&gt;</description>
+      <pubDate>Sun, 29 Nov 2026 05:07:40 -0500</pubDate>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreifjufb4zfjjk5y42wd3n5y7rltnzxp77q2svenkwj4znwc7yvv25m" medium="image" type="image/jpeg" />
+      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreifjufb4zfjjk5y42wd3n5y7rltnzxp77q2svenkwj4znwc7yvv25m" type="image/jpeg" length="0" />
+      <source url="https://arxiv.org">arxiv.org</source>
+    </item>
+    <item>
+      <title>Familiar Words, Unfamiliar MindsConventionalization without Calibrationin the Vocabulary of Mind</title>
+      <link>https://arxiv.org/html/2611.34179v1</link>
+      <guid isPermaLink="true">https://arxiv.org/html/2611.34179v1</guid>
+      <description>&lt;br&gt;&lt;br&gt;&lt;small&gt;reposts: 1 · likes: 1&lt;/small&gt;</description>
+      <pubDate>Sun, 29 Nov 2026 05:07:40 -0500</pubDate>
+      <source url="https://arxiv.org">arxiv.org</source>
+    </item>
+    <item>
+      <title>CAPTA: Identifying LLMs Behind AI Agents</title>
+      <link>https://arxiv.org/abs/2611.32686</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.32686</guid>
+      <description>&lt;p&gt;&lt;img src="/static/browse/0.3.4/images/arxiv-logo-fb.png" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;br&gt;&lt;br&gt;&lt;small&gt;reposts: 0 · likes: 2&lt;/small&gt;</description>
+      <pubDate>Sun, 29 Nov 2026 05:07:40 -0500</pubDate>
+      <media:content url="/static/browse/0.3.4/images/arxiv-logo-fb.png" medium="image" type="image/png" />
+      <enclosure url="/static/browse/0.3.4/images/arxiv-logo-fb.png" type="image/png" length="0" />
+      <source url="https://arxiv.org">arxiv.org</source>
+    </item>
+    <item>
+      <title>Understanding Double Descent through Universal Compression</title>
+      <link>https://arxiv.org/abs/2611.33759</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.33759</guid>
+      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreifxxdneo32utydi65tkglmt6xcs24yilv3a2xmyg7lmlrgnbc7o4y" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;ArXiv link for Understanding Double Descent through Universal Compression&lt;br&gt;&lt;br&gt;&lt;small&gt;reposts: 0 · likes: 2&lt;/small&gt;</description>
+      <pubDate>Sun, 29 Nov 2026 05:07:40 -0500</pubDate>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreifxxdneo32utydi65tkglmt6xcs24yilv3a2xmyg7lmlrgnbc7o4y" medium="image" type="image/jpeg" />
+      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreifxxdneo32utydi65tkglmt6xcs24yilv3a2xmyg7lmlrgnbc7o4y" type="image/jpeg" length="0" />
+      <source url="https://arxiv.org">arxiv.org</source>
+    </item>
     <item>
       <title>An algebraic quantization of gravity from the null cone</title>
       <link>https://arxiv.org/abs/2611.34924</link>
@@ -440,52 +486,6 @@
       <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreidaozhvbbgmvzpnh46xpmj5i3fytwtpnvdfoo6v57v4kbpel2ybga" medium="image" type="image/jpeg" />
       <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreidaozhvbbgmvzpnh46xpmj5i3fytwtpnvdfoo6v57v4kbpel2ybga" type="image/jpeg" length="0" />
       <source url="https://arxiv.org">arxiv.org</source>
-    </item>
-    <item>
-      <title>Where LLM Agents Get Stuck Debugging Databases: Access More Than Reasoning</title>
-      <link>https://arxiv.org/abs/2611.17304v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.17304v1</guid>
-      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:4p7hc6uwbumw2tqamaatnt2y/bafkreiapz5z6w7rof5ezh3sknbwedliyjzquig77hf3z7cyebio6bx35e4" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;Large language model (LLM) coding agents are increasingly asked not only to write code but to debug running systems from live runtime data. We report a field observation of one such agent (Claude Code) as it diagnosed eight database incidents in a production message-dispatch engine. In every incident whose root cause depended on runtime concurrency, the agent announced a cause, shipped a fix, and later walked it back, and each wrong guess cost a deploy-and-observe cycle. Mapping each incident to what the agent lacked, we find that access to production state was the most pervasive bottleneck. The missing access included live lock views, untruncated deadlock reports, read-only execution, and an explicit environment context. An access gap was present in all five concurrency-dependent incidents: alone in one, and in four combined with a reasoning error such as anchoring on an early cause, incomplete exploration of the configuration, or a misreading of the code&amp;#x27;s transaction semantics. The three incidents that did not depend on concurrency needed nothing beyond what the agent already had. Within the incidents, the agent&amp;#x27;s wrong hypotheses were consistent with the evidence it could see; they were not fabrications. We argue that the next step for production-debugging agents is a forensics layer that gives the agent the access it lacks inside existing security controls. Such a layer would combine a safe interrogation API, a lock-and-deadlock flight recorder, and a production replay harness.&lt;br&gt;&lt;br&gt;&lt;small&gt; 🔥 · reposts: 0 · likes: 4&lt;/small&gt;</description>
-      <pubDate>Sat, 14 Nov 2026 05:09:27 -0500</pubDate>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:4p7hc6uwbumw2tqamaatnt2y/bafkreiapz5z6w7rof5ezh3sknbwedliyjzquig77hf3z7cyebio6bx35e4" medium="image" type="image/jpeg" />
-      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:4p7hc6uwbumw2tqamaatnt2y/bafkreiapz5z6w7rof5ezh3sknbwedliyjzquig77hf3z7cyebio6bx35e4" type="image/jpeg" length="0" />
-      <source url="https://arxiv.org">arxiv.org</source>
-    </item>
-    <item>
-      <title>The Surprising Effectiveness of Deleting Weights in LLM Post-Training</title>
-      <link>https://arxiv.org/abs/2611.10866</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.10866</guid>
-      <description>&lt;p&gt;&lt;img src="/static/browse/0.3.4/images/arxiv-logo-fb.png" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;How little of a pretrained large language model (LLM) has to change for it to acquire new capabilities? We find that zeroing fewer than 0.05% of its weights, with no other modification, matches full fine-tuning (FFT) at scale across three LLM post-training regimes: reinforcement learning with verifiable rewards, supervised fine-tuning, and on-policy distillation. Our method, Deletion Tuning, learns a binary mask over the gate projection of transformer blocks. Two practical advantages follow: the trained mask is hundreds to thousands of times smaller than the corresponding FFT checkpoint, and Deletion Tuning forgets far less, which addresses a central challenge in continual learning. Under reinforcement learning, its prior-task accuracy stays near the base level while FFT, LoRA, and random sparse fine-tuning lose up to 5.4 points. To understand why masking alone suffices, we analyze the geometry of the learned weight changes under reinforcement learning using stable rank, spectrum drift, and principal-weight overlap. Compared with LoRA and random sparse fine-tuning, Deletion Tuning is closest to FFT across the three measures.&lt;br&gt;&lt;br&gt;&lt;small&gt; 🔥 · reposts: 2 · likes: 6&lt;/small&gt;</description>
-      <pubDate>Thu, 12 Nov 2026 05:10:13 -0500</pubDate>
-      <media:content url="/static/browse/0.3.4/images/arxiv-logo-fb.png" medium="image" type="image/png" />
-      <enclosure url="/static/browse/0.3.4/images/arxiv-logo-fb.png" type="image/png" length="0" />
-      <source url="https://arxiv.org">arxiv.org</source>
-    </item>
-    <item>
-      <title>How Many Votes is a Lie Worth? Measuring Strategyproofness through Resource Augmentation</title>
-      <link>https://arxiv.org/abs/2602.22838</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2602.22838</guid>
-      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gdaie34iakyw4ty6lhxxrbxs/bafkreigc4ofbn4qhcdzeaiy7q2h4qsynlyzvuzqcxetqfipq4bamvd2n2i" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;It is well known, by the Gibbard-Satterthwaite Theorem, that when there are more than two candidates, any non-dictatorial voting rule can be manipulated by untruthful voters. But how much stronger is ...&lt;br&gt;&lt;br&gt;&lt;small&gt;reposts: 1 · likes: 4&lt;/small&gt;</description>
-      <pubDate>Thu, 12 Nov 2026 05:10:13 -0500</pubDate>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gdaie34iakyw4ty6lhxxrbxs/bafkreigc4ofbn4qhcdzeaiy7q2h4qsynlyzvuzqcxetqfipq4bamvd2n2i" medium="image" type="image/jpeg" />
-      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gdaie34iakyw4ty6lhxxrbxs/bafkreigc4ofbn4qhcdzeaiy7q2h4qsynlyzvuzqcxetqfipq4bamvd2n2i" type="image/jpeg" length="0" />
-      <source url="https://arxiv.org">arxiv.org</source>
-    </item>
-    <item>
-      <title>The End of Software Copyright</title>
-      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7682724</link>
-      <guid isPermaLink="true">https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7682724</guid>
-      <description>The vast majority of coders and software companies today use AI-generated code or employ programmers who do; surveys suggest that nearly 90% of coders ar&lt;br&gt;&lt;br&gt;&lt;small&gt; 🔥🔥🔥🔥🔥🔥🔥 · reposts: 15 · likes: 39&lt;/small&gt;</description>
-      <pubDate>Wed, 11 Nov 2026 05:09:29 -0500</pubDate>
-      <source url="https://papers.ssrn.com">papers.ssrn.com</source>
-    </item>
-    <item>
-      <title>In re: OpenAI Copyright Infringement Litigation, Amicus Brief of Ron Suskind and Brian L. Frye in Support of Neither Party</title>
-      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7689342</link>
-      <guid isPermaLink="true">https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7689342</guid>
-      <description>This document is an amicus brief written by Ron Suskind and Brian L. Frye that was filed in United States District Court for the Southern District of New York i&lt;br&gt;&lt;br&gt;&lt;small&gt;reposts: 2 · likes: 3&lt;/small&gt;</description>
-      <pubDate>Wed, 11 Nov 2026 05:09:29 -0500</pubDate>
-      <source url="https://papers.ssrn.com">papers.ssrn.com</source>
     </item>
   </channel>
 </rss>
