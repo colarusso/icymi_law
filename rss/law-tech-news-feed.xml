@@ -5,8 +5,18 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 28 Nov 2026 20:55:47 -0500</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 08:55:53 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>A Complete Guide to the Global Crackdown on Meta Smart Glasses</title>
+      <link>https://www.wired.com/story/a-complete-guide-to-the-global-crackdown-on-meta-smart-glasses/</link>
+      <guid isPermaLink="true">https://www.wired.com/story/a-complete-guide-to-the-global-crackdown-on-meta-smart-glasses/</guid>
+      <description>Don’t want some creep filming you with smart glasses? You’re not alone. From the US to Australia, businesses and other institutions are restricting the use of smart glasses like Ray-Ban Meta specs.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.wired.com/feed/category/security/latest/rss&lt;/small&gt;</description>
+      <pubDate>Sun, 29 Nov 2026 11:00:00 +0000</pubDate>
+      <media:content url="https://media.wired.com/photos/6b05c2e2f6b1904baf96daf8/master/pass/Security_Here%E2%80%99s%20Everywhere%20That%E2%80%99s%20Banned%20Meta%E2%80%99s%20Smartglasses.jpg" medium="image" type="image/jpeg" />
+      <enclosure url="https://media.wired.com/photos/6b05c2e2f6b1904baf96daf8/master/pass/Security_Here%E2%80%99s%20Everywhere%20That%E2%80%99s%20Banned%20Meta%E2%80%99s%20Smartglasses.jpg" type="image/jpeg" length="0" />
+      <source url="https://www.wired.com">www.wired.com</source>
+    </item>
     <item>
       <title>Trump’s crypto company scrambles to save a loan backed by its own token</title>
       <link>https://www.citationneeded.news/world-liberty-dolomite-loan/</link>
@@ -4376,14 +4386,6 @@
       <description>The proposed policy seems to offer protections against AI run amok but actually forbids federal agencies from blocking a model&amp;#x27;s release without the permission of a judge.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://techcrunch.com/feed/&lt;/small&gt;</description>
       <pubDate>Tue, 20 Oct 2026 23:01:23 +0000</pubDate>
       <source url="https://techcrunch.com">techcrunch.com</source>
-    </item>
-    <item>
-      <title>AI Innovation On Trial</title>
-      <link>https://abovethelaw.com/2026/10/ai-innovation-on-trial/</link>
-      <guid isPermaLink="true">https://abovethelaw.com/2026/10/ai-innovation-on-trial/</guid>
-      <description>RelFest asked the key question -- who is doing the innovating. The post AI Innovation On Trial appeared first on Above the Law.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://abovethelaw.com/feed/&lt;/small&gt;</description>
-      <pubDate>Tue, 20 Oct 2026 17:01:00 +0000</pubDate>
-      <source url="https://abovethelaw.com">abovethelaw.com</source>
     </item>
   </channel>
 </rss>
