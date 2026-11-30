@@ -5,8 +5,50 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 20:55:47 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 08:56:28 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>AWS Quick for Legal + Thomson Reuters Interview</title>
+      <link>https://www.artificiallawyer.com/2026/11/30/aws-quick-for-legal-thomson-reuters-interview/</link>
+      <guid isPermaLink="true">https://www.artificiallawyer.com/2026/11/30/aws-quick-for-legal-thomson-reuters-interview/</guid>
+      <description>Amazon’s AWS is launching an AI workspace built for specific industries, including legal, via its Quick platform for enterprise, which includes connectors to many legal ...&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.artificiallawyer.com/feed/&lt;/small&gt;</description>
+      <pubDate>Mon, 30 Nov 2026 12:07:01 +0000</pubDate>
+      <source url="https://www.artificiallawyer.com">www.artificiallawyer.com</source>
+    </item>
+    <item>
+      <title>AWS Quick Launches AI Workspace for Legal</title>
+      <link>https://www.artificiallawyer.com/2026/11/30/aws-quick-launches-ai-workspace-for-legal/</link>
+      <guid isPermaLink="true">https://www.artificiallawyer.com/2026/11/30/aws-quick-launches-ai-workspace-for-legal/</guid>
+      <description>Amazon’s AWS is launching an AI workspace built for specific industries, including legal, via its Quick platform for enterprise. This includes some of their own ...&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.artificiallawyer.com/feed/&lt;/small&gt;</description>
+      <pubDate>Mon, 30 Nov 2026 11:24:33 +0000</pubDate>
+      <source url="https://www.artificiallawyer.com">www.artificiallawyer.com</source>
+    </item>
+    <item>
+      <title>US county court is now paper-only following cybersecurity incident</title>
+      <link>https://www.theverge.com/tech/1046182/cyberattack-cook-county-court-paper-only-filings</link>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1046182/cyberattack-cook-county-court-paper-only-filings</guid>
+      <description>The Cook County Circuit Court clerk&amp;#x27;s office is temporarily switching to paper-only operations after a cybersecurity incident knocked its case management system offline. The move to manually process &amp;quot;all case types&amp;quot; is in effect from Monday November 30th, according to a notice released by the court, and will continue until the database issues are resolved. [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.theverge.com/rss/index.xml&lt;/small&gt;</description>
+      <pubDate>Mon, 30 Nov 2026 10:35:46 +0000</pubDate>
+      <source url="https://www.theverge.com">www.theverge.com</source>
+    </item>
+    <item>
+      <title>Three questions facing Nvidia's Jensen Huang as he appears before Congress</title>
+      <link>https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="true">https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&amp;at_campaign=rss</guid>
+      <description>The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://feeds.bbci.co.uk/news/technology/rss.xml&lt;/small&gt;</description>
+      <pubDate>Mon, 30 Nov 2026 10:17:10 +0000</pubDate>
+      <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c0e8/live/1e985050-ecaa-11f1-99b6-a35a62fa4264.jpg" medium="image" type="image/jpeg" />
+      <enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c0e8/live/1e985050-ecaa-11f1-99b6-a35a62fa4264.jpg" type="image/jpeg" length="0" />
+      <source url="https://www.bbc.co.uk">www.bbc.co.uk</source>
+    </item>
+    <item>
+      <title>Anthropic: High-Value AI Demands Organisational Change</title>
+      <link>https://www.artificiallawyer.com/2026/11/30/anthropic-high-value-ai-demands-organisational-change/</link>
+      <guid isPermaLink="true">https://www.artificiallawyer.com/2026/11/30/anthropic-high-value-ai-demands-organisational-change/</guid>
+      <description>A new study by Anthropic – which included several law firms and inhouse teams – found that ‘high value deployments’ of AI demand organisational change; ...&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.artificiallawyer.com/feed/&lt;/small&gt;</description>
+      <pubDate>Mon, 30 Nov 2026 08:04:06 +0000</pubDate>
+      <source url="https://www.artificiallawyer.com">www.artificiallawyer.com</source>
+    </item>
     <item>
       <title>Jensen Huang scheduled to testify before Congress this week</title>
       <link>https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week</link>
@@ -4342,48 +4384,6 @@
       <description>International policing or international suppression of human rights? Nhac Nguyen/AFP via Getty ImagesThe United Nations Convention against Cybercrime is the first international treaty aimed at combating criminal acts committed online and at supporting victims of those crimes. At the initial signing ceremony on Oct. 25, 2025, U.N. Secretary General António Guterres said the convention was “a promise that fundamental human rights such as privacy, dignity and safety must be protected both offline and online.” Civil society groups around the world, however, argue that the convention could make it easier for authoritarian governments to share information about people engaging in regular online activities. Because of vague language in the document, critics contend that governments would have the ability to criminalize legitimate online expression or other activities. Legal gray areas also heighten concerns for the protection of whistleblowers, activists, journalists, researchers and others who could be targeted by governments known to restrict civil and political rights. Nations have until Dec. 31, 2026, to sign the convention. It will enter into force after 40 signatory states become parties to it by ratifying it at home. As of October 2026, 95 nations had signed the treaty, but only three have become parties to it. When the convention was being drafted, the Biden administration signaled its support but acknowledged the concerns about potential misuse. The U.S. has not signed the agreement. The Trump administration has said it will continue to consider the convention. The administration has focused on promoting the United States’ own capabilities of combating cybercrime and has expressed concern about emboldening countries such as Russia and China to suppress freedom of expression and violate treaty obligations. We are political scientists who study human rights and digital repression. Human rights organizations globally are worried that authoritarian regimes could use the convention to attack researchers, journalists, human rights advocates and people who criticize governments. A day before the convention was signed, 19 nongovernmental organizations released a joint statement urging nations to not sign or ratify the treaty. Groups such as Human Rights Watch, Freedom House, Access Now, Article 19 and others have warned that the convention’s human rights safeguards are inefficient. Weak protections risk further increases in transnational repression and global surveillance. The Electronic Frontier Foundation is among the organizations that oppose the U.N. Convention against Cybercrime. Verifying compliance is unclear Every country has its own domestic law enforcement system. And while there is no international government to enforce U.N. treaties, U.N. conventions are designed to help fill this gap. They rely on cooperation among countries that have ratified an agreement by incorporating legal features to promote compliance. When governments go through the ratification process, they adopt policies at home that reflect a treaty’s contents. But domestic interpretations of international laws often vary, which can lead to patchy protection of human rights. U.N. conventions on human rights also establish treaty bodies. They provide ways for independent experts to monitor human rights violations across all ratifying countries and to encourage more governments to join various conventions. These and other experts also participate in a process called the Universal Periodic Review, in which countries examine the human rights records of other countries every 4.5 years and provide recommendations for improvement. Although the U.N. cybercrime convention says that human rights must be respected, it is ultimately not a human rights treaty. It falls under the U.N. Office of Drugs and Crime. Because of this, there is no treaty body to monitor violations, making abuses that fall outside of regular law enforcement activities even more difficult to track. Some examples include monitoring social media accounts of NGOs or activists, remotely installing spyware onto journalists’ cellphones and other devices, and using AI technologies against protesters and marginalized groups. The convention does say that ratifying countries will meet periodically to improve cooperation and review implementation, but there are no stated goals about monitoring cybercrime or compliance with the convention. Another issue, which is present in all international laws, is treaty reservations, which allow governments to effectively ratify treaties while opting out of certain parts of them. The three countries that have ratified the convention as of October 2026 — Vietnam, Qatar and Azerbaijan — did not stipulate any reservations. International technology policy expert Nick Ashton-Hart discusses the origins of and issues with the U.N. Convention against Cybercrime. Infringing on human rights Monitoring how governments comply with the cybercrime convention is critical to ensuring that governments do not infringe on human rights. International NGOs, domestic civil society organizations, journalists and other human rights defenders often work to scrutinize and share information on government abuses. Some governments see such work as a threat, and they often repress them. There has also been a steady rise in governments repressing people outside of their borders. Many governments are doing this through surveillance, monitoring social media, doxxing, creating AI deepfakes and even forcibly repatriating critics in exile and imprisoning them. Because the cybercrime convention promotes information sharing among ratifying countries, human rights organizations are concerned that governments with bad human rights records might use shared information and cooperation to arrest human rights defenders or anybody accused of what the governments label as a serious crime. The convention does not limit the use of these powers to the set of core cybercrimes it has defined, nor does it set a standard for what it considers to be a serious crime. Instead, it allows countries to determine for themselves what constitutes a serious crime under domestic law. In many countries, this includes activities protected under international law, such as criticism of the government, peaceful protest, same-sex relationships, investigative journalism and whistleblowing. This puts vulnerable groups at risk. For example, in countries where it is illegal to share LGBTQ+ content online, a government could activate the surveillance measures outlined in the convention to track and target community members at home and abroad under the guise of enforcing domestic law. Secretary General Guterres said at the signing ceremony that “in cyberspace, nobody is safe until everybody is safe.” As countries consider ratifying the convention, we believe it would be wise to consider whether the agreement falls short of keeping people safe in cyberspace, and whether it might put human rights defenders, journalists, researchers and others in danger. The authors do not work for, consult, own shares in or receive funding from any company or organization that would benefit from this article, and have disclosed no relevant affiliations beyond their academic appointment.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://theconversation.com/us/technology/articles.atom&lt;/small&gt;</description>
       <pubDate>Wed, 21 Oct 2026 12:47:08 +0000</pubDate>
       <source url="https://theconversation.com">theconversation.com</source>
-    </item>
-    <item>
-      <title>Weil Starts Special AI Program for Summer Associates</title>
-      <link>https://www.artificiallawyer.com/2026/10/21/weil-starts-special-ai-program-for-summer-associates/</link>
-      <guid isPermaLink="true">https://www.artificiallawyer.com/2026/10/21/weil-starts-special-ai-program-for-summer-associates/</guid>
-      <description>Weil Gotshal &amp;amp;#38; Manges has launched a new training program for some of its summer associates, who will spend their 1L stint working on the ...&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.artificiallawyer.com/feed/&lt;/small&gt;</description>
-      <pubDate>Wed, 21 Oct 2026 12:34:01 +0000</pubDate>
-      <source url="https://www.artificiallawyer.com">www.artificiallawyer.com</source>
-    </item>
-    <item>
-      <title>Broken Fifth Circuit Kills Massive Program That Helps Poor Rural Kids Get Broadband</title>
-      <link>https://www.techdirt.com/2026/10/21/broken-fifth-circuit-kills-massive-program-that-helps-poor-rural-kids-get-broadband/</link>
-      <guid isPermaLink="true">https://www.techdirt.com/2026/10/21/broken-fifth-circuit-kills-massive-program-that-helps-poor-rural-kids-get-broadband/</guid>
-      <description>You may have noticed that under corrupt Trumpist courts, if a regulator like the FCC engages in literally anything that threatens corporate power or aids workers, competition, or consumers (say, net neutrality, for example), or even school kids, it&amp;amp;#8217;s clearly illegal and a dramatic overreach of regulatory power. If an agency does things like launch [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.techdirt.com/feed/&lt;/small&gt;</description>
-      <pubDate>Wed, 21 Oct 2026 12:19:41 +0000</pubDate>
-      <source url="https://www.techdirt.com">www.techdirt.com</source>
-    </item>
-    <item>
-      <title>August Applies Agents to Law Firm Productization</title>
-      <link>https://www.artificiallawyer.com/2026/10/21/august-applies-agents-to-law-firm-productization/</link>
-      <guid isPermaLink="true">https://www.artificiallawyer.com/2026/10/21/august-applies-agents-to-law-firm-productization/</guid>
-      <description>Legal AI platform August has launched Products, a new feature that helps law firms turn their legal services into&amp;amp;#8230;well&amp;amp;#8230;.products. The idea often has been tried ...&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.artificiallawyer.com/feed/&lt;/small&gt;</description>
-      <pubDate>Wed, 21 Oct 2026 12:04:08 +0000</pubDate>
-      <source url="https://www.artificiallawyer.com">www.artificiallawyer.com</source>
-    </item>
-    <item>
-      <title>LI NY Speaker: Krychna Baker, Verizon</title>
-      <link>https://www.artificiallawyer.com/2026/10/21/li-ny-speaker-krychna-baker-verizon/</link>
-      <guid isPermaLink="true">https://www.artificiallawyer.com/2026/10/21/li-ny-speaker-krychna-baker-verizon/</guid>
-      <description>Ahead of the Legal Innovators New York conference on November 17 and 18, the team spoke to Krychna Baker, Senior Manager of Legal Innovation &amp;amp;#38; ...&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.artificiallawyer.com/feed/&lt;/small&gt;</description>
-      <pubDate>Wed, 21 Oct 2026 11:14:43 +0000</pubDate>
-      <source url="https://www.artificiallawyer.com">www.artificiallawyer.com</source>
-    </item>
-    <item>
-      <title>She Was the DEA’s Premier Crypto Detective. The Clues Led Straight to Her Own Family</title>
-      <link>https://www.wired.com/story/the-deas-premier-crypto-detective-clues-led-straight-to-her-own-family/</link>
-      <guid isPermaLink="true">https://www.wired.com/story/the-deas-premier-crypto-detective-clues-led-straight-to-her-own-family/</guid>
-      <description>To escape the chaos of her Russian childhood, Lili Infante became an American law enforcement prodigy. She pioneered the DEA’s investigations of the dark web—never suspecting who she’d find hiding there.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.wired.com/feed/category/security/latest/rss&lt;/small&gt;</description>
-      <pubDate>Wed, 21 Oct 2026 10:00:00 +0000</pubDate>
-      <media:content url="https://media.wired.com/photos/6acfcbe6a27337533938864e/master/pass/Crypto-Queen-Lili-Final_08.jpg" medium="image" type="image/jpeg" />
-      <enclosure url="https://media.wired.com/photos/6acfcbe6a27337533938864e/master/pass/Crypto-Queen-Lili-Final_08.jpg" type="image/jpeg" length="0" />
-      <source url="https://www.wired.com">www.wired.com</source>
     </item>
   </channel>
 </rss>
