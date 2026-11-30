@@ -5,8 +5,28 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 12:56:06 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 13:56:16 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Nvidia pressured to release Trump transcript before Congress grills Jensen Huang</title>
+      <link>https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/</link>
+      <guid isPermaLink="true">https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/</guid>
+      <description>Jensen Huang faces lawmakers who suspect he sold out US for Nvidia’s gain.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: http://feeds.arstechnica.com/arstechnica/index&lt;/small&gt;</description>
+      <pubDate>Mon, 30 Nov 2026 18:28:09 +0000</pubDate>
+      <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2299645290-1024x648.jpg" medium="image" type="image/jpeg" />
+      <enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2299645290-1024x648.jpg" type="image/jpeg" length="0" />
+      <source url="https://arstechnica.com">arstechnica.com</source>
+    </item>
+    <item>
+      <title>So You’ve Heard About Flock. Now What? 🤔</title>
+      <link>https://www.eff.org/deeplinks/2026/11/so-youve-heard-about-flock-now-what</link>
+      <guid isPermaLink="true">https://www.eff.org/deeplinks/2026/11/so-youve-heard-about-flock-now-what</guid>
+      <description>Automated license plate readers (ALPRs) are quietly turning public roads into surveillance checkpoints. Every passing car gets photographed, logged, and stored in order to build a record of where the driving public goes and when. You&amp;#x27;ve heard about Flock, but they are just one of many vendors fueling the rapid expansion of invasive surveillance networks around our homes and communities. This type of mass surveillance flies in the face of your basic right to move freely in the world, so EFF is helping you fight back. In the next edition of EFF&amp;#x27;s EFFecting Change livestream series, expert panelists will cover where the fight over ALPRs stands and how you can get involved. Join the chat for live discussion and Q&amp;amp;amp;A. You&amp;#x27;ll learn how EFF is fighting back in the courts, what lawmakers are trying to accomplish with legislation, and how community organizers are pushing back and winning. RSVP below to join us for the discussion. EFFecting Change:So You’ve Heard About Flock. Now What?Thursday, December 3, 11:00 am - 12:00 pm Pacific - Check Local TimeLivestream followed by Q&amp;amp;amp;A RSVP TODAY EFF Senior Investigative Researcher Beryl Lipton leads the conversation with our expert panelists: EFF Senior Staff Attorney Lisa Femia, ACLU Senior Policy Counsel Chad Marlow, and SIREN Community Organizer for Policy &amp;amp;amp; Campaigns Kimberly Woo. We encourage you to join us live, however it will be recorded and available following the event on YouTube and the Internet Archive! ____________________ Throughout 2026, EFF staff will host experts in their field that will dive into topics that are sure to spur questions and a desire for change. Check out eff.org/EFFectingChange for the lineup! Want to make sure you don’t miss an announcement? Sign up for updates about this series at eff.org/ECUpdates. EFF is dedicated to a harassment-free experience for everyone, and all participants are encouraged to view our full Event Expectations.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.eff.org/rss/updates.xml&lt;/small&gt;</description>
+      <pubDate>Mon, 30 Nov 2026 18:19:13 +0000</pubDate>
+      <media:content url="https://www.eff.org/files/banner_library/effecting_change_banner_alpr.png" medium="image" type="image/png" />
+      <enclosure url="https://www.eff.org/files/banner_library/effecting_change_banner_alpr.png" type="image/png" length="0" />
+      <source url="https://www.eff.org">www.eff.org</source>
+    </item>
     <item>
       <title>Google backtracks on controversial AI training policy</title>
       <link>https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/</link>
@@ -4364,22 +4384,6 @@
       <description>The payout is related to a recent trial involving the social media giant that revolved around its data privacy practices.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://techcrunch.com/feed/&lt;/small&gt;</description>
       <pubDate>Wed, 21 Oct 2026 19:42:32 +0000</pubDate>
       <source url="https://techcrunch.com">techcrunch.com</source>
-    </item>
-    <item>
-      <title>Legal AI startup Legora raises $550M Series E at $8.8B valuation</title>
-      <link>https://techcrunch.com/2026/10/21/legal-ai-startup-legora-raises-550m-series-e-at-8-8b-valuation/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/10/21/legal-ai-startup-legora-raises-550m-series-e-at-8-8b-valuation/</guid>
-      <description>Legal AI startup Legora announced Wednesday that it raised a $550 million Series E round, valuing it at $8.8 billion.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://techcrunch.com/feed/&lt;/small&gt;</description>
-      <pubDate>Wed, 21 Oct 2026 18:51:56 +0000</pubDate>
-      <source url="https://techcrunch.com">techcrunch.com</source>
-    </item>
-    <item>
-      <title>Will TP-Link really make routers in the US? Here’s what it told us</title>
-      <link>https://www.theverge.com/policy/1013807/tp-link-router-us-onshoring-manufacturing-assembly-interview</link>
-      <guid isPermaLink="true">https://www.theverge.com/policy/1013807/tp-link-router-us-onshoring-manufacturing-assembly-interview</guid>
-      <description>TP-Link, one of the world&amp;#x27;s leading manufacturers of consumer Wi-Fi routers, is in a precarious position in the US. The company just launched its first Wi-Fi 8 routers, but can&amp;#x27;t bring them here because of President Donald Trump&amp;#x27;s foreign router ban. Even though competitors Netgear and Asus make their routers in Asia, they&amp;#x27;ve mysteriously obtained [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.theverge.com/rss/index.xml&lt;/small&gt;</description>
-      <pubDate>Wed, 21 Oct 2026 18:00:00 +0000</pubDate>
-      <source url="https://www.theverge.com">www.theverge.com</source>
     </item>
   </channel>
 </rss>
