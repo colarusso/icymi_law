@@ -5,8 +5,24 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 11:56:06 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 12:56:01 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Support Techdirt’s Uncompromising Coverage, Celebrate Our 30th Anniversary, And Get Our Second Ever Commemorative Coin</title>
+      <link>https://www.techdirt.com/2026/12/01/support-techdirts-uncompromising-coverage-celebrate-our-30th-anniversary-and-get-our-second-ever-commemorative-coin/</link>
+      <guid isPermaLink="true">https://www.techdirt.com/2026/12/01/support-techdirts-uncompromising-coverage-celebrate-our-30th-anniversary-and-get-our-second-ever-commemorative-coin/</guid>
+      <description>A year ago we launched an experiment: would Techdirt&amp;amp;#8217;s supporters join a month-long fundraising campaign in which we provided beautiful custom-made Techdirt commemorative coins celebrating 30 years of Section 230? It turns out many of you were absolutely willing to do so, helping to fund a chunk of our 2026 budget (all told, this one [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.techdirt.com/feed/&lt;/small&gt;</description>
+      <pubDate>Tue, 01 Dec 2026 17:35:03 +0000</pubDate>
+      <source url="https://www.techdirt.com">www.techdirt.com</source>
+    </item>
+    <item>
+      <title>US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court</title>
+      <link>https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/</guid>
+      <description>Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://techcrunch.com/feed/&lt;/small&gt;</description>
+      <pubDate>Tue, 01 Dec 2026 17:15:52 +0000</pubDate>
+      <source url="https://techcrunch.com">techcrunch.com</source>
+    </item>
     <item>
       <title>Privacy's Defenders Podcast: Privacy's Relay Race</title>
       <link>https://www.eff.org/deeplinks/2026/11/privacys-defenders-podcast-privacys-relay-race</link>
@@ -4362,22 +4378,6 @@
       <media:content url="https://www.eff.org/files/banner_library/OG-Encryption-DefendEncryption.png" medium="image" type="image/png" />
       <enclosure url="https://www.eff.org/files/banner_library/OG-Encryption-DefendEncryption.png" type="image/png" length="0" />
       <source url="https://www.eff.org">www.eff.org</source>
-    </item>
-    <item>
-      <title>Meta&amp;#8217;s AI could still scrape news sites, legal experts say</title>
-      <link>https://www.theverge.com/tech/1017082/meta-terms-update-ai-training-concerns</link>
-      <guid isPermaLink="true">https://www.theverge.com/tech/1017082/meta-terms-update-ai-training-concerns</guid>
-      <description>Meta has tweaked its business terms to remove language suggesting that it could freely train its AI models on news sites, like The Verge - but legal experts say these changes aren&amp;#x27;t enough to address their concerns. &amp;quot;This does nothing to restrict the &amp;#x27;associated with your products or services&amp;#x27; [language] that would let Meta scrape [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.theverge.com/rss/index.xml&lt;/small&gt;</description>
-      <pubDate>Thu, 22 Oct 2026 20:32:05 +0000</pubDate>
-      <source url="https://www.theverge.com">www.theverge.com</source>
-    </item>
-    <item>
-      <title>Leveling Up With AI In Civil Defense: A Dungeons And Dragons Adventure For The Defense Team</title>
-      <link>https://abovethelaw.com/2026/10/leveling-up-with-ai-in-civil-defense-a-dungeons-and-dragons-adventure-for-the-defense-team/</link>
-      <guid isPermaLink="true">https://abovethelaw.com/2026/10/leveling-up-with-ai-in-civil-defense-a-dungeons-and-dragons-adventure-for-the-defense-team/</guid>
-      <description>Learning AI can seem like standing outside a dungeon while everyone else knows the way through. You can learn the game one encounter at a time. The post Leveling Up With AI In Civil Defense: A Dungeons And Dragons Adventure For The Defense Team appeared first on Above the Law.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://abovethelaw.com/feed/&lt;/small&gt;</description>
-      <pubDate>Thu, 22 Oct 2026 19:03:00 +0000</pubDate>
-      <source url="https://abovethelaw.com">abovethelaw.com</source>
     </item>
   </channel>
 </rss>
