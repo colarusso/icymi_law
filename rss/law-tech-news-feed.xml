@@ -5,8 +5,16 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 17:55:53 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 18:55:53 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The Justice Department Wants To Give Patent Trolls More Power</title>
+      <link>https://www.techdirt.com/2026/12/01/the-justice-department-wants-to-give-patent-trolls-more-power/</link>
+      <guid isPermaLink="true">https://www.techdirt.com/2026/12/01/the-justice-department-wants-to-give-patent-trolls-more-power/</guid>
+      <description>Software patents are mostly vague, hard to define, and widely abused. Most tech patent lawsuits aren’t filed by companies that make real products. They’re filed by patent trolls, companies that acquire patents to extract payments through litigation and legal threats.&amp;amp;#160; A patent on one feature of a smartphone shouldn’t give the patent owner the power [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.techdirt.com/feed/&lt;/small&gt;</description>
+      <pubDate>Tue, 01 Dec 2026 23:19:45 +0000</pubDate>
+      <source url="https://www.techdirt.com">www.techdirt.com</source>
+    </item>
     <item>
       <title>Jensen Huang’s congressional gauntlet is just getting started</title>
       <link>https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill</link>
@@ -4372,14 +4380,6 @@
       <media:content url="https://www.eff.org/files/banner_library/ageverificationbanner-2.png" medium="image" type="image/png" />
       <enclosure url="https://www.eff.org/files/banner_library/ageverificationbanner-2.png" type="image/png" length="0" />
       <source url="https://www.eff.org">www.eff.org</source>
-    </item>
-    <item>
-      <title>Feds want robotaxis to signal ‘I’m driving’ with cyan-colored lights</title>
-      <link>https://www.theverge.com/transportation/1017435/nhtsa-autonomous-vehicle-cyan-lighting-fmvss</link>
-      <guid isPermaLink="true">https://www.theverge.com/transportation/1017435/nhtsa-autonomous-vehicle-cyan-lighting-fmvss</guid>
-      <description>After years of debating how driverless cars should tell the world no one is at the wheel - flashing text, audio alerts, custom lights - the feds just stepped in with a single answer: cyan. The National Highway Traffic Safety Administration released proposed changes to Federal Motor Vehicle Safety Standard (FMVSS) No. 108, specifically rewriting [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.theverge.com/rss/index.xml&lt;/small&gt;</description>
-      <pubDate>Fri, 23 Oct 2026 15:24:45 +0000</pubDate>
-      <source url="https://www.theverge.com">www.theverge.com</source>
     </item>
   </channel>
 </rss>
