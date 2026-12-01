@@ -5,8 +5,24 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 14:55:59 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 15:56:16 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>On LawNext: Ed Walters on Clio’s AI Bet — ‘Across Every Dimension, It Worked’</title>
+      <link>https://www.lawnext.com/2026/12/on-lawnext-ed-walters-on-clios-ai-bet-across-every-dimension-it-worked.html</link>
+      <guid isPermaLink="true">https://www.lawnext.com/2026/12/on-lawnext-ed-walters-on-clios-ai-bet-across-every-dimension-it-worked.html</guid>
+      <description>Eleven months after Clio and vLex combined, Ed Walters says the strategy behind the deal has paid off beyond what he expected. &amp;amp;#8220;Man, across every dimension, it worked,&amp;amp;#8221; Walters tells host Bob Ambrogi in this episode of LawNext, recorded live at ClioCon 2026 in Boston, where Walters, vice president, legal innovation and strategy, at Clio, [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.lawnext.com/feed&lt;/small&gt;</description>
+      <pubDate>Tue, 01 Dec 2026 20:40:00 +0000</pubDate>
+      <source url="https://www.lawnext.com">www.lawnext.com</source>
+    </item>
+    <item>
+      <title>SpaceX wants to power Starmind data center by skirting major source air pollution regulations</title>
+      <link>https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/</guid>
+      <description>SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://techcrunch.com/feed/&lt;/small&gt;</description>
+      <pubDate>Tue, 01 Dec 2026 20:16:23 +0000</pubDate>
+      <source url="https://techcrunch.com">techcrunch.com</source>
+    </item>
     <item>
       <title>Jensen Huang doesn't think he gave secret info to Chinese spy, he tells Congress</title>
       <link>https://arstechnica.com/tech-policy/2026/12/jensen-huang-doesnt-think-he-gave-secret-info-to-chinese-spy-he-tells-congress/</link>
@@ -4364,22 +4380,6 @@
       <description>* Trump ordered to testify under oath in his lawsuit against the BBC. So... that&amp;#x27;s probably going to be the end of that lawsuit. [BBC] * Dutch spies flipping a Russian agent, giving them access to Jared Kushner&amp;#x27;s phone that Russian spies had hacked to reveal payments from Middle East leaders sounds like the plot of a Bond movie. Hey, remember how Hillary Clinton had some soup recipes on a private email server? [Vanity Fair] * Circuit removes judge over AI errors. [Law360] * Skadden &amp;amp;#38; Gibson Dunn helped Mark Zuckerberg keep his house. [Bloomberg Law News] * Trump pardoned man after his company signed Alina Habba to a $50 million deal. [ABA Journal] * Legora valued at $8.8B. [Legal Cheek] * Google&amp;#x27;s AI summary function strikes again! This time inventing a fake law review article and forcing users to read about it before the actual search results that would prove it doesn&amp;#x27;t exist. [Volokh Conspiracy] The post Morning Docket: 10.23.26 appeared first on Above the Law.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://abovethelaw.com/feed/&lt;/small&gt;</description>
       <pubDate>Fri, 23 Oct 2026 12:48:47 +0000</pubDate>
       <source url="https://abovethelaw.com">abovethelaw.com</source>
-    </item>
-    <item>
-      <title>Grok Top For Contracts, AL on Hols, Harvey Agents +</title>
-      <link>https://www.artificiallawyer.com/2026/10/23/grok-top-for-contracts-al-on-hols-harvey-agents/</link>
-      <guid isPermaLink="true">https://www.artificiallawyer.com/2026/10/23/grok-top-for-contracts-al-on-hols-harvey-agents/</guid>
-      <description>We start this week’s Wrap with some surprising data about Grok’s performance on contract review. But first, a quick announcement: Artificial Lawyer is now on ...&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.artificiallawyer.com/feed/&lt;/small&gt;</description>
-      <pubDate>Fri, 23 Oct 2026 08:08:55 +0000</pubDate>
-      <source url="https://www.artificiallawyer.com">www.artificiallawyer.com</source>
-    </item>
-    <item>
-      <title>Oura sues rival Ultrahuman again, threatening its U.S. smart ring comeback</title>
-      <link>https://techcrunch.com/2026/10/22/oura-sues-rival-ultrahuman-again-threatening-its-u-s-smart-ring-comeback/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/10/22/oura-sues-rival-ultrahuman-again-threatening-its-u-s-smart-ring-comeback/</guid>
-      <description>Oura alleges in its newest lawsuit that Ultrahuman&amp;#x27;s Ring Pro infringes two of its patents.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://techcrunch.com/feed/&lt;/small&gt;</description>
-      <pubDate>Fri, 23 Oct 2026 04:22:57 +0000</pubDate>
-      <source url="https://techcrunch.com">techcrunch.com</source>
     </item>
   </channel>
 </rss>
