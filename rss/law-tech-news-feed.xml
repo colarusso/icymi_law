@@ -5,8 +5,42 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 09:56:26 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 10:56:06 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Nvidia’s Jensen Huang to Face Questions From Lawmakers in Hearing on Capitol Hill</title>
+      <link>https://www.nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html</guid>
+      <description>The Nvidia chief also said he did not believe he gave any sensitive information to a woman with whom he had an affair who U.S. officials believe was spying for China.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml&lt;/small&gt;</description>
+      <pubDate>Tue, 01 Dec 2026 15:49:08 +0000</pubDate>
+      <media:content url="https://static01.nyt.com/images/2026/12/01/multimedia/dc-huang-new-1-lpgf/dc-huang-new-1-lpgf-mediumSquareAt3X.jpg" medium="image" type="image/jpeg" />
+      <enclosure url="https://static01.nyt.com/images/2026/12/01/multimedia/dc-huang-new-1-lpgf/dc-huang-new-1-lpgf-mediumSquareAt3X.jpg" type="image/jpeg" length="0" />
+      <source url="https://www.nytimes.com">www.nytimes.com</source>
+    </item>
+    <item>
+      <title>Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’</title>
+      <link>https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress</link>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress</guid>
+      <description>Nvidia CEO Jensen Huang says he &amp;quot;did not believe&amp;quot; Alice Huang was a spy or a Chinese asset during his &amp;quot;interactions&amp;quot; with her. Huang shared the opening remarks as part of his testimony on Capitol Hill on Tuesday, where lawmakers will question him over the national security concerns posed by his relationship with the former [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.theverge.com/rss/index.xml&lt;/small&gt;</description>
+      <pubDate>Tue, 01 Dec 2026 15:21:28 +0000</pubDate>
+      <source url="https://www.theverge.com">www.theverge.com</source>
+    </item>
+    <item>
+      <title>Huang defends China chip strategy, denies national security violations</title>
+      <link>https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/</guid>
+      <description>Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security scrutiny.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://techcrunch.com/feed/&lt;/small&gt;</description>
+      <pubDate>Tue, 01 Dec 2026 15:10:22 +0000</pubDate>
+      <source url="https://techcrunch.com">techcrunch.com</source>
+    </item>
+    <item>
+      <title>Health Systems Are Facing Legal Challenges In Training AI Models</title>
+      <link>https://medcitynews.com/2026/11/health-systems-are-facing-legal-challenges-in-training-ai-models/</link>
+      <guid isPermaLink="true">https://medcitynews.com/2026/11/health-systems-are-facing-legal-challenges-in-training-ai-models/</guid>
+      <description>Multiple lawsuits raise patient consent and privacy issues if recorded conversations are shared with outside entities. The post Health Systems Are Facing Legal Challenges In Training AI Models appeared first on Above the Law.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://abovethelaw.com/feed/&lt;/small&gt;</description>
+      <pubDate>Tue, 01 Dec 2026 15:03:00 +0000</pubDate>
+      <source url="https://medcitynews.com">medcitynews.com</source>
+    </item>
     <item>
       <title>Another Trump-linked crypto company is struggling after deals with World Liberty Financial insiders</title>
       <link>https://www.citationneeded.news/ai-financial-dolomite-concrete/</link>
@@ -4342,40 +4376,6 @@
       <description>A scalable AI system requires a strong foundation. Data, engineering, platforms, operating models, and governance must converge to work as one. This session from MIT Technology Review&amp;amp;#8217;s EmTech Future conference explores what it takes to build that foundation in a highly regulated environment and how a responsible, trustworthy implementation can turn emerging capabilities, including agentic&amp;amp;#8230;&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.technologyreview.com/feed/&lt;/small&gt;</description>
       <pubDate>Thu, 22 Oct 2026 18:48:04 +0000</pubDate>
       <source url="https://www.technologyreview.com">www.technologyreview.com</source>
-    </item>
-    <item>
-      <title>How LexisNexis And Its Customers Are Building The Next Generation Of Legal AI Together</title>
-      <link>https://abovethelaw.com/2026/10/how-lexisnexis-and-its-customers-are-building-the-next-generation-of-legal-ai-together/</link>
-      <guid isPermaLink="true">https://abovethelaw.com/2026/10/how-lexisnexis-and-its-customers-are-building-the-next-generation-of-legal-ai-together/</guid>
-      <description>[Sponsored] A conversation with Greg Dickason, chief technology officer and head of the LexisNexis Customer Innovation Lab. The post How LexisNexis And Its Customers Are Building The Next Generation Of Legal AI Together appeared first on Above the Law.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://abovethelaw.com/feed/&lt;/small&gt;</description>
-      <pubDate>Thu, 22 Oct 2026 17:44:00 +0000</pubDate>
-      <source url="https://abovethelaw.com">abovethelaw.com</source>
-    </item>
-    <item>
-      <title>NetDocuments Inspire Keynote: Lions, And Tigers, And Bears. Oh My.</title>
-      <link>https://abovethelaw.com/2026/10/netdocuments-inspire-keynote-lions-and-tigers-and-bears-oh-my/</link>
-      <guid isPermaLink="true">https://abovethelaw.com/2026/10/netdocuments-inspire-keynote-lions-and-tigers-and-bears-oh-my/</guid>
-      <description>Most everyone in legal tech knows (or should know) what’s coming. The post NetDocuments Inspire Keynote: Lions, And Tigers, And Bears. Oh My. appeared first on Above the Law.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://abovethelaw.com/feed/&lt;/small&gt;</description>
-      <pubDate>Thu, 22 Oct 2026 14:47:30 +0000</pubDate>
-      <source url="https://abovethelaw.com">abovethelaw.com</source>
-    </item>
-    <item>
-      <title>Morning Docket: 10.22.26</title>
-      <link>https://abovethelaw.com/2026/10/morning-docket-10-22-26/</link>
-      <guid isPermaLink="true">https://abovethelaw.com/2026/10/morning-docket-10-22-26/</guid>
-      <description>* Justice Department Inspector General refuses to investigate handling of Reflecting Pool matter... you know, the one where the administration ruined the pool and tried to send an innocent Olympian to jail as part of the cover up. [AP News] * Administration attacks voting rolls with election around the corner. [Slate] * Former career DOJ attorney offers candid, on-the-record account of representing the government in court under the current Trump administration. [Bloomberg Law News] * Anthropic tried to enter the legal tech market directly and it&amp;#x27;s... not going well. [Bloomberg Law News] * Judge decimates Meta&amp;#x27;s data privacy verdict. [CNBC] * Alex Berenson sued Twitter over the company banning him during the pandemic while he posted goofy stuff about vaccines. The court pointed to the terms of service and kicked the suit into the sun. [Volokh Conspiracy] * DOJ asks Eighth Circuit to ban trial judges from imposing fines upon government lawyers in contempt. [Courthouse News Service] The post Morning Docket: 10.22.26 appeared first on Above the Law.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://abovethelaw.com/feed/&lt;/small&gt;</description>
-      <pubDate>Thu, 22 Oct 2026 13:10:56 +0000</pubDate>
-      <source url="https://abovethelaw.com">abovethelaw.com</source>
-    </item>
-    <item>
-      <title>How a Legal Backlash Against Big Tech Is Forcing Big Changes</title>
-      <link>https://www.nytimes.com/2026/10/22/technology/tech-lawsuit-settlements-meta-google.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/10/22/technology/tech-lawsuit-settlements-meta-google.html</guid>
-      <description>A series of lawsuits has created a new de facto regulatory regime as courts order companies like Meta and Google to change their business practices — and pay up.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml&lt;/small&gt;</description>
-      <pubDate>Thu, 22 Oct 2026 14:33:42 +0000</pubDate>
-      <media:content url="https://static01.nyt.com/images/2026/10/22/multimedia/22BIZ-META-ETA-1-01-qlpv/22BIZ-META-ETA-1-01-qlpv-mediumSquareAt3X.jpg" medium="image" type="image/jpeg" />
-      <enclosure url="https://static01.nyt.com/images/2026/10/22/multimedia/22BIZ-META-ETA-1-01-qlpv/22BIZ-META-ETA-1-01-qlpv-mediumSquareAt3X.jpg" type="image/jpeg" length="0" />
-      <source url="https://www.nytimes.com">www.nytimes.com</source>
     </item>
   </channel>
 </rss>
