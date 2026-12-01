@@ -5,8 +5,38 @@
     <link>https://icymilaw.org/#aipapers</link>
     <description>Popular AI paper-like links shared recently on Bluesky.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 05:07:08 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 05:08:15 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/aipapers.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>ResonAIte: a validated Repository of Emotional SOcial Nonverbal AI-generated Tonal Expressions</title>
+      <link>https://osf.io/hb4s2</link>
+      <guid isPermaLink="true">https://osf.io/hb4s2</guid>
+      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:d7vr672tzjrw5xbklv4crcho/bafkreifdprqkqysa5mh7uocutda4entib6alxw7nqmnuweuoezcatwnw4a" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;This project provides a validated database of AI-generated affective social sounds designed for use in psychological and neuroscientific research. The dataset includes nonverbal vocalizations (e.g., l...&lt;br&gt;&lt;br&gt;&lt;small&gt; 🔥 · reposts: 3 · likes: 6&lt;/small&gt;</description>
+      <pubDate>Tue, 01 Dec 2026 05:08:15 -0500</pubDate>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:d7vr672tzjrw5xbklv4crcho/bafkreifdprqkqysa5mh7uocutda4entib6alxw7nqmnuweuoezcatwnw4a" medium="image" type="image/jpeg" />
+      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:d7vr672tzjrw5xbklv4crcho/bafkreifdprqkqysa5mh7uocutda4entib6alxw7nqmnuweuoezcatwnw4a" type="image/jpeg" length="0" />
+      <source url="https://osf.io">osf.io</source>
+    </item>
+    <item>
+      <title>Large language models predict which studies replicate by pattern recognition</title>
+      <link>https://doi.org/10.31222/osf.io/dntmq_v1</link>
+      <guid isPermaLink="true">https://doi.org/10.31222/osf.io/dntmq_v1</guid>
+      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:v2w57pj5l6awjnpmsl7wvn35/bafkreidlezjnt4voyn3odfrjlgbg3sjrcbvlp27ahnhc67myh5fo7pajgm" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;Replication studies take years and cost millions, so most published findings are never tested again. I asked whether large language models (LLMs) can make this judgement by pattern recognition alone, ...&lt;br&gt;&lt;br&gt;&lt;small&gt;reposts: 1 · likes: 4&lt;/small&gt;</description>
+      <pubDate>Tue, 01 Dec 2026 05:08:15 -0500</pubDate>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:v2w57pj5l6awjnpmsl7wvn35/bafkreidlezjnt4voyn3odfrjlgbg3sjrcbvlp27ahnhc67myh5fo7pajgm" medium="image" type="image/jpeg" />
+      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:v2w57pj5l6awjnpmsl7wvn35/bafkreidlezjnt4voyn3odfrjlgbg3sjrcbvlp27ahnhc67myh5fo7pajgm" type="image/jpeg" length="0" />
+      <source url="https://doi.org">doi.org</source>
+    </item>
+    <item>
+      <title>KEEP: Dynamic Expert Sparsification for Mixture-of-Experts Models</title>
+      <link>https://arxiv.org/abs/2611.36547</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.36547</guid>
+      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreiemkrep5uuqnmyej5hpuks7xpp3pbir2ztxcai3nbcespntb5aa4a" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;ArXiv link for KEEP: Dynamic Expert Sparsification for Mixture-of-Experts Models&lt;br&gt;&lt;br&gt;&lt;small&gt;reposts: 1 · likes: 2&lt;/small&gt;</description>
+      <pubDate>Tue, 01 Dec 2026 05:08:15 -0500</pubDate>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreiemkrep5uuqnmyej5hpuks7xpp3pbir2ztxcai3nbcespntb5aa4a" medium="image" type="image/jpeg" />
+      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreiemkrep5uuqnmyej5hpuks7xpp3pbir2ztxcai3nbcespntb5aa4a" type="image/jpeg" length="0" />
+      <source url="https://arxiv.org">arxiv.org</source>
+    </item>
     <item>
       <title>Letting Models Manage Their Own Context: Where We Stand</title>
       <link>https://arxiv.org/abs/2611.34147</link>
@@ -453,36 +483,6 @@
       <pubDate>Sun, 15 Nov 2026 05:09:56 -0500</pubDate>
       <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:k6tyghnuicddudfx662mlylh/bafkreifpbkhrznxfx6r3fk26366lt7fwx3zzxofpoulw4wd5zdet7rpza4" medium="image" type="image/jpeg" />
       <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:k6tyghnuicddudfx662mlylh/bafkreifpbkhrznxfx6r3fk26366lt7fwx3zzxofpoulw4wd5zdet7rpza4" type="image/jpeg" length="0" />
-      <source url="https://arxiv.org">arxiv.org</source>
-    </item>
-    <item>
-      <title>Cited but Unused: Parametric Provenance in Retrieval-Augmented Generation</title>
-      <link>https://arxiv.org/abs/2611.17161</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.17161</guid>
-      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:r2id5ogmv3mwkflk4vrl7kjl/bafkreigc4ofbn4qhcdzeaiy7q2h4qsynlyzvuzqcxetqfipq4bamvd2n2i" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;Retrieval-augmented generation systems attach citations to attribute claims to their sources. These citations frequently misstate provenance, and standard verification cannot detect this. We measure p...&lt;br&gt;&lt;br&gt;&lt;small&gt; 🔥 · reposts: 1 · likes: 2&lt;/small&gt;</description>
-      <pubDate>Sun, 15 Nov 2026 05:09:56 -0500</pubDate>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:r2id5ogmv3mwkflk4vrl7kjl/bafkreigc4ofbn4qhcdzeaiy7q2h4qsynlyzvuzqcxetqfipq4bamvd2n2i" medium="image" type="image/jpeg" />
-      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:r2id5ogmv3mwkflk4vrl7kjl/bafkreigc4ofbn4qhcdzeaiy7q2h4qsynlyzvuzqcxetqfipq4bamvd2n2i" type="image/jpeg" length="0" />
-      <source url="https://arxiv.org">arxiv.org</source>
-    </item>
-    <item>
-      <title>Emergent Representations of Program Semantics in Language Models Trained on Programs</title>
-      <link>https://arxiv.org/abs/2305.11169</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2305.11169</guid>
-      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zfo3ww2suaikfjuho3lvs7zs/bafkreid5ef6vsscqwei75f6d6ixwxru7unutp2iqw6zabq2c7k3hykpboq" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;We present evidence that language models (LMs) of code can learn to represent the formal semantics of programs, despite being trained only to perform next-token prediction. Specifically, we train a Tr...&lt;br&gt;&lt;br&gt;&lt;small&gt; 🔥🔥🔥🔥🔥🔥🔥 · reposts: 0 · likes: 17&lt;/small&gt;</description>
-      <pubDate>Sat, 14 Nov 2026 05:09:27 -0500</pubDate>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zfo3ww2suaikfjuho3lvs7zs/bafkreid5ef6vsscqwei75f6d6ixwxru7unutp2iqw6zabq2c7k3hykpboq" medium="image" type="image/jpeg" />
-      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zfo3ww2suaikfjuho3lvs7zs/bafkreid5ef6vsscqwei75f6d6ixwxru7unutp2iqw6zabq2c7k3hykpboq" type="image/jpeg" length="0" />
-      <source url="https://arxiv.org">arxiv.org</source>
-    </item>
-    <item>
-      <title>Reward-Driven Collider Physics Challenges for Self-Improving Agentic AI via Reinforcement Learning</title>
-      <link>https://arxiv.org/abs/2611.15885</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.15885</guid>
-      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreidyehcqrx3icl5y25e25cofmzsrs54ga3ohe4sxcuxbij6hyp4j24" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;ArXiv link for Reward-Driven Collider Physics Challenges for Self-Improving Agentic AI via Reinforcement Learning&lt;br&gt;&lt;br&gt;&lt;small&gt; 🔥🔥🔥 · reposts: 1 · likes: 6&lt;/small&gt;</description>
-      <pubDate>Sat, 14 Nov 2026 05:09:27 -0500</pubDate>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreidyehcqrx3icl5y25e25cofmzsrs54ga3ohe4sxcuxbij6hyp4j24" medium="image" type="image/jpeg" />
-      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreidyehcqrx3icl5y25e25cofmzsrs54ga3ohe4sxcuxbij6hyp4j24" type="image/jpeg" length="0" />
       <source url="https://arxiv.org">arxiv.org</source>
     </item>
   </channel>
