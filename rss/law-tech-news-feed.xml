@@ -5,8 +5,16 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 16:56:06 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 17:55:53 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Jensen Huang’s congressional gauntlet is just getting started</title>
+      <link>https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill</link>
+      <guid isPermaLink="true">https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill</guid>
+      <description>Nvidia&amp;#x27;s newly reinstated CEO Jensen Huang began a blockbuster week on Capitol Hill in chaos. As he entered the Rayburn House Office Building, he was quickly swarmed by reporters lining the hall and waiting for his arrival, shouting questions about the company&amp;#x27;s compliance with AI chip export controls and national security concerns connected to his [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.theverge.com/rss/index.xml&lt;/small&gt;</description>
+      <pubDate>Tue, 01 Dec 2026 22:53:54 +0000</pubDate>
+      <source url="https://www.theverge.com">www.theverge.com</source>
+    </item>
     <item>
       <title>AI Is Making Cyberattacks Faster. Can Your Law Firm Keep Up?</title>
       <link>https://abovethelaw.com/2026/12/ai-is-making-cyberattacks-faster-can-your-law-firm-keep-up/</link>
@@ -4371,14 +4379,6 @@
       <guid isPermaLink="true">https://www.theverge.com/transportation/1017435/nhtsa-autonomous-vehicle-cyan-lighting-fmvss</guid>
       <description>After years of debating how driverless cars should tell the world no one is at the wheel - flashing text, audio alerts, custom lights - the feds just stepped in with a single answer: cyan. The National Highway Traffic Safety Administration released proposed changes to Federal Motor Vehicle Safety Standard (FMVSS) No. 108, specifically rewriting [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.theverge.com/rss/index.xml&lt;/small&gt;</description>
       <pubDate>Fri, 23 Oct 2026 15:24:45 +0000</pubDate>
-      <source url="https://www.theverge.com">www.theverge.com</source>
-    </item>
-    <item>
-      <title>Meta delays new business terms after publisher pushback on AI scraping</title>
-      <link>https://www.theverge.com/tech/1017450/meta-business-terms-delayed-ai-scraping</link>
-      <guid isPermaLink="true">https://www.theverge.com/tech/1017450/meta-business-terms-delayed-ai-scraping</guid>
-      <description>Meta is delaying the enforcement of its new business terms after publishers raised concerns that they could allow the company to scrape news sites for AI training, as reported earlier by Fast Company. In a statement to The Verge, Meta spokesperson Daniel Roberts says the terms will go into effect on November 20th &amp;quot;to allow [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.theverge.com/rss/index.xml&lt;/small&gt;</description>
-      <pubDate>Fri, 23 Oct 2026 14:47:41 +0000</pubDate>
       <source url="https://www.theverge.com">www.theverge.com</source>
     </item>
   </channel>
