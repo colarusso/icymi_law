@@ -5,8 +5,18 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 10:56:06 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 11:56:06 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Privacy's Defenders Podcast: Privacy's Relay Race</title>
+      <link>https://www.eff.org/deeplinks/2026/11/privacys-defenders-podcast-privacys-relay-race</link>
+      <guid isPermaLink="true">https://www.eff.org/deeplinks/2026/11/privacys-defenders-podcast-privacys-relay-race</guid>
+      <description>After 9/11, the FBI turned National Security Letters – a tool previously used sparingly to track spies – into a massive, secret program without judicial oversight. Companies receiving NSLs were ordered to produce customers’ records and never tell anyone, ever. A decade later, a small phone company called CREDO Mobile and a website protection company called Cloudflare decided to fight back. Each asked EFF to represent them; both were countersued by the government and remained EFF’s secret clients – even secret from each other – for more than six years. Today, a quarter-century after the Patriot Act, many of the surveillance technologies authorized in that moment are being used against people in the U.S., including those exercising their rights to protest and organize, and those simply trying to live their lives without being swept up by ICE. And as the AI era explodes, those technologies are becoming faster, cheaper, and more efficient. So the work to protect your privacy remains critical, even as EFF’s baton is passed to a new leader. Welcome to the fifth and final episode of “Privacy’s Defenders,” a podcast about the people – lawyers, journalists, hackers, and others – who’ve fought to secure your digital liberties since before most people even knew what the internet was. %3Ciframe%20height%3D%2252px%22%20width%3D%22100%25%22%20frameborder%3D%22no%22%20scrolling%3D%22no%22%20seamless%3D%22%22%20src%3D%22https%3A%2F%2Fplayer.simplecast.com%2F5535db88-49d1-4413-8767-7826a8c3e086%3Fdark%3Dtrue%26amp%3Bcolor%3D000000%22%20allow%3D%22autoplay%22%3E%3C%2Fiframe%3E Privacy info. This embed will serve content from simplecast.com (You can also find this episode on the Internet Archive and on YouTube.) In this episode, former EFF Executive Director Cindy Cohn talks with former EFF lawyer Matt Zimmerman, investigative journalist Jennifer Valentino-DeVries, and former Cloudflare Chief Legal Officer Doug Kramer about the sealed-courtroom battles over NSLs, which eventually led to the gag orders being ruled unconstitutional and to Congress scaling them back. Then Cindy is joined by current EFF Executive Director Nicole Ozer for a look to the future. Nicole previously led the ACLU of Northern California&amp;#x27;s Technology and Civil Liberties program for more than 20 years. In that time, she and Cindy were &amp;quot;partners in good&amp;quot; as the two organizations worked side by side on key privacy litigation and legislation. Nicole says the fight for privacy is never lost, but never completely won either: &amp;quot;It&amp;#x27;s not a sprint or a marathon. It&amp;#x27;s a relay race.&amp;quot; It&amp;#x27;s the story of secret spying and gag orders, the rapid evolution of government surveillance, and the long arc of the struggle to protect your privacy and give you control over your digital life. The “Privacy’s Defenders” podcast is a follow-up to Cindy’s book, “Privacy’s Defender: My Thirty-Year Fight Against Digital Surveillance,” bringing to life pivotal moments in the voices of those who fought for your rights. Sales of “Privacy’s Defender” benefit EFF, so pick up your copy today! Joanne Elgart Jennings co-produced and created this podcast. Jarrod Sport co-produced, mixed, and mastered it. Corinne Ruff is our story editor. We had additional help from Rachel Estabrook and Alison Broverman. The original music was composed and performed by Nat Keefe of Hot Buttered Rum with Ben Andrews on the fiddle.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.eff.org/rss/updates.xml&lt;/small&gt;</description>
+      <pubDate>Tue, 01 Dec 2026 16:00:36 +0000</pubDate>
+      <media:content url="https://www.eff.org/files/banner_library/pd-podcast-banner.png" medium="image" type="image/png" />
+      <enclosure url="https://www.eff.org/files/banner_library/pd-podcast-banner.png" type="image/png" length="0" />
+      <source url="https://www.eff.org">www.eff.org</source>
+    </item>
     <item>
       <title>Nvidia’s Jensen Huang to Face Questions From Lawmakers in Hearing on Capitol Hill</title>
       <link>https://www.nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html</link>
@@ -4368,14 +4378,6 @@
       <description>Learning AI can seem like standing outside a dungeon while everyone else knows the way through. You can learn the game one encounter at a time. The post Leveling Up With AI In Civil Defense: A Dungeons And Dragons Adventure For The Defense Team appeared first on Above the Law.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://abovethelaw.com/feed/&lt;/small&gt;</description>
       <pubDate>Thu, 22 Oct 2026 19:03:00 +0000</pubDate>
       <source url="https://abovethelaw.com">abovethelaw.com</source>
-    </item>
-    <item>
-      <title>The Foundations of Scalable AI</title>
-      <link>https://www.technologyreview.com/2026/10/22/1146103/the-foundations-of-scalable-ai/</link>
-      <guid isPermaLink="true">https://www.technologyreview.com/2026/10/22/1146103/the-foundations-of-scalable-ai/</guid>
-      <description>A scalable AI system requires a strong foundation. Data, engineering, platforms, operating models, and governance must converge to work as one. This session from MIT Technology Review&amp;amp;#8217;s EmTech Future conference explores what it takes to build that foundation in a highly regulated environment and how a responsible, trustworthy implementation can turn emerging capabilities, including agentic&amp;amp;#8230;&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.technologyreview.com/feed/&lt;/small&gt;</description>
-      <pubDate>Thu, 22 Oct 2026 18:48:04 +0000</pubDate>
-      <source url="https://www.technologyreview.com">www.technologyreview.com</source>
     </item>
   </channel>
 </rss>
