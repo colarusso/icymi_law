@@ -5,8 +5,16 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 18:55:50 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 19:56:02 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The Cahill–DLA Piper Rumors Just Got Serious — See Also</title>
+      <link>https://abovethelaw.com/2026/11/the-cahill-dla-piper-rumors-just-got-serious-see-also/</link>
+      <guid isPermaLink="true">https://abovethelaw.com/2026/11/the-cahill-dla-piper-rumors-just-got-serious-see-also/</guid>
+      <description>Merger Talks: Cahill and DLA Piper have a chat. Belated Thanksgiving: Linklaters announced a match right before the holiday. The Eagle Has Crashed: &amp;quot;Eagle&amp;quot; Ed Martin flops in bid to escape DC Bar reckoning. Private Equity Pause: Major law firms reassess their strategies before jumping into PE investment. Amazon Enters The Chat: AWS launches legal AI workspace. The post The Cahill–DLA Piper Rumors Just Got Serious &amp;amp;#8212; See Also appeared first on Above the Law.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://abovethelaw.com/feed/&lt;/small&gt;</description>
+      <pubDate>Tue, 01 Dec 2026 00:29:00 +0000</pubDate>
+      <source url="https://abovethelaw.com">abovethelaw.com</source>
+    </item>
     <item>
       <title>Amazon Becomes the Fifth Tech Giant to Target Legal — Along With the Productivity Tools Lawyers Use Every Day</title>
       <link>https://www.lawnext.com/2026/11/amazon-becomes-the-fifth-tech-giant-to-target-legal-along-with-the-productivity-tools-lawyers-use-every-day.html</link>
@@ -4372,16 +4380,6 @@
       <media:content url="https://www.eff.org/files/banner_library/og-ssd-logo.png" medium="image" type="image/png" />
       <enclosure url="https://www.eff.org/files/banner_library/og-ssd-logo.png" type="image/png" length="0" />
       <source url="https://www.eff.org">www.eff.org</source>
-    </item>
-    <item>
-      <title>Trump's green card curbs test Indian tech workers' American dream</title>
-      <link>https://www.bbc.co.uk/news/articles/cqj34j7dk771o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="true">https://www.bbc.co.uk/news/articles/cqj34j7dk771o?at_medium=RSS&amp;at_campaign=rss</guid>
-      <description>With immigration curbs and tech firms cutting foreign hiring, US residency is becoming a distant dream for many Indians.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://feeds.bbci.co.uk/news/technology/rss.xml&lt;/small&gt;</description>
-      <pubDate>Wed, 21 Oct 2026 23:06:37 +0000</pubDate>
-      <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/51e1/live/804b8da0-cc6e-11f1-baeb-8d65d4bcd7ab.jpg" medium="image" type="image/jpeg" />
-      <enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/51e1/live/804b8da0-cc6e-11f1-baeb-8d65d4bcd7ab.jpg" type="image/jpeg" length="0" />
-      <source url="https://www.bbc.co.uk">www.bbc.co.uk</source>
     </item>
   </channel>
 </rss>
