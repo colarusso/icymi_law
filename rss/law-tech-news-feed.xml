@@ -5,8 +5,24 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 15:56:16 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 16:56:06 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>AI Is Making Cyberattacks Faster. Can Your Law Firm Keep Up?</title>
+      <link>https://abovethelaw.com/2026/12/ai-is-making-cyberattacks-faster-can-your-law-firm-keep-up/</link>
+      <guid isPermaLink="true">https://abovethelaw.com/2026/12/ai-is-making-cyberattacks-faster-can-your-law-firm-keep-up/</guid>
+      <description>The encouraging news is that defending against AI-powered cyberattacks does not necessarily require an entirely new cybersecurity strategy. The post AI Is Making Cyberattacks Faster. Can Your Law Firm Keep Up? appeared first on Above the Law.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://abovethelaw.com/feed/&lt;/small&gt;</description>
+      <pubDate>Tue, 01 Dec 2026 21:44:00 +0000</pubDate>
+      <source url="https://abovethelaw.com">abovethelaw.com</source>
+    </item>
+    <item>
+      <title>Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder</title>
+      <link>https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/</guid>
+      <description>Forty-two state attorneys general are trying to block Character.AI&amp;#x27;s data sales deal, arguing that the buyer would not be obligated to honor the chatbot&amp;#x27;s privacy policy.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://techcrunch.com/feed/&lt;/small&gt;</description>
+      <pubDate>Tue, 01 Dec 2026 21:21:29 +0000</pubDate>
+      <source url="https://techcrunch.com">techcrunch.com</source>
+    </item>
     <item>
       <title>On LawNext: Ed Walters on Clio’s AI Bet — ‘Across Every Dimension, It Worked’</title>
       <link>https://www.lawnext.com/2026/12/on-lawnext-ed-walters-on-clios-ai-bet-across-every-dimension-it-worked.html</link>
@@ -4364,22 +4380,6 @@
       <description>Meta is delaying the enforcement of its new business terms after publishers raised concerns that they could allow the company to scrape news sites for AI training, as reported earlier by Fast Company. In a statement to The Verge, Meta spokesperson Daniel Roberts says the terms will go into effect on November 20th &amp;quot;to allow [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.theverge.com/rss/index.xml&lt;/small&gt;</description>
       <pubDate>Fri, 23 Oct 2026 14:47:41 +0000</pubDate>
       <source url="https://www.theverge.com">www.theverge.com</source>
-    </item>
-    <item>
-      <title>Netflix can’t fire its way out of this downward spiral</title>
-      <link>https://www.theverge.com/streaming/1017304/netflix-layoffs-bela-bajaria-peter-rice-dan-lin-doug-belgrad</link>
-      <guid isPermaLink="true">https://www.theverge.com/streaming/1017304/netflix-layoffs-bela-bajaria-peter-rice-dan-lin-doug-belgrad</guid>
-      <description>Netflix co-CEOs Ted Sarandos and Greg Peters assured investors this week that they have nothing to be concerned about. Sure, the company was going to lay off 1,000 employees, downsizing its product, tech, and legal departments, and was ousting its chief content officer, film chairman, and film vice president. But it had also hired a [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.theverge.com/rss/index.xml&lt;/small&gt;</description>
-      <pubDate>Fri, 23 Oct 2026 13:00:00 +0000</pubDate>
-      <source url="https://www.theverge.com">www.theverge.com</source>
-    </item>
-    <item>
-      <title>Morning Docket: 10.23.26</title>
-      <link>https://abovethelaw.com/2026/10/morning-docket-10-23-26/</link>
-      <guid isPermaLink="true">https://abovethelaw.com/2026/10/morning-docket-10-23-26/</guid>
-      <description>* Trump ordered to testify under oath in his lawsuit against the BBC. So... that&amp;#x27;s probably going to be the end of that lawsuit. [BBC] * Dutch spies flipping a Russian agent, giving them access to Jared Kushner&amp;#x27;s phone that Russian spies had hacked to reveal payments from Middle East leaders sounds like the plot of a Bond movie. Hey, remember how Hillary Clinton had some soup recipes on a private email server? [Vanity Fair] * Circuit removes judge over AI errors. [Law360] * Skadden &amp;amp;#38; Gibson Dunn helped Mark Zuckerberg keep his house. [Bloomberg Law News] * Trump pardoned man after his company signed Alina Habba to a $50 million deal. [ABA Journal] * Legora valued at $8.8B. [Legal Cheek] * Google&amp;#x27;s AI summary function strikes again! This time inventing a fake law review article and forcing users to read about it before the actual search results that would prove it doesn&amp;#x27;t exist. [Volokh Conspiracy] The post Morning Docket: 10.23.26 appeared first on Above the Law.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://abovethelaw.com/feed/&lt;/small&gt;</description>
-      <pubDate>Fri, 23 Oct 2026 12:48:47 +0000</pubDate>
-      <source url="https://abovethelaw.com">abovethelaw.com</source>
     </item>
   </channel>
 </rss>
