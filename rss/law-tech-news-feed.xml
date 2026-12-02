@@ -5,8 +5,16 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 15:55:56 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 16:55:54 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Law Schools Are Bracing For Another Wild Year</title>
+      <link>https://abovethelaw.com/2026/12/law-schools-are-bracing-for-another-wild-year/</link>
+      <guid isPermaLink="true">https://abovethelaw.com/2026/12/law-schools-are-bracing-for-another-wild-year/</guid>
+      <description>Accreditation upheaval, federal pressure, loan caps, and AI are all arriving at once. The post Law Schools Are Bracing For Another Wild Year appeared first on Above the Law.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://abovethelaw.com/feed/&lt;/small&gt;</description>
+      <pubDate>Wed, 02 Dec 2026 21:04:00 +0000</pubDate>
+      <source url="https://abovethelaw.com">abovethelaw.com</source>
+    </item>
     <item>
       <title>Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’</title>
       <link>https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/</link>
@@ -4368,16 +4376,6 @@
       <description>Forwarding Fail: Freshfields global managing partner accidentally forwarded a thread about spinning off the firm&amp;#x27;s AI unit. AI keeps exposing cyber vulnerabilities... even when they&amp;#x27;re between the keyboard and the chair. Weil They Ever Find Someone?: About a month after insisting it was &amp;quot;not engaged in merger discussions with any firm,&amp;quot; Weil Gotshal it came out that the firm was hammering out a memorandum of understanding with a merger partner.... And then that deal with Willkie Farr collapsed. Department Of Health And Hallucination Services: The Federal Labor Relations Authority found that 35 of the 42 legal and record citations in HHS&amp;#x27;s brief were fictitious, erroneous, or irrelevant. Whataboutism: Defenders of former White House Press Secretary Katie Zacharia keep pointing out that Hillary Clinton and Kamala Harris also failed bar exams, which would be relevant if her problem was failing the bar. No Kidding: Speaking at Catholic University&amp;#x27;s law school, Justice Elena Kagan said the Court &amp;quot;has kind of blinded itself to the very deleterious effect of their rulings&amp;quot; on the political system, from partisan gerrymandering to campaign finance. Judge Not, Lest Ye Notice: Associate Attorney General Stan Woodward moved to disqualify Judge Ana Reyes after she pointed out the government blatantly violating the law.... then the DC Preservation League alerted the judge that the president had called her &amp;quot;a crazed lunatic&amp;quot; hours before the hearing. Yale Law School, Folks!: Yale Law grads Vivek Ramaswamy and JD Vance are defending a campaign ad starring Amy Acton&amp;#x27;s mother, who lost custody of her kids after her husband sexually abused the candidate as a child. Please Govern Yourself Accordingly: We asked readers for the four words most likely to terrify an attorney, and the contenders run the gamut from &amp;quot;Your draft didn&amp;#x27;t save&amp;quot; to &amp;quot;Per my prior correspondence.&amp;quot; Law Student Says Game Day Pressure Is Nothing Compared To Law School, Which Tracks: This kid&amp;#x27;s got a lot on his plate. The post Law Firm Leaks &amp;amp;#8212; See Generally appeared first on Above the Law.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://abovethelaw.com/feed/&lt;/small&gt;</description>
       <pubDate>Sun, 25 Oct 2026 23:55:00 +0000</pubDate>
       <source url="https://abovethelaw.com">abovethelaw.com</source>
-    </item>
-    <item>
-      <title>Anthropic sued for allegedly using 274 Elvis Presley songs to train AI models</title>
-      <link>https://www.theguardian.com/us-news/2026/oct/25/elvis-presley-anthropic-lawsuit-ai-models-music</link>
-      <guid isPermaLink="true">https://www.theguardian.com/us-news/2026/oct/25/elvis-presley-anthropic-lawsuit-ai-models-music</guid>
-      <description>Authentic Brands Group says AI company infringed on rights of songs by the King such as Can’t Help Falling in LoveThe owners of Elvis Presley’s music catalogue are suing artificial intelligence (AI) company Anthropic for allegedly using Presley’s songs to train their models without permission.Authentic Brands Group, the licensing organization that has ownership of both Presley’s music and likeness, is accusing Anthropic of infringing on the rights of 274 songs by Presley. The lawsuit, first reported by Billboard, was filed on Friday. Continue reading...&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.theguardian.com/us/technology/rss&lt;/small&gt;</description>
-      <pubDate>Sun, 25 Oct 2026 18:25:59 +0000</pubDate>
-      <media:content url="https://i.guim.co.uk/img/media/84aa6ec87e3e6db19123ab53bff1786594581607/0_358_2832_2265/master/2832.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=b314d5ff58cb339d8ba3616e98aa3000" medium="image" type="image/jpeg" />
-      <enclosure url="https://i.guim.co.uk/img/media/84aa6ec87e3e6db19123ab53bff1786594581607/0_358_2832_2265/master/2832.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=b314d5ff58cb339d8ba3616e98aa3000" type="image/jpeg" length="0" />
-      <source url="https://www.theguardian.com">www.theguardian.com</source>
     </item>
   </channel>
 </rss>
