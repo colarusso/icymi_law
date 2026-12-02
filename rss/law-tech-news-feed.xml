@@ -5,8 +5,16 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 14:56:06 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 15:55:56 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’</title>
+      <link>https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/</guid>
+      <description>The Senator&amp;#x27;s warning comes at a time when AI is front-of-mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://techcrunch.com/feed/&lt;/small&gt;</description>
+      <pubDate>Wed, 02 Dec 2026 20:46:53 +0000</pubDate>
+      <source url="https://techcrunch.com">techcrunch.com</source>
+    </item>
     <item>
       <title>Spellbook Unveils New Brand Identity, Positions Itself as ‘Infrastructure for Contracts’</title>
       <link>https://www.lawnext.com/2026/12/spellbook-unveils-new-brand-identity-positions-itself-as-infrastructure-for-contracts.html</link>
@@ -4370,14 +4378,6 @@
       <media:content url="https://i.guim.co.uk/img/media/84aa6ec87e3e6db19123ab53bff1786594581607/0_358_2832_2265/master/2832.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=b314d5ff58cb339d8ba3616e98aa3000" medium="image" type="image/jpeg" />
       <enclosure url="https://i.guim.co.uk/img/media/84aa6ec87e3e6db19123ab53bff1786594581607/0_358_2832_2265/master/2832.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=b314d5ff58cb339d8ba3616e98aa3000" type="image/jpeg" length="0" />
       <source url="https://www.theguardian.com">www.theguardian.com</source>
-    </item>
-    <item>
-      <title>Can machines be war criminals?</title>
-      <link>https://www.vox.com/future-perfect/507570/ai-weapons-war-crime-responsibility</link>
-      <guid isPermaLink="true">https://www.vox.com/future-perfect/507570/ai-weapons-war-crime-responsibility</guid>
-      <description>On the first day of its war against Iran, the United States killed 123 children when it targeted and struck an elementary school.&amp;amp;#160; The strikes, ultimately approved by humans, were facilitated by the US’s Maven Smart System, an AI-enabled software platform developed by Palantir Technologies that allows the military to aggregate, organize, and process battlefield [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.vox.com/rss/index.xml&lt;/small&gt;</description>
-      <pubDate>Sun, 25 Oct 2026 10:00:00 +0000</pubDate>
-      <source url="https://www.vox.com">www.vox.com</source>
     </item>
   </channel>
 </rss>
