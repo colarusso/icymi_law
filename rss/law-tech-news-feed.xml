@@ -5,8 +5,18 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 17:55:50 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 18:55:58 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>What we've learned and what we still don't know as Jensen Huang appears for public hearing</title>
+      <link>https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="true">https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&amp;at_campaign=rss</guid>
+      <description>The Nvidia boss is set to be questioned again in a US Senate hearing on Thursday.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://feeds.bbci.co.uk/news/technology/rss.xml&lt;/small&gt;</description>
+      <pubDate>Wed, 02 Dec 2026 23:42:43 +0000</pubDate>
+      <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa1/live/afee4db0-eea9-11f1-82d5-51079f518ba6.jpg" medium="image" type="image/jpeg" />
+      <enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa1/live/afee4db0-eea9-11f1-82d5-51079f518ba6.jpg" type="image/jpeg" length="0" />
+      <source url="https://www.bbc.co.uk">www.bbc.co.uk</source>
+    </item>
     <item>
       <title>Law Schools Are Bracing For Another Wild Year</title>
       <link>https://abovethelaw.com/2026/12/law-schools-are-bracing-for-another-wild-year/</link>
@@ -4368,14 +4378,6 @@
       <description>The post Cybersecurity CEO Indicted for Allegedly Scamming Millions From Ransomware Victims appeared first on ProPublica.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.propublica.org/feeds/propublica/main&lt;/small&gt;</description>
       <pubDate>Mon, 26 Oct 2026 09:00:00 +0000</pubDate>
       <source url="https://www.propublica.org">www.propublica.org</source>
-    </item>
-    <item>
-      <title>Law Firm Leaks — See Generally</title>
-      <link>https://abovethelaw.com/2026/10/law-firm-leaks-see-generally/</link>
-      <guid isPermaLink="true">https://abovethelaw.com/2026/10/law-firm-leaks-see-generally/</guid>
-      <description>Forwarding Fail: Freshfields global managing partner accidentally forwarded a thread about spinning off the firm&amp;#x27;s AI unit. AI keeps exposing cyber vulnerabilities... even when they&amp;#x27;re between the keyboard and the chair. Weil They Ever Find Someone?: About a month after insisting it was &amp;quot;not engaged in merger discussions with any firm,&amp;quot; Weil Gotshal it came out that the firm was hammering out a memorandum of understanding with a merger partner.... And then that deal with Willkie Farr collapsed. Department Of Health And Hallucination Services: The Federal Labor Relations Authority found that 35 of the 42 legal and record citations in HHS&amp;#x27;s brief were fictitious, erroneous, or irrelevant. Whataboutism: Defenders of former White House Press Secretary Katie Zacharia keep pointing out that Hillary Clinton and Kamala Harris also failed bar exams, which would be relevant if her problem was failing the bar. No Kidding: Speaking at Catholic University&amp;#x27;s law school, Justice Elena Kagan said the Court &amp;quot;has kind of blinded itself to the very deleterious effect of their rulings&amp;quot; on the political system, from partisan gerrymandering to campaign finance. Judge Not, Lest Ye Notice: Associate Attorney General Stan Woodward moved to disqualify Judge Ana Reyes after she pointed out the government blatantly violating the law.... then the DC Preservation League alerted the judge that the president had called her &amp;quot;a crazed lunatic&amp;quot; hours before the hearing. Yale Law School, Folks!: Yale Law grads Vivek Ramaswamy and JD Vance are defending a campaign ad starring Amy Acton&amp;#x27;s mother, who lost custody of her kids after her husband sexually abused the candidate as a child. Please Govern Yourself Accordingly: We asked readers for the four words most likely to terrify an attorney, and the contenders run the gamut from &amp;quot;Your draft didn&amp;#x27;t save&amp;quot; to &amp;quot;Per my prior correspondence.&amp;quot; Law Student Says Game Day Pressure Is Nothing Compared To Law School, Which Tracks: This kid&amp;#x27;s got a lot on his plate. The post Law Firm Leaks &amp;amp;#8212; See Generally appeared first on Above the Law.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://abovethelaw.com/feed/&lt;/small&gt;</description>
-      <pubDate>Sun, 25 Oct 2026 23:55:00 +0000</pubDate>
-      <source url="https://abovethelaw.com">abovethelaw.com</source>
     </item>
   </channel>
 </rss>
