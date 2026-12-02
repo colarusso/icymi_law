@@ -5,8 +5,38 @@
     <link>https://icymilaw.org/#aipapers</link>
     <description>Popular AI paper-like links shared recently on Bluesky.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 05:08:15 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 05:08:54 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/aipapers.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Eight weeks of stealth AI persuasion has little effect on political views: A field experiment</title>
+      <link>https://arxiv.org/abs/2611.36730</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.36730</guid>
+      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:weypikbrwodr2fsanloqjx6s/bafkreid2igg2nszsqfcgmgodcyiwambgidqap7cyjdwjqqwhk5dr2i4hsa" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;Many fear that artificial intelligence chatbots could undermine democracy by persuading their users, but existing evidence comes largely from survey experiments in which participants are assigned to h...&lt;br&gt;&lt;br&gt;&lt;small&gt; 🔥🔥🔥🔥🔥 · reposts: 7 · likes: 18&lt;/small&gt;</description>
+      <pubDate>Wed, 02 Dec 2026 05:08:54 -0500</pubDate>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:weypikbrwodr2fsanloqjx6s/bafkreid2igg2nszsqfcgmgodcyiwambgidqap7cyjdwjqqwhk5dr2i4hsa" medium="image" type="image/jpeg" />
+      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:weypikbrwodr2fsanloqjx6s/bafkreid2igg2nszsqfcgmgodcyiwambgidqap7cyjdwjqqwhk5dr2i4hsa" type="image/jpeg" length="0" />
+      <source url="https://arxiv.org">arxiv.org</source>
+    </item>
+    <item>
+      <title>Human-Like Generalization of Risk Preferences in LLMs</title>
+      <link>https://arxiv.org/abs/2611.36627</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.36627</guid>
+      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreieeae26pwzho3e3knz7ztye222syjukbfth3riy5macwiiumfkmlm" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;ArXiv link for Human-Like Generalization of Risk Preferences in LLMs&lt;br&gt;&lt;br&gt;&lt;small&gt; 🔥 · reposts: 2 · likes: 3&lt;/small&gt;</description>
+      <pubDate>Wed, 02 Dec 2026 05:08:54 -0500</pubDate>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreieeae26pwzho3e3knz7ztye222syjukbfth3riy5macwiiumfkmlm" medium="image" type="image/jpeg" />
+      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreieeae26pwzho3e3knz7ztye222syjukbfth3riy5macwiiumfkmlm" type="image/jpeg" length="0" />
+      <source url="https://arxiv.org">arxiv.org</source>
+    </item>
+    <item>
+      <title>Can AI Agents Find Flaws in Cryptographic Proofs?</title>
+      <link>https://arxiv.org/abs/2611.38656</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.38656</guid>
+      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:evohytl6r7kylpsk5v4q7iyc/bafkreibmwume2q2jvfyf5jvz62lbuyuyxmwh2ewnlggfcjyro263dps63m" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;AI agents perform well in software security, where a candidate finding can be validated by machine feedback such as a crash. Proof auditing offers no such oracle: judging a flaw takes expert reasoning...&lt;br&gt;&lt;br&gt;&lt;small&gt; 🔥 · reposts: 2 · likes: 3&lt;/small&gt;</description>
+      <pubDate>Wed, 02 Dec 2026 05:08:54 -0500</pubDate>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:evohytl6r7kylpsk5v4q7iyc/bafkreibmwume2q2jvfyf5jvz62lbuyuyxmwh2ewnlggfcjyro263dps63m" medium="image" type="image/jpeg" />
+      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:evohytl6r7kylpsk5v4q7iyc/bafkreibmwume2q2jvfyf5jvz62lbuyuyxmwh2ewnlggfcjyro263dps63m" type="image/jpeg" length="0" />
+      <source url="https://arxiv.org">arxiv.org</source>
+    </item>
     <item>
       <title>ResonAIte: a validated Repository of Emotional SOcial Nonverbal AI-generated Tonal Expressions</title>
       <link>https://osf.io/hb4s2</link>
@@ -453,36 +483,6 @@
       <pubDate>Mon, 16 Nov 2026 05:07:42 -0500</pubDate>
       <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:ldimjs2u63o7r5xbjzbifwmr/bafkreifa2wylk6yt7yvshmvvwedptaubw7glvquzoen5u5xnqmu7isayhm" medium="image" type="image/jpeg" />
       <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:ldimjs2u63o7r5xbjzbifwmr/bafkreifa2wylk6yt7yvshmvvwedptaubw7glvquzoen5u5xnqmu7isayhm" type="image/jpeg" length="0" />
-      <source url="https://arxiv.org">arxiv.org</source>
-    </item>
-    <item>
-      <title>Fast, but incomplete and inaccurate.pdf</title>
-      <link>https://osf.io/ghxn3/files/yqaju</link>
-      <guid isPermaLink="true">https://osf.io/ghxn3/files/yqaju</guid>
-      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:ychpcoqh2h2po5gv2psfeqzu/bafkreic66oxr3fjlljowrbhpvm27z3tdd7ywylecs4ir52f72ckffywcfa" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;br&gt;&lt;br&gt;&lt;small&gt;reposts: 0 · likes: 4&lt;/small&gt;</description>
-      <pubDate>Mon, 16 Nov 2026 05:07:42 -0500</pubDate>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:ychpcoqh2h2po5gv2psfeqzu/bafkreic66oxr3fjlljowrbhpvm27z3tdd7ywylecs4ir52f72ckffywcfa" medium="image" type="image/jpeg" />
-      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:ychpcoqh2h2po5gv2psfeqzu/bafkreic66oxr3fjlljowrbhpvm27z3tdd7ywylecs4ir52f72ckffywcfa" type="image/jpeg" length="0" />
-      <source url="https://osf.io">osf.io</source>
-    </item>
-    <item>
-      <title>Poison-then-Hide: Finetuning-Activated Backdoor Attack on Pretrained Vision Encoders</title>
-      <link>https://arxiv.org/abs/2611.14970</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.14970</guid>
-      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreiaxmdrdq6o2jr264k4jlbxlrl4zv4td2mnnf2xzzahkqxxjp3gifu" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;ArXiv link for Poison-then-Hide: Finetuning-Activated Backdoor Attack on Pretrained Vision Encoders&lt;br&gt;&lt;br&gt;&lt;small&gt; 🔥🔥 · reposts: 1 · likes: 6&lt;/small&gt;</description>
-      <pubDate>Sun, 15 Nov 2026 05:09:56 -0500</pubDate>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreiaxmdrdq6o2jr264k4jlbxlrl4zv4td2mnnf2xzzahkqxxjp3gifu" medium="image" type="image/jpeg" />
-      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreiaxmdrdq6o2jr264k4jlbxlrl4zv4td2mnnf2xzzahkqxxjp3gifu" type="image/jpeg" length="0" />
-      <source url="https://arxiv.org">arxiv.org</source>
-    </item>
-    <item>
-      <title>Who Pays for the Knowledge Models Copy? Model Collapse as Rogers' Paradox</title>
-      <link>https://arxiv.org/abs/2611.06022</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.06022</guid>
-      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:k6tyghnuicddudfx662mlylh/bafkreifpbkhrznxfx6r3fk26366lt7fwx3zzxofpoulw4wd5zdet7rpza4" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;Generative models trained on the output of earlier models lose knowledge across generations, rare knowledge first. The remedies that work all bring in information from outside the loop, and the theory...&lt;br&gt;&lt;br&gt;&lt;small&gt; 🔥🔥 · reposts: 0 · likes: 7&lt;/small&gt;</description>
-      <pubDate>Sun, 15 Nov 2026 05:09:56 -0500</pubDate>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:k6tyghnuicddudfx662mlylh/bafkreifpbkhrznxfx6r3fk26366lt7fwx3zzxofpoulw4wd5zdet7rpza4" medium="image" type="image/jpeg" />
-      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:k6tyghnuicddudfx662mlylh/bafkreifpbkhrznxfx6r3fk26366lt7fwx3zzxofpoulw4wd5zdet7rpza4" type="image/jpeg" length="0" />
       <source url="https://arxiv.org">arxiv.org</source>
     </item>
   </channel>
