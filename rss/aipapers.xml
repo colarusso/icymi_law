@@ -5,8 +5,36 @@
     <link>https://icymilaw.org/#aipapers</link>
     <description>Popular AI paper-like links shared recently on Bluesky.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 05:08:54 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 05:09:10 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/aipapers.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Multi-LLM Systems Exhibit Robust Semantic Collapse</title>
+      <link>https://arxiv.org/abs/2605.17193</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2605.17193</guid>
+      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:mvzxcopxl7477vdjw6fqutgh/bafkreidqmqwy3yg4tl3phag6b33z4zqxmqu4b2m6eya4gutzr2weqdsdui" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;Whether machines can originate novel content has been debated for nearly two centuries, from Lovelace&amp;#x27;s assertion that no engine can &amp;quot;originate anything&amp;quot; to Turing&amp;#x27;s question of whether a machine can ...&lt;br&gt;&lt;br&gt;&lt;small&gt; 🔥🔥🔥🔥🔥🔥 · reposts: 12 · likes: 25&lt;/small&gt;</description>
+      <pubDate>Thu, 03 Dec 2026 05:09:10 -0500</pubDate>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:mvzxcopxl7477vdjw6fqutgh/bafkreidqmqwy3yg4tl3phag6b33z4zqxmqu4b2m6eya4gutzr2weqdsdui" medium="image" type="image/jpeg" />
+      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:mvzxcopxl7477vdjw6fqutgh/bafkreidqmqwy3yg4tl3phag6b33z4zqxmqu4b2m6eya4gutzr2weqdsdui" type="image/jpeg" length="0" />
+      <source url="https://arxiv.org">arxiv.org</source>
+    </item>
+    <item>
+      <title>A Snapshot in Time: ARL Libraries, Artificial Intelligence, and E-Resource Licensing</title>
+      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7643461</link>
+      <guid isPermaLink="true">https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7643461</guid>
+      <description>This study examines how Association of Research Libraries (ARL) members are providing public-facing guidance on copyright, artificial intelligence (AI), and&lt;br&gt;&lt;br&gt;&lt;small&gt; 🔥 · reposts: 1 · likes: 8&lt;/small&gt;</description>
+      <pubDate>Thu, 03 Dec 2026 05:09:10 -0500</pubDate>
+      <source url="https://papers.ssrn.com">papers.ssrn.com</source>
+    </item>
+    <item>
+      <title>Exponential lower bounds on exact stabilizer rank of magic states</title>
+      <link>https://arxiv.org/abs/2612.02236</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.02236</guid>
+      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:tepknacn7qtpcddry35b3g2x/bafkreidqmqwy3yg4tl3phag6b33z4zqxmqu4b2m6eya4gutzr2weqdsdui" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;For the single-qubit magic state $|T\rangle = (|0\rangle + e^{iπ/4}|1\rangle)/\sqrt{2}$, we prove that the minimum number of stabilizer states in an exact linear decomposition of $|T\rangle^{\otimes n...&lt;br&gt;&lt;br&gt;&lt;small&gt;reposts: 0 · likes: 8&lt;/small&gt;</description>
+      <pubDate>Thu, 03 Dec 2026 05:09:10 -0500</pubDate>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:tepknacn7qtpcddry35b3g2x/bafkreidqmqwy3yg4tl3phag6b33z4zqxmqu4b2m6eya4gutzr2weqdsdui" medium="image" type="image/jpeg" />
+      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:tepknacn7qtpcddry35b3g2x/bafkreidqmqwy3yg4tl3phag6b33z4zqxmqu4b2m6eya4gutzr2weqdsdui" type="image/jpeg" length="0" />
+      <source url="https://arxiv.org">arxiv.org</source>
+    </item>
     <item>
       <title>Eight weeks of stealth AI persuasion has little effect on political views: A field experiment</title>
       <link>https://arxiv.org/abs/2611.36730</link>
@@ -454,36 +482,6 @@
       <description>Generative AI is already reshaping legal practice, and law schools that ignore it or ban it outright risk graduating students who are unprepared to use it and u&lt;br&gt;&lt;br&gt;&lt;small&gt; 🔥 · reposts: 3 · likes: 7&lt;/small&gt;</description>
       <pubDate>Wed, 18 Nov 2026 05:09:35 -0500</pubDate>
       <source url="https://papers.ssrn.com">papers.ssrn.com</source>
-    </item>
-    <item>
-      <title>Designing Institutions for Autonomous AI</title>
-      <link>https://arxiv.org/abs/2611.17114</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.17114</guid>
-      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:wln4abcehdwgg37snks734l5/bafkreihjvee6lwpk3otzxa4vknxsnaad43ptiehexs4e66u2sheuebq24e" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;As autonomous AI agents increasingly interact in persistent populations, their collective capabilities and alignment depend not only on individual models, but also on the institutions governing their ...&lt;br&gt;&lt;br&gt;&lt;small&gt; 🔥🔥🔥🔥 · reposts: 4 · likes: 31&lt;/small&gt;</description>
-      <pubDate>Tue, 17 Nov 2026 05:09:29 -0500</pubDate>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:wln4abcehdwgg37snks734l5/bafkreihjvee6lwpk3otzxa4vknxsnaad43ptiehexs4e66u2sheuebq24e" medium="image" type="image/jpeg" />
-      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:wln4abcehdwgg37snks734l5/bafkreihjvee6lwpk3otzxa4vknxsnaad43ptiehexs4e66u2sheuebq24e" type="image/jpeg" length="0" />
-      <source url="https://arxiv.org">arxiv.org</source>
-    </item>
-    <item>
-      <title>Darwin Godel Machine: Open-Ended Evolution of Self-Improving Agents</title>
-      <link>https://arxiv.org/abs/2505.22954?utm_source=chatgpt.com</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2505.22954?utm_source=chatgpt.com</guid>
-      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zfo3ww2suaikfjuho3lvs7zs/bafkreid5ef6vsscqwei75f6d6ixwxru7unutp2iqw6zabq2c7k3hykpboq" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;Today&amp;#x27;s AI systems have human-designed, fixed architectures and cannot autonomously and continuously improve themselves. The advance of AI could itself be automated. If done safely, that would acceler...&lt;br&gt;&lt;br&gt;&lt;small&gt; 🔥🔥🔥🔥 · reposts: 7 · likes: 23&lt;/small&gt;</description>
-      <pubDate>Mon, 16 Nov 2026 05:07:42 -0500</pubDate>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zfo3ww2suaikfjuho3lvs7zs/bafkreid5ef6vsscqwei75f6d6ixwxru7unutp2iqw6zabq2c7k3hykpboq" medium="image" type="image/jpeg" />
-      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zfo3ww2suaikfjuho3lvs7zs/bafkreid5ef6vsscqwei75f6d6ixwxru7unutp2iqw6zabq2c7k3hykpboq" type="image/jpeg" length="0" />
-      <source url="https://arxiv.org">arxiv.org</source>
-    </item>
-    <item>
-      <title>Toward Universal Translatability: On the Statistical Ontology of Generative AI</title>
-      <link>http://arxiv.org/abs/2611.17963</link>
-      <guid isPermaLink="true">http://arxiv.org/abs/2611.17963</guid>
-      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:ldimjs2u63o7r5xbjzbifwmr/bafkreifa2wylk6yt7yvshmvvwedptaubw7glvquzoen5u5xnqmu7isayhm" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;This paper argues that the problem of translation functions both as a point of origin and as a normative horizon for contemporary generative AI. In current discourse around &amp;#x27;&amp;#x27;world models,&amp;#x27;&amp;#x27; their att...&lt;br&gt;&lt;br&gt;&lt;small&gt;reposts: 2 · likes: 3&lt;/small&gt;</description>
-      <pubDate>Mon, 16 Nov 2026 05:07:42 -0500</pubDate>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:ldimjs2u63o7r5xbjzbifwmr/bafkreifa2wylk6yt7yvshmvvwedptaubw7glvquzoen5u5xnqmu7isayhm" medium="image" type="image/jpeg" />
-      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:ldimjs2u63o7r5xbjzbifwmr/bafkreifa2wylk6yt7yvshmvvwedptaubw7glvquzoen5u5xnqmu7isayhm" type="image/jpeg" length="0" />
-      <source url="https://arxiv.org">arxiv.org</source>
     </item>
   </channel>
 </rss>
