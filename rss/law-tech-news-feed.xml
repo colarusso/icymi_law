@@ -5,8 +5,26 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 11:56:00 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 12:56:16 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Your Contract Is Ready To Send. What Is Hiding In The File?</title>
+      <link>https://abovethelaw.com/2026/12/your-contract-is-ready-to-send-what-is-hiding-in-the-file/</link>
+      <guid isPermaLink="true">https://abovethelaw.com/2026/12/your-contract-is-ready-to-send-what-is-hiding-in-the-file/</guid>
+      <description>[Sponsored] Draftable Clean is a simple tool that strips metadata before it can get you in trouble. The post Your Contract Is Ready To Send. What Is Hiding In The File? appeared first on Above the Law.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://abovethelaw.com/feed/&lt;/small&gt;</description>
+      <pubDate>Thu, 03 Dec 2026 17:12:00 +0000</pubDate>
+      <source url="https://abovethelaw.com">abovethelaw.com</source>
+    </item>
+    <item>
+      <title>Nvidia’s Jensen Huang Faces Public Scolding at Senate Hearing</title>
+      <link>https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate.html</guid>
+      <description>Nvidia’s Jensen Huang arrived on Capitol Hill in a chauffeured Mercedes-Maybach. His appearance in a Senate hearing was not nearly so polished.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml&lt;/small&gt;</description>
+      <pubDate>Thu, 03 Dec 2026 16:50:01 +0000</pubDate>
+      <media:content url="https://static01.nyt.com/images/2026/12/03/multimedia/03biz-jensen-scene-1-zwhp/03biz-jensen-scene-1-zwhp-mediumSquareAt3X.jpg" medium="image" type="image/jpeg" />
+      <enclosure url="https://static01.nyt.com/images/2026/12/03/multimedia/03biz-jensen-scene-1-zwhp/03biz-jensen-scene-1-zwhp-mediumSquareAt3X.jpg" type="image/jpeg" length="0" />
+      <source url="https://www.nytimes.com">www.nytimes.com</source>
+    </item>
     <item>
       <title>Warren tears into Nvidia’s Huang over China chip sales and Trump ties</title>
       <link>https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/</link>
@@ -4364,22 +4382,6 @@
       <description>As it prepares to go public, Anthropic&amp;#x27;s S-1 filing makes generative AI&amp;#x27;s methane dependency glaringly obvious. &amp;quot;Competition for access to electrical supply and data center locations with adequate power availability is intense.&amp;quot; In documents filed with the US Securities and Exchange Commission Monday, Anthropic acknowledges that data centers are becoming increasingly reliant on &amp;quot;natural gas&amp;quot; [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.theverge.com/rss/index.xml&lt;/small&gt;</description>
       <pubDate>Mon, 26 Oct 2026 21:45:31 +0000</pubDate>
       <source url="https://www.theverge.com">www.theverge.com</source>
-    </item>
-    <item>
-      <title>When Will Alito Retire? Nearly $6 Million Says It’s A Question Worth Betting On</title>
-      <link>https://abovethelaw.com/2026/10/when-will-alito-retire-nearly-6-million-says-its-a-question-worth-betting-on/</link>
-      <guid isPermaLink="true">https://abovethelaw.com/2026/10/when-will-alito-retire-nearly-6-million-says-its-a-question-worth-betting-on/</guid>
-      <description>The Supreme Court could soon take up a dispute over prediction-market regulation, an industry that now lets users wager on the justice’s future. The post When Will Alito Retire? Nearly $6 Million Says It’s A Question Worth Betting On appeared first on Above the Law.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://abovethelaw.com/feed/&lt;/small&gt;</description>
-      <pubDate>Mon, 26 Oct 2026 20:02:00 +0000</pubDate>
-      <source url="https://abovethelaw.com">abovethelaw.com</source>
-    </item>
-    <item>
-      <title>ClioCon 2026: A Quick Wrap-Up of Everything Clio Announced Today (And It’s A Lot)</title>
-      <link>https://www.lawnext.com/2026/10/cliocon-2026-a-quick-wrap-up-of-everything-clio-announced-today-and-its-a-lot.html</link>
-      <guid isPermaLink="true">https://www.lawnext.com/2026/10/cliocon-2026-a-quick-wrap-up-of-everything-clio-announced-today-and-its-a-lot.html</guid>
-      <description>Clio rolled out a ton of news today, as founder and CEO Jack Newton delivered the opening keynote at the annual ClioCon conference in Boston — from major new products and features, to a new acquisition, and even new branding. While I am too busy here for the next two days to write a detailed [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.lawnext.com/feed&lt;/small&gt;</description>
-      <pubDate>Mon, 26 Oct 2026 19:47:25 +0000</pubDate>
-      <source url="https://www.lawnext.com">www.lawnext.com</source>
     </item>
   </channel>
 </rss>
