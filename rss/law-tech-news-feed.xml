@@ -5,8 +5,18 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 18:55:58 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 19:55:53 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Hospitals, schools and power plants to be banned from paying hacker ransoms</title>
+      <link>https://www.bbc.co.uk/news/articles/c804wv23dk5yo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="true">https://www.bbc.co.uk/news/articles/c804wv23dk5yo?at_medium=RSS&amp;at_campaign=rss</guid>
+      <description>Publicly funded organisations and firms behind national infrastructure could be fined if they pay hackers.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://feeds.bbci.co.uk/news/technology/rss.xml&lt;/small&gt;</description>
+      <pubDate>Thu, 03 Dec 2026 00:52:38 +0000</pubDate>
+      <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8d91/live/cd79a270-ee6e-11f1-b90e-97940d1d4fba.jpg" medium="image" type="image/jpeg" />
+      <enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8d91/live/cd79a270-ee6e-11f1-b90e-97940d1d4fba.jpg" type="image/jpeg" length="0" />
+      <source url="https://www.bbc.co.uk">www.bbc.co.uk</source>
+    </item>
     <item>
       <title>What we've learned and what we still don't know as Jensen Huang appears for public hearing</title>
       <link>https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&amp;at_campaign=rss</link>
@@ -4370,14 +4380,6 @@
       <media:content url="https://i.guim.co.uk/img/media/53e6ecce82d90c5106536d7c112f492e510cdf2b/333_0_3333_2667/master/3333.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=e1b5db06b4c6c72fbb756aa29fbf914f" medium="image" type="image/jpeg" />
       <enclosure url="https://i.guim.co.uk/img/media/53e6ecce82d90c5106536d7c112f492e510cdf2b/333_0_3333_2667/master/3333.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=e1b5db06b4c6c72fbb756aa29fbf914f" type="image/jpeg" length="0" />
       <source url="https://www.theguardian.com">www.theguardian.com</source>
-    </item>
-    <item>
-      <title>Cybersecurity CEO Indicted for Allegedly Scamming Millions From Ransomware Victims</title>
-      <link>https://www.propublica.org/article/zohar-pinhasi-monstercloud-ransomware-indictment</link>
-      <guid isPermaLink="true">https://www.propublica.org/article/zohar-pinhasi-monstercloud-ransomware-indictment</guid>
-      <description>The post Cybersecurity CEO Indicted for Allegedly Scamming Millions From Ransomware Victims appeared first on ProPublica.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.propublica.org/feeds/propublica/main&lt;/small&gt;</description>
-      <pubDate>Mon, 26 Oct 2026 09:00:00 +0000</pubDate>
-      <source url="https://www.propublica.org">www.propublica.org</source>
     </item>
   </channel>
 </rss>
