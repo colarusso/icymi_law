@@ -5,8 +5,34 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 09:56:00 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 10:56:01 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Jensen Huang’s testimony does not compute</title>
+      <link>https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute</link>
+      <guid isPermaLink="true">https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute</guid>
+      <description>Nvidia CEO Jensen Huang spent most of this week in Washington, DC, answering questions from members of Congress. Much of it was in a marathon private session that did not seem to appease lawmakers; the rest of it was a public hearing on Thursday that might have made things even worse. Everyone seems to have [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.theverge.com/rss/index.xml&lt;/small&gt;</description>
+      <pubDate>Fri, 04 Dec 2026 15:03:43 +0000</pubDate>
+      <source url="https://www.theverge.com">www.theverge.com</source>
+    </item>
+    <item>
+      <title>Morning Docket: 12.04.26</title>
+      <link>https://abovethelaw.com/2026/12/morning-docket-12-04-26/</link>
+      <guid isPermaLink="true">https://abovethelaw.com/2026/12/morning-docket-12-04-26/</guid>
+      <description>* Trial lawyers identify AI companies as &amp;quot;gold mine.&amp;quot; At least the tobacco industry had the good sense not to admit they thought their product would kill everyone. [Politico] * Top lawyer for the State Department resigns after only a few months on the job. Nothing ominous about that... [New York Times] * Not Qualified Trump judicial nominee wrestled clerk on the sidewalk outside a restaurant. Despite being a Texas judge, this incident happened in Florida because... of course it did. [Bloomberg Law News] * Judge excoriates administration for violence and deception in immigration arrest. [Colorado Politics] * DOJ orders prosecutors to juice stats. [Bloomberg Law News] * Meanwhile, the administration quietly drops all its cases against the Minnesota ICE protesters the DOJ publicly bragged about. [NBC News] * Law firm blames &amp;quot;unhinged&amp;quot; social media post on unauthorized activity. [Roll on Friday] * Florida proposes new ethical rules targeting agentic AI. [ABA Journal] * Trump issues pardon to boxer Joe Louis, who is not only dead, but was never even charged with a crime. [Washington Post] * Supreme Court eyes further constraints on voting rights. [Slate] The post Morning Docket: 12.04.26 appeared first on Above the Law.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://abovethelaw.com/feed/&lt;/small&gt;</description>
+      <pubDate>Fri, 04 Dec 2026 13:58:00 +0000</pubDate>
+      <source url="https://abovethelaw.com">abovethelaw.com</source>
+    </item>
+    <item>
+      <title>Scams, Lawsuits and Data Centers: The Man Married to Alice Huang</title>
+      <link>https://www.nytimes.com/2026/12/04/business/alice-huang-husband-nvidia.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/04/business/alice-huang-husband-nvidia.html</guid>
+      <description>Kang Wei spent two decades operating in the gray zone of Chinese finance. He emerged from failed deals and fraud accusations to build the data centers at the heart of the Nvidia spy saga.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml&lt;/small&gt;</description>
+      <pubDate>Fri, 04 Dec 2026 12:12:41 +0000</pubDate>
+      <media:content url="https://static01.nyt.com/images/2026/12/04/business/00huang-family/00huang-family-mediumSquareAt3X.jpg" medium="image" type="image/jpeg" />
+      <enclosure url="https://static01.nyt.com/images/2026/12/04/business/00huang-family/00huang-family-mediumSquareAt3X.jpg" type="image/jpeg" length="0" />
+      <source url="https://www.nytimes.com">www.nytimes.com</source>
+    </item>
     <item>
       <title>Data centers and startups face big changes with new permitting bill</title>
       <link>https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/</link>
@@ -4346,32 +4372,6 @@
       <media:content url="https://www.eff.org/files/banner_library/effector-green-web.png" medium="image" type="image/png" />
       <enclosure url="https://www.eff.org/files/banner_library/effector-green-web.png" type="image/png" length="0" />
       <source url="https://www.eff.org">www.eff.org</source>
-    </item>
-    <item>
-      <title>Anthropic Increases Legal Vertical Push With ‘Artifacts’</title>
-      <link>https://www.artificiallawyer.com/2026/10/28/anthropic-increases-legal-vertical-push-with-artifacts/</link>
-      <guid isPermaLink="true">https://www.artificiallawyer.com/2026/10/28/anthropic-increases-legal-vertical-push-with-artifacts/</guid>
-      <description>After the initial launch of Claude for Legal, and as it prepares for its IPO, Anthropic is now pushing deeper into this vertical with Artifacts ...&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.artificiallawyer.com/feed/&lt;/small&gt;</description>
-      <pubDate>Wed, 28 Oct 2026 15:15:33 +0000</pubDate>
-      <source url="https://www.artificiallawyer.com">www.artificiallawyer.com</source>
-    </item>
-    <item>
-      <title>Social media is full of weird video game mashups. Where are they all coming from?</title>
-      <link>https://www.theguardian.com/games/2026/oct/28/social-media-is-full-of-weird-video-game-mashups-where-are-they-all-coming-from</link>
-      <guid isPermaLink="true">https://www.theguardian.com/games/2026/oct/28/social-media-is-full-of-weird-video-game-mashups-where-are-they-all-coming-from</guid>
-      <description>AI tools are making it easier to modify and recreate games, raising questions about piracy, copyright and how far the technology could disrupt the industry• Don’t get Pushing Buttons delivered to your inbox? Sign up hereIf your social media algorithms have clocked that you’re into video games, something strange will have happened in the past few weeks. Your feed, like mine, will have been full of clips of streamers playing bizarre mashups of popular video games. Skyrim in Minecraft. Halo, except the main character is Mario. Skate 2 in Call of Duty maps. A flood of professional-looking fan-coded game mods that are mildly interesting to look at for 30 seconds, but ultimately inconsequential. Would I download a mod that lets me play Wii Bowling inside a zombie shooter? No, but I am very interested in where they came from.Of course, the answer – or at least, most of the answer – is AI. After a week of researching this (thanks especially to Replay Mode on YouTube for this informative video, which set me down this track) I now understand that these mashup mods are not just AI-generated videos, but AI-assisted coding. Basically, as of a few weeks ago, Anthropic’s Claude has become extremely good at decompiling video game code. Games are written by humans in readable code and then compiled into binary 1s and 0s that the PC or console running it can read; decompiling is the reversal of that process, revealing a game’s source code, which humans can then edit and mess around with for fun. This used to be an extremely laborious process. But now it is not, because humans aren’t doing much of it any more. Continue reading...&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.theguardian.com/us/technology/rss&lt;/small&gt;</description>
-      <pubDate>Wed, 28 Oct 2026 15:00:05 +0000</pubDate>
-      <media:content url="https://i.guim.co.uk/img/media/1a3c98277d78595d1da189cd71df191cca462a56/377_0_3451_2761/master/3451.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=9dd35296366ccefbef8f4253e48d3c25" medium="image" type="image/jpeg" />
-      <enclosure url="https://i.guim.co.uk/img/media/1a3c98277d78595d1da189cd71df191cca462a56/377_0_3451_2761/master/3451.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=9dd35296366ccefbef8f4253e48d3c25" type="image/jpeg" length="0" />
-      <source url="https://www.theguardian.com">www.theguardian.com</source>
-    </item>
-    <item>
-      <title>xAI is buying out homeowners who promise not to sue over data center noise</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1020596/xai-mississippi-neighborhood-data-center-lawsuit</link>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1020596/xai-mississippi-neighborhood-data-center-lawsuit</guid>
-      <description>A subsidiary of Elon Musk&amp;#x27;s xAI is offering to buy up homes in a Mississippi neighborhood, as long as residents don&amp;#x27;t join a lawsuit targeting the company&amp;#x27;s nearby data center and power plant, according to a report from The Guardian. A realtor going door-to-door in the Southaven neighborhood reportedly told one resident that xAI plans [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.theverge.com/rss/index.xml&lt;/small&gt;</description>
-      <pubDate>Wed, 28 Oct 2026 14:44:00 +0000</pubDate>
-      <source url="https://www.theverge.com">www.theverge.com</source>
     </item>
   </channel>
 </rss>
