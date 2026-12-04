@@ -5,8 +5,18 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 13:56:11 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 14:56:16 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Ars Live: How to make sure AI benefits society</title>
+      <link>https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/</link>
+      <guid isPermaLink="true">https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/</guid>
+      <description>Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: http://feeds.arstechnica.com/arstechnica/index&lt;/small&gt;</description>
+      <pubDate>Fri, 04 Dec 2026 19:48:39 +0000</pubDate>
+      <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg" medium="image" type="image/jpeg" />
+      <enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg" type="image/jpeg" length="0" />
+      <source url="https://arstechnica.com">arstechnica.com</source>
+    </item>
     <item>
       <title>Jensen Huang’s testimony does not compute</title>
       <link>https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute</link>
@@ -4362,16 +4372,6 @@
       <description>[Sponsored] Information governance has moved from a compliance nuisance to a productivity cornerstone. Here are 4 steps to position your firm for success. The post Want To Show Legal Tech ROI? Start By Getting Your Data In Order appeared first on Above the Law.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://abovethelaw.com/feed/&lt;/small&gt;</description>
       <pubDate>Wed, 28 Oct 2026 15:32:09 +0000</pubDate>
       <source url="https://abovethelaw.com">abovethelaw.com</source>
-    </item>
-    <item>
-      <title>💾 Fighting DOGE's Data Grab | EFFector 38.19</title>
-      <link>https://www.eff.org/deeplinks/2026/10/fighting-doges-data-grab-effector-3819</link>
-      <guid isPermaLink="true">https://www.eff.org/deeplinks/2026/10/fighting-doges-data-grab-effector-3819</guid>
-      <description>When we give our private information to the government to pay taxes, apply for a job, or vote, we should be able to trust that our data won&amp;#x27;t later be used against us. But in a betrayal of that trust, the federal government has been pooling the information it has about us on an unprecedented scale—and using it for purposes we never agreed to. EFF and other groups are fighting back. In our latest EFFector newsletter, we&amp;#x27;re talking about a recent victory in our lawsuit against the government for sharing federal workers&amp;#x27; confidential personnel files with DOGE. JOIN OUR NEWSLETTER For over 35 years, EFFector has been your guide to understanding the intersection of technology, civil liberties, and the law. This issue covers our free tracker blocker coming to Safari, a call to action for net neutrality in California, and a big win in our lawsuit against the DOGE data grab. Prefer to listen in? EFFector is now available on all major podcast platforms. This time we&amp;#x27;re talking to EFF&amp;#x27;s F. Mario Trujillo about the dangers of government data grabs—and what defenders of privacy are doing to stop it. You can find the episode and subscribe on your podcast platform of choice: %3Ciframe%20height%3D%22200px%22%20width%3D%22100%25%22%20frameborder%3D%22no%22%20scrolling%3D%22no%22%20seamless%3D%22%22%20src%3D%22https%3A%2F%2Fplayer.simplecast.com%2F59368254-4a09-4fcf-89fc-911a7c26dcc9%3Fdark%3Dfalse%22%20allow%3D%22autoplay%22%3E%3C%2Fiframe%3E Privacy info. This embed will serve content from simplecast.com Want to protect your right to digital privacy? Sign up for EFF&amp;#x27;s EFFector newsletter for updates, ways to take action, and new merch drops. You can also fuel the fight for privacy and free speech online when you support EFF today!&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.eff.org/rss/updates.xml&lt;/small&gt;</description>
-      <pubDate>Wed, 28 Oct 2026 15:21:42 +0000</pubDate>
-      <media:content url="https://www.eff.org/files/banner_library/effector-green-web.png" medium="image" type="image/png" />
-      <enclosure url="https://www.eff.org/files/banner_library/effector-green-web.png" type="image/png" length="0" />
-      <source url="https://www.eff.org">www.eff.org</source>
     </item>
   </channel>
 </rss>
