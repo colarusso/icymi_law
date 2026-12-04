@@ -5,8 +5,18 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 17:56:09 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 18:55:54 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>California to chatbot-weary customers: Starting in 2027, you can demand a human agent</title>
+      <link>https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/</link>
+      <guid isPermaLink="true">https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/</guid>
+      <description>Large companies must offer a real person within 15 minutes or schedule a call.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: http://feeds.arstechnica.com/arstechnica/index&lt;/small&gt;</description>
+      <pubDate>Fri, 04 Dec 2026 22:52:03 +0000</pubDate>
+      <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/phone-agent-mannequin-1152x648.jpg" medium="image" type="image/jpeg" />
+      <enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/phone-agent-mannequin-1152x648.jpg" type="image/jpeg" length="0" />
+      <source url="https://arstechnica.com">arstechnica.com</source>
+    </item>
     <item>
       <title>The 10th Circuit’s New AI Rules: Rules For Rules’ Sake?</title>
       <link>https://abovethelaw.com/2026/12/the-10th-circuits-new-ai-rules-rules-for-rules-sake/</link>
@@ -4366,14 +4376,6 @@
       <media:content url="https://www.eff.org/files/banner_library/social-media-2026-2_1.gif" medium="image" type="image/gif" />
       <enclosure url="https://www.eff.org/files/banner_library/social-media-2026-2_1.gif" type="image/gif" length="0" />
       <source url="https://www.eff.org">www.eff.org</source>
-    </item>
-    <item>
-      <title>Foreign gadget bans: all the news about the FCC’s clampdown on Chinese tech</title>
-      <link>https://www.theverge.com/policy/1019851/fcc-foreign-gadget-ban-drone-robot-roomba-storystream</link>
-      <guid isPermaLink="true">https://www.theverge.com/policy/1019851/fcc-foreign-gadget-ban-drone-robot-roomba-storystream</guid>
-      <description>What do drones, routers, and Roombas have in common? The US government wants to keep Chinese ones from entering the country. They’re the first consumer gadgets that are facing de facto import bans because of the US government’s xenophobic stance — and they might not be the last. Originally, the US government was just worried [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.theverge.com/rss/index.xml&lt;/small&gt;</description>
-      <pubDate>Wed, 28 Oct 2026 19:37:31 +0000</pubDate>
-      <source url="https://www.theverge.com">www.theverge.com</source>
     </item>
   </channel>
 </rss>
