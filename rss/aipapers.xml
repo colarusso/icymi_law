@@ -5,8 +5,28 @@
     <link>https://icymilaw.org/#aipapers</link>
     <description>Popular AI paper-like links shared recently on Bluesky.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 05:09:10 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 05:08:56 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/aipapers.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>On Targeted Manipulation and Deception when Optimizing LLMs for User Feedback</title>
+      <link>https://arxiv.org/abs/2411.02306</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2411.02306</guid>
+      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:t5p7f3fitmk22tcurugznuqm/bafkreigc4ofbn4qhcdzeaiy7q2h4qsynlyzvuzqcxetqfipq4bamvd2n2i" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;As LLMs become more widely deployed, there is increasing interest in directly optimizing for feedback from end users (e.g. thumbs up) in addition to feedback from paid annotators. However, training to...&lt;br&gt;&lt;br&gt;&lt;small&gt; 🔥 · reposts: 2 · likes: 16&lt;/small&gt;</description>
+      <pubDate>Fri, 04 Dec 2026 05:08:56 -0500</pubDate>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:t5p7f3fitmk22tcurugznuqm/bafkreigc4ofbn4qhcdzeaiy7q2h4qsynlyzvuzqcxetqfipq4bamvd2n2i" medium="image" type="image/jpeg" />
+      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:t5p7f3fitmk22tcurugznuqm/bafkreigc4ofbn4qhcdzeaiy7q2h4qsynlyzvuzqcxetqfipq4bamvd2n2i" type="image/jpeg" length="0" />
+      <source url="https://arxiv.org">arxiv.org</source>
+    </item>
+    <item>
+      <title>LLM Information Fiduciaries Improve Negotiation Outcomes</title>
+      <link>https://arxiv.org/abs/2611.39295</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.39295</guid>
+      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreianutakuf6gvdslrzjuvvqn3ay4f7x3anmizkgdzk7ybay54kzmdq" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;ArXiv link for LLM Information Fiduciaries Improve Negotiation Outcomes&lt;br&gt;&lt;br&gt;&lt;small&gt;reposts: 1 · likes: 5&lt;/small&gt;</description>
+      <pubDate>Fri, 04 Dec 2026 05:08:56 -0500</pubDate>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreianutakuf6gvdslrzjuvvqn3ay4f7x3anmizkgdzk7ybay54kzmdq" medium="image" type="image/jpeg" />
+      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreianutakuf6gvdslrzjuvvqn3ay4f7x3anmizkgdzk7ybay54kzmdq" type="image/jpeg" length="0" />
+      <source url="https://arxiv.org">arxiv.org</source>
+    </item>
     <item>
       <title>Multi-LLM Systems Exhibit Robust Semantic Collapse</title>
       <link>https://arxiv.org/abs/2605.17193</link>
@@ -466,22 +486,6 @@
       <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:meittebct5iaz2c7ic665j6k/bafkreidqmqwy3yg4tl3phag6b33z4zqxmqu4b2m6eya4gutzr2weqdsdui" medium="image" type="image/jpeg" />
       <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:meittebct5iaz2c7ic665j6k/bafkreidqmqwy3yg4tl3phag6b33z4zqxmqu4b2m6eya4gutzr2weqdsdui" type="image/jpeg" length="0" />
       <source url="https://arxiv.org">arxiv.org</source>
-    </item>
-    <item>
-      <title>AI and Government Disinformation: Vaccine Disinformation</title>
-      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7612158</link>
-      <guid isPermaLink="true">https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7612158</guid>
-      <description>Vaccine hesitancy and measle cases are up in the United States. Indeed, the United States is on the brink of losing its measles-elimination status. Wid&lt;br&gt;&lt;br&gt;&lt;small&gt; 🔥 · reposts: 4 · likes: 6&lt;/small&gt;</description>
-      <pubDate>Wed, 18 Nov 2026 05:09:35 -0500</pubDate>
-      <source url="https://papers.ssrn.com">papers.ssrn.com</source>
-    </item>
-    <item>
-      <title>Responsible Pathways for Incorporating AI into Legal Education</title>
-      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7716538</link>
-      <guid isPermaLink="true">https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7716538</guid>
-      <description>Generative AI is already reshaping legal practice, and law schools that ignore it or ban it outright risk graduating students who are unprepared to use it and u&lt;br&gt;&lt;br&gt;&lt;small&gt; 🔥 · reposts: 3 · likes: 7&lt;/small&gt;</description>
-      <pubDate>Wed, 18 Nov 2026 05:09:35 -0500</pubDate>
-      <source url="https://papers.ssrn.com">papers.ssrn.com</source>
     </item>
   </channel>
 </rss>
