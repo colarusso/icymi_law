@@ -5,8 +5,16 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 08:56:30 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 09:56:00 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Data centers and startups face big changes with new permitting bill</title>
+      <link>https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/</guid>
+      <description>The newly enacted Bipartisan American Affordability and Jobs Act (BAAJA) promises to dramatically change the permitting landscape for data centers and startups alike.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://techcrunch.com/feed/&lt;/small&gt;</description>
+      <pubDate>Fri, 04 Dec 2026 14:14:01 +0000</pubDate>
+      <source url="https://techcrunch.com">techcrunch.com</source>
+    </item>
     <item>
       <title>Pluralistic: Regulating, fast and slow (04 Dec 2026)</title>
       <link>https://pluralistic.net/2026/12/04/quick-fixes/</link>
@@ -4364,14 +4372,6 @@
       <description>A subsidiary of Elon Musk&amp;#x27;s xAI is offering to buy up homes in a Mississippi neighborhood, as long as residents don&amp;#x27;t join a lawsuit targeting the company&amp;#x27;s nearby data center and power plant, according to a report from The Guardian. A realtor going door-to-door in the Southaven neighborhood reportedly told one resident that xAI plans [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.theverge.com/rss/index.xml&lt;/small&gt;</description>
       <pubDate>Wed, 28 Oct 2026 14:44:00 +0000</pubDate>
       <source url="https://www.theverge.com">www.theverge.com</source>
-    </item>
-    <item>
-      <title>Morning Docket: 10.28.26</title>
-      <link>https://abovethelaw.com/2026/10/morning-docket-10-28-26/</link>
-      <guid isPermaLink="true">https://abovethelaw.com/2026/10/morning-docket-10-28-26/</guid>
-      <description>* Alaska election suit isn&amp;#x27;t really about winning as much as establishing a template. [Election Law Blog] * Prediction markets usher in era of Supreme Court gambling. [ABA Journal] * DOJ whiffs again... this time failing to convince a grand jury to charge January 6 witness Cassidy Hutchinson. [CNBC] * Judge doesn&amp;#x27;t seem impressed with administration&amp;#x27;s maybe-we-don&amp;#x27;t-count-all-the-ballots argument. [Reuters] * Anthropic makes its pitch to the public citing &amp;quot;existential risks to humanity,&amp;quot; with Wilson Sonsini and Freshfields advising. [Law360] * Hasan Piker hires Meier Watkins Phillips Pusch -- the firm founded by lawyers who represented Dominion Voting Systems -- to sue Scott Jennings for defamation. [Bloomberg Law News] The post Morning Docket: 10.28.26 appeared first on Above the Law.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://abovethelaw.com/feed/&lt;/small&gt;</description>
-      <pubDate>Wed, 28 Oct 2026 13:11:52 +0000</pubDate>
-      <source url="https://abovethelaw.com">abovethelaw.com</source>
     </item>
   </channel>
 </rss>
