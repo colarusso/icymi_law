@@ -5,8 +5,32 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 16:55:54 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 17:56:09 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The 10th Circuit’s New AI Rules: Rules For Rules’ Sake?</title>
+      <link>https://abovethelaw.com/2026/12/the-10th-circuits-new-ai-rules-rules-for-rules-sake/</link>
+      <guid isPermaLink="true">https://abovethelaw.com/2026/12/the-10th-circuits-new-ai-rules-rules-for-rules-sake/</guid>
+      <description>Most rules directed toward AI are designed to help the courts more than the litigants. The post The 10th Circuit’s New AI Rules: Rules For Rules’ Sake? appeared first on Above the Law.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://abovethelaw.com/feed/&lt;/small&gt;</description>
+      <pubDate>Fri, 04 Dec 2026 22:34:00 +0000</pubDate>
+      <source url="https://abovethelaw.com">abovethelaw.com</source>
+    </item>
+    <item>
+      <title>An extraordinary footnote</title>
+      <link>https://buttondown.com/LawyerExMachina/archive/an-extraordinary-footnote/</link>
+      <guid isPermaLink="true">https://buttondown.com/LawyerExMachina/archive/an-extraordinary-footnote/</guid>
+      <description>AI An agentic AI warning by a federal district judge (click image to go to the document) A federal judge admonished an attorney for appearing to excessively rely on legal analysis provided by a GenAI tool during oral argument [Reuters ($) | Order (See above)]From Transfomer: “‘Rewrite this as a new ordinance’: Inside the ChatGPT transcripts of a city manager”Despite the filing by over 40 state Attorneys Generals to object to the sale of the platform and certain assets of Character.AI to an third party, the sale was completed with the new entity planning to continue the service; the company also sold some of its assets to Disney are part of its bankruptcy proceeding [Inc. | Newsweek | Reuters ($) | TechCrunch |CharacterAI blog post | Coalition of AGs letter] Is encryption broken (or about to be broken) by an AI frontier lab in the U.S. or China? In re: lattice cryptography, it appears not [Bleeping Computer | Burak Kılıç - Medium post ($) | Reuters ($)]In re: RSA-2048, maybe, but there’s no clear, public evidence yet [Ars Technica | New Scientist | NSA Advisory | The Verge ($) | Wired ($)]From LinkedIn: Prompt injection is starting to show up in the wild for everyday users Fabrication Follies Doe v Jewish Bd. of Family &amp;amp;amp; Children&amp;#x27;s Servs., Inc. (N.Y. Civ. Ct. 2026) [Opinion]Knorr v. Craig [Docket | Memorandum Opinion &amp;amp;amp; Order]MAGA Burger Holdings, LLC v. 409 Bradford, LLC [JD Supra | Docket | Opinion and Order] Blockchain/Digital currency From Citation Needed: “Trump’s crypto company scrambles to save a loan backed by its own token” [Bloomberg News ($)] Cybersecurity Hackers have reportedly breached the Air Force’s cloud computing platform, Cloud One [ABC News | Federal News Network | The Hill | Reuters ($)]The Cook County Court system in Illinois has been down due to a cyber attack for over a week [ABC News 7 (Chicago) | CBS News | WTTW]An Italian spyware company submitted a malware app to Apple’s App Store for iPhones, which remained there for six months [404 Media ($)]The American Bar Association website remains offline after being taken down before Thanksgiving, after [Bob Ambrogi - LinkedIn post | LawSites] Data Privacy From 404 Media ($): “With the New Apple Watch, Everyone Will Record What Everyone Says, All of the Time”The California Privacy Protection Agency has opened a public comment period on proposed regulations regarding opt-out preference signal (OOPS) for online web browsing Miscellaneous The State of California has filed suit against Kalshi, saying the platform “operates an illegal sports gambling business” [ESPN | LA Times ($) | Politico | Complaint]A New York State judge has issued a temporary restraining order against Kalshi that prevents the company from offering “sports-related events contracts on its platform to users under the age of 21 located in New York” [Ars Technica | Petition | Order]From LawSites: “As ROSS Seeks to Come Back from the Dead, Clio Sues to Keep from Having to Resume Its Case Law Feed” Long Reads Randall Johnson, The AI-Native Corporation Under Delaware Law (October 01, 2026), https://ssrn.com/abstract=7741039Ketan Ramakrishnan and E. Garrett West, The Constitution of Artificial Intelligence (December 02, 2025), https://ssrn.com/abstract=7779658Nathan Wilmers, Maxim Massenkoff, and Peter McCrory, “Working With AI,” Anthropic (Nov. 23, 2026), https://www.anthropic.com/research/working-with-ai&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://buttondown.email/LawyerExMachina/rss&lt;/small&gt;</description>
+      <pubDate>Fri, 04 Dec 2026 22:08:48 +0000</pubDate>
+      <source url="https://buttondown.com">buttondown.com</source>
+    </item>
+    <item>
+      <title>Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook</title>
+      <link>https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook</link>
+      <guid isPermaLink="true">https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook</guid>
+      <description>Former NASA contractor Christopher Garcia pleaded guilty to theft of government property on Wednesday after stealing a rover wheel worth over $40,000, according to the US Attorney&amp;#x27;s Office for the Southern District of Texas. The wheel Garcia stole was from NASA&amp;#x27;s Volatiles Investigating Polar Exploration Rover (VIPER), which is designed to search for ice and [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.theverge.com/rss/index.xml&lt;/small&gt;</description>
+      <pubDate>Fri, 04 Dec 2026 21:42:36 +0000</pubDate>
+      <source url="https://www.theverge.com">www.theverge.com</source>
+    </item>
     <item>
       <title>Robo-soldier startup imploding after co-founder firing, missed payrolls</title>
       <link>https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/</link>
@@ -4350,30 +4374,6 @@
       <description>What do drones, routers, and Roombas have in common? The US government wants to keep Chinese ones from entering the country. They’re the first consumer gadgets that are facing de facto import bans because of the US government’s xenophobic stance — and they might not be the last. Originally, the US government was just worried [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.theverge.com/rss/index.xml&lt;/small&gt;</description>
       <pubDate>Wed, 28 Oct 2026 19:37:31 +0000</pubDate>
       <source url="https://www.theverge.com">www.theverge.com</source>
-    </item>
-    <item>
-      <title>Clio Says AI Is Boosting Billable Hours: Maybe I Was Wrong. Or Maybe Not.</title>
-      <link>https://abovethelaw.com/2026/10/clio-says-ai-is-boosting-billable-hours-maybe-i-was-wrong-or-maybe-not/</link>
-      <guid isPermaLink="true">https://abovethelaw.com/2026/10/clio-says-ai-is-boosting-billable-hours-maybe-i-was-wrong-or-maybe-not/</guid>
-      <description>It&amp;#x27;s complicated. The post Clio Says AI Is Boosting Billable Hours: Maybe I Was Wrong. Or Maybe Not. appeared first on Above the Law.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://abovethelaw.com/feed/&lt;/small&gt;</description>
-      <pubDate>Wed, 28 Oct 2026 19:13:00 +0000</pubDate>
-      <source url="https://abovethelaw.com">abovethelaw.com</source>
-    </item>
-    <item>
-      <title>Brendan Carr plans to let prisons jam cellphone signals</title>
-      <link>https://www.theverge.com/policy/1021165/fcc-brendan-carr-prison-phone-jamming</link>
-      <guid isPermaLink="true">https://www.theverge.com/policy/1021165/fcc-brendan-carr-prison-phone-jamming</guid>
-      <description>FCC Chairman Brendan Carr announced the agency will vote on November 19th on rules that would allow prisons to use signal jamming. Radiofrequency jammers are generally banned under Section 333 and the Communications Act of 1934, with few exceptions, and Carr has noted they&amp;#x27;ve been permitted for use at some federal facilities already. Carr claims [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.theverge.com/rss/index.xml&lt;/small&gt;</description>
-      <pubDate>Wed, 28 Oct 2026 18:57:02 +0000</pubDate>
-      <source url="https://www.theverge.com">www.theverge.com</source>
-    </item>
-    <item>
-      <title>Weil’s New AI Summer Program Has One Small Problem: Weil’s Future</title>
-      <link>https://abovethelaw.com/2026/10/weils-new-ai-summer-program-has-one-small-problem-weils-future/</link>
-      <guid isPermaLink="true">https://abovethelaw.com/2026/10/weils-new-ai-summer-program-has-one-small-problem-weils-future/</guid>
-      <description>The firm is recruiting 1Ls to build legal AI tools while it weighs its options amid partner exits and a collapsed merger. The post Weil’s New AI Summer Program Has One Small Problem: Weil’s Future appeared first on Above the Law.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://abovethelaw.com/feed/&lt;/small&gt;</description>
-      <pubDate>Wed, 28 Oct 2026 18:32:00 +0000</pubDate>
-      <source url="https://abovethelaw.com">abovethelaw.com</source>
     </item>
   </channel>
 </rss>
