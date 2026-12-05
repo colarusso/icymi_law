@@ -5,8 +5,16 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 10:55:46 -0500</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 11:55:50 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Jensen Huang does not recall</title>
+      <link>https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/</guid>
+      <description>Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://techcrunch.com/feed/&lt;/small&gt;</description>
+      <pubDate>Sat, 05 Dec 2026 16:45:11 +0000</pubDate>
+      <source url="https://techcrunch.com">techcrunch.com</source>
+    </item>
     <item>
       <title>Pluralistic: Californians have the legal right to bypass customer service chatbots (05 Dec 2026)</title>
       <link>https://pluralistic.net/2026/12/05/thank-you-come-again/</link>
@@ -4363,14 +4371,6 @@
       <guid isPermaLink="true">https://www.artificiallawyer.com/2026/10/29/the-4-es-inhouse-ai-framework-emily-bull/</guid>
       <description>For Emily Bull, Director of Legal, Property, Planning and Consenting at SSE &amp;amp;#8211; and a speaker at Legal Innovators UK on Inhouse Day, November 5th, ...&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.artificiallawyer.com/feed/&lt;/small&gt;</description>
       <pubDate>Thu, 29 Oct 2026 09:02:28 +0000</pubDate>
-      <source url="https://www.artificiallawyer.com">www.artificiallawyer.com</source>
-    </item>
-    <item>
-      <title>AI Governance Must Keep Pace with Legal Practice</title>
-      <link>https://www.artificiallawyer.com/2026/10/29/ai-governance-must-keep-pace-with-legal-practice/</link>
-      <guid isPermaLink="true">https://www.artificiallawyer.com/2026/10/29/ai-governance-must-keep-pace-with-legal-practice/</guid>
-      <description>By Karen Waldron, LexisNexis. Two of your best associates could review the same client document and reach slightly different recommendations, each reflecting their respective experience ...&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.artificiallawyer.com/feed/&lt;/small&gt;</description>
-      <pubDate>Thu, 29 Oct 2026 07:40:58 +0000</pubDate>
       <source url="https://www.artificiallawyer.com">www.artificiallawyer.com</source>
     </item>
   </channel>
