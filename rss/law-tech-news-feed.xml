@@ -5,8 +5,16 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 20:55:47 -0500</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 08:56:02 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The climate case for BAAJA, according to a Biden official</title>
+      <link>https://www.vox.com/policy/513341/baaja-climate-solution-green-energy-democrat</link>
+      <guid isPermaLink="true">https://www.vox.com/policy/513341/baaja-climate-solution-green-energy-democrat</guid>
+      <description>On Thursday, President Donald Trump signed the Bipartisan American Affordability and Jobs Act, or BAAJA. The law will help speed up the construction of energy infrastructure across the country. It is largely technology neutral, meaning oil pipelines and green energy projects can benefit from it. Proponents of the bill on the left say this law [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.vox.com/rss/index.xml&lt;/small&gt;</description>
+      <pubDate>Sat, 05 Dec 2026 11:00:00 +0000</pubDate>
+      <source url="https://www.vox.com">www.vox.com</source>
+    </item>
     <item>
       <title>In new SEC filing, Nvidia faults its own bosses as Huang probe continues</title>
       <link>https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/</link>
@@ -4363,16 +4371,6 @@
       <guid isPermaLink="true">https://www.wired.com/story/bluesky-blocks-links-to-major-leak-of-dhs-data/</guid>
       <description>Bluesky tells WIRED it blocked links to a leaked archive of information on 41,000 ICE, CBP, and other DHS workers because it contains people’s contact information, shared without their authorization.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.wired.com/feed/category/security/latest/rss&lt;/small&gt;</description>
       <pubDate>Thu, 29 Oct 2026 03:34:46 +0000</pubDate>
-      <source url="https://www.wired.com">www.wired.com</source>
-    </item>
-    <item>
-      <title>Massive Leak Exposes 41,000 Homeland Security Workers—Including Undercover ICE Agents</title>
-      <link>https://www.wired.com/story/massive-leak-exposes-41000-homeland-security-workers-including-undercover-ice-agents/</link>
-      <guid isPermaLink="true">https://www.wired.com/story/massive-leak-exposes-41000-homeland-security-workers-including-undercover-ice-agents/</guid>
-      <description>The leaked records include the locations of ICE and CBP facilities, workers’ cell phone numbers, and the members of groups tied to wiretap programs, Palantir software, and xAI’s Grok chatbot.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.wired.com/feed/category/security/latest/rss&lt;/small&gt;</description>
-      <pubDate>Wed, 28 Oct 2026 20:00:00 +0000</pubDate>
-      <media:content url="https://media.wired.com/photos/6ae126cfb5fdd6fa181bb24f/master/pass/Security_Massive%20Leak%20Exposes%2041,000%20DHS%20Employees_v1.jpg" medium="image" type="image/jpeg" />
-      <enclosure url="https://media.wired.com/photos/6ae126cfb5fdd6fa181bb24f/master/pass/Security_Massive%20Leak%20Exposes%2041,000%20DHS%20Employees_v1.jpg" type="image/jpeg" length="0" />
       <source url="https://www.wired.com">www.wired.com</source>
     </item>
   </channel>
