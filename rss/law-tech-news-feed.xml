@@ -5,8 +5,26 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 09:56:04 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 10:55:59 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations</title>
+      <link>https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/</guid>
+      <description>OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://techcrunch.com/feed/&lt;/small&gt;</description>
+      <pubDate>Mon, 07 Dec 2026 15:47:33 +0000</pubDate>
+      <source url="https://techcrunch.com">techcrunch.com</source>
+    </item>
+    <item>
+      <title>How Jensen Huang Avoids Paying Taxes on Billions Worth of Nvidia Shares</title>
+      <link>https://www.nytimes.com/2026/12/07/business/economy/jensen-huang-nvidia-taxes.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/07/business/economy/jensen-huang-nvidia-taxes.html</guid>
+      <description>Nvidia’s chief executive has sheltered shares worth tens of billions of dollars in vehicles designed to avoid estate taxes.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml&lt;/small&gt;</description>
+      <pubDate>Mon, 07 Dec 2026 15:18:30 +0000</pubDate>
+      <media:content url="https://static01.nyt.com/images/2026/12/07/multimedia/07biz-huang-tax-01-qzmk/07biz-huang-tax-01-qzmk-mediumSquareAt3X.jpg" medium="image" type="image/jpeg" />
+      <enclosure url="https://static01.nyt.com/images/2026/12/07/multimedia/07biz-huang-tax-01-qzmk/07biz-huang-tax-01-qzmk-mediumSquareAt3X.jpg" type="image/jpeg" length="0" />
+      <source url="https://www.nytimes.com">www.nytimes.com</source>
+    </item>
     <item>
       <title>Clio Releases Clio Bench, A ‘Judiciary-Grade AI’ Platform for Judges and Court Staff</title>
       <link>https://www.lawnext.com/2026/12/clio-releases-clio-bench-a-judiciary-grade-ai-platform-for-judges-and-court-staff.html</link>
@@ -4356,24 +4374,6 @@
       <description>Civil rights groups like the Southern Environmental Law Center (SELC) have noted how Elon Musk’s Colossus xAI data centers in Memphis&amp;amp;#160;disproportionately pollute the air in minority neighborhoods. A&amp;amp;#160;joint lawsuit&amp;amp;#160;by SELC, Earthjustice, and the NAACP filed last April argued that Musk and friends didn’t bother to get the necessary permits to run the 57 gas turbines [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.techdirt.com/feed/&lt;/small&gt;</description>
       <pubDate>Thu, 29 Oct 2026 20:29:03 +0000</pubDate>
       <source url="https://www.techdirt.com">www.techdirt.com</source>
-    </item>
-    <item>
-      <title>Content And Context Matter When Your Clients Use AI</title>
-      <link>https://abovethelaw.com/2026/10/content-and-context-matter-when-your-clients-use-ai/</link>
-      <guid isPermaLink="true">https://abovethelaw.com/2026/10/content-and-context-matter-when-your-clients-use-ai/</guid>
-      <description>Make that conversation part of your intake process. The post Content And Context Matter When Your Clients Use AI appeared first on Above the Law.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://abovethelaw.com/feed/&lt;/small&gt;</description>
-      <pubDate>Thu, 29 Oct 2026 20:04:00 +0000</pubDate>
-      <source url="https://abovethelaw.com">abovethelaw.com</source>
-    </item>
-    <item>
-      <title>Trump declares robot imports a national security threat</title>
-      <link>https://arstechnica.com/gadgets/2026/10/trump-declares-robot-imports-a-national-security-threat/</link>
-      <guid isPermaLink="true">https://arstechnica.com/gadgets/2026/10/trump-declares-robot-imports-a-national-security-threat/</guid>
-      <description>President orders trade talks on foreign-made factory robots, threatens tariffs.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: http://feeds.arstechnica.com/arstechnica/index&lt;/small&gt;</description>
-      <pubDate>Thu, 29 Oct 2026 19:07:53 +0000</pubDate>
-      <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/10/6k_quick_delivery_robots-1152x648.jpg" medium="image" type="image/jpeg" />
-      <enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/10/6k_quick_delivery_robots-1152x648.jpg" type="image/jpeg" length="0" />
-      <source url="https://arstechnica.com">arstechnica.com</source>
     </item>
   </channel>
 </rss>
