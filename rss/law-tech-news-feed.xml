@@ -5,8 +5,18 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 18:55:53 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 19:56:03 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Nvidia’s Top Lawyer Says He Wonders if Affair Colored Jensen Huang’s Decisions</title>
+      <link>https://www.nytimes.com/2026/12/07/technology/tim-teter-nvidia-lawyer-testimony.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/07/technology/tim-teter-nvidia-lawyer-testimony.html</guid>
+      <description>Tim Teter, Nvidia’s general counsel, told lawmakers he was no longer sure of Mr. Huang’s motivations after the C.E.O. admitted to an affair with a woman linked to Chinese intelligence.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml&lt;/small&gt;</description>
+      <pubDate>Tue, 08 Dec 2026 00:51:50 +0000</pubDate>
+      <media:content url="https://static01.nyt.com/images/2026/12/07/multimedia/live-blog-20261207-nvidia-teter-jensen-huang-header-02-hzck/live-blog-20261207-nvidia-teter-jensen-huang-header-02-hzck-mediumSquareAt3X.jpg" medium="image" type="image/jpeg" />
+      <enclosure url="https://static01.nyt.com/images/2026/12/07/multimedia/live-blog-20261207-nvidia-teter-jensen-huang-header-02-hzck/live-blog-20261207-nvidia-teter-jensen-huang-header-02-hzck-mediumSquareAt3X.jpg" type="image/jpeg" length="0" />
+      <source url="https://www.nytimes.com">www.nytimes.com</source>
+    </item>
     <item>
       <title>UK social media ban for under-16s to start on 26 May</title>
       <link>https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&amp;at_campaign=rss</link>
@@ -4366,16 +4376,6 @@
       <media:content url="https://i.guim.co.uk/img/media/e2af35e6ac64d9cf53dcc43974739042b10ea62c/893_380_3514_2811/master/3514.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=46848333032b34a88c2ea6b57e2fd877" medium="image" type="image/jpeg" />
       <enclosure url="https://i.guim.co.uk/img/media/e2af35e6ac64d9cf53dcc43974739042b10ea62c/893_380_3514_2811/master/3514.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=46848333032b34a88c2ea6b57e2fd877" type="image/jpeg" length="0" />
       <source url="https://www.theguardian.com">www.theguardian.com</source>
-    </item>
-    <item>
-      <title>Attacker gets away with up to $3 billion from Binance</title>
-      <link>https://www.citationneeded.news/binance-theft/</link>
-      <guid isPermaLink="true">https://www.citationneeded.news/binance-theft/</guid>
-      <description>Stablecoin issuers froze about $2.4 billion of the roughly $5.5 billion stolen. The rest may exceed Binance’s insurance fund, and the man promising to make users whole isn’t supposed to be running the company.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.citationneeded.news/rss/&lt;/small&gt;</description>
-      <pubDate>Thu, 29 Oct 2026 23:58:40 +0000</pubDate>
-      <media:content url="https://www.citationneeded.news/content/images/2026/10/2022_-_Press_Conferences_BE6_1620_-52472404534-.jpg" medium="image" type="image/jpeg" />
-      <enclosure url="https://www.citationneeded.news/content/images/2026/10/2022_-_Press_Conferences_BE6_1620_-52472404534-.jpg" type="image/jpeg" length="0" />
-      <source url="https://www.citationneeded.news">www.citationneeded.news</source>
     </item>
   </channel>
 </rss>
