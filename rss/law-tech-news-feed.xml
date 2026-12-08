@@ -5,8 +5,16 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 15:56:02 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 16:56:23 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Congress Is Once Again Using The NDAA To Pass A Bad Internet Law. This Time It’s STOP CSAM.</title>
+      <link>https://www.techdirt.com/2026/12/08/congress-is-once-again-using-the-ndaa-to-pass-a-bad-internet-law-this-time-its-stop-csam/</link>
+      <guid isPermaLink="true">https://www.techdirt.com/2026/12/08/congress-is-once-again-using-the-ndaa-to-pass-a-bad-internet-law-this-time-its-stop-csam/</guid>
+      <description>&amp;amp;#8216;Tis the season in which Congress often tries to sneak bad internet bills into various totally unrelated &amp;amp;#8220;must pass&amp;amp;#8221; bills. Every few years, politicians who can&amp;amp;#8217;t pass their bad internet bills through the normal course of business try to sneak them into annual &amp;amp;#8220;must pass&amp;amp;#8221; bills, like National Defense Authorization Act (NDAA) which sets the [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.techdirt.com/feed/&lt;/small&gt;</description>
+      <pubDate>Tue, 08 Dec 2026 21:15:20 +0000</pubDate>
+      <source url="https://www.techdirt.com">www.techdirt.com</source>
+    </item>
     <item>
       <title>DOJ links Megaspeed to alleged Nvidia chip smuggling</title>
       <link>https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj</link>
@@ -4368,14 +4376,6 @@
       <media:content url="https://i.guim.co.uk/img/media/f84e43fdfd782096ab7cda1b19640357b6b43cb3/299_52_2305_1844/master/2305.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=d3e08772ea4eae20d747d5b40f7669cf" medium="image" type="image/jpeg" />
       <enclosure url="https://i.guim.co.uk/img/media/f84e43fdfd782096ab7cda1b19640357b6b43cb3/299_52_2305_1844/master/2305.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=d3e08772ea4eae20d747d5b40f7669cf" type="image/jpeg" length="0" />
       <source url="https://www.theguardian.com">www.theguardian.com</source>
-    </item>
-    <item>
-      <title>Clio Shows Off Clean, Intuitive Design Reminiscent Of An Apple Product Launch</title>
-      <link>https://abovethelaw.com/2026/10/clio-shows-off-clean-intuitive-design-reminiscent-of-an-apple-product-launch/</link>
-      <guid isPermaLink="true">https://abovethelaw.com/2026/10/clio-shows-off-clean-intuitive-design-reminiscent-of-an-apple-product-launch/</guid>
-      <description>But as the company looks more like Apple, do its partners have reason to worry? The post Clio Shows Off Clean, Intuitive Design Reminiscent Of An Apple Product Launch appeared first on Above the Law.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://abovethelaw.com/feed/&lt;/small&gt;</description>
-      <pubDate>Fri, 30 Oct 2026 17:48:00 +0000</pubDate>
-      <source url="https://abovethelaw.com">abovethelaw.com</source>
     </item>
   </channel>
 </rss>
