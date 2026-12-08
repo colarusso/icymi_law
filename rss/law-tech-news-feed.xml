@@ -5,8 +5,16 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 09:56:00 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 10:56:19 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work</title>
+      <link>https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/</guid>
+      <description>The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://techcrunch.com/feed/&lt;/small&gt;</description>
+      <pubDate>Tue, 08 Dec 2026 15:01:22 +0000</pubDate>
+      <source url="https://techcrunch.com">techcrunch.com</source>
+    </item>
     <item>
       <title>Study Estimates 2% of Federal Court Opinions are Written with the Assistance of AI</title>
       <link>https://www.lawnext.com/2026/12/study-estimates-2-of-federal-court-opinions-are-written-with-the-assistance-of-ai.html</link>
@@ -4369,14 +4377,6 @@
       <guid isPermaLink="true">https://www.lawnext.com/2026/10/today-on-legaltech-week-conference-round-up-reports-from-cliocon-everlaw-and-netdocs-plus-law360s-rachel-rippetoe-sits-in.html</guid>
       <description>Got conferences? If so, then probably one or more of Legaltech Week&amp;amp;#8217;s regular panelists has been there in the last couple weeks — from ClioCon in Boston to the Everlaw Summit in San Francisco to NetDocuments Inspire in Orland0 and some smaller ones along the way — and we will be sharing our reports and [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.lawnext.com/feed&lt;/small&gt;</description>
       <pubDate>Fri, 30 Oct 2026 14:40:32 +0000</pubDate>
-      <source url="https://www.lawnext.com">www.lawnext.com</source>
-    </item>
-    <item>
-      <title>LawNext Podcast: NetDocs CEO Josh Baxter on Why the DMS is Becoming the Law Firm’s ‘Intelligence Layer’</title>
-      <link>https://www.lawnext.com/2026/10/lawnext-podcast-netdocs-ceo-josh-baxter-on-why-the-dms-is-becoming-the-law-firms-intelligence-layer.html</link>
-      <guid isPermaLink="true">https://www.lawnext.com/2026/10/lawnext-podcast-netdocs-ceo-josh-baxter-on-why-the-dms-is-becoming-the-law-firms-intelligence-layer.html</guid>
-      <description>NetDocuments CEO Josh Baxter believes the document management system is becoming something even greater — a law firm&amp;amp;#8217;s organizational intelligence layer. As lawyers increasingly do their work inside AI tools such as Claude, Harvey, Legora and ChatGPT, Baxter says NetDocuments&amp;amp;#8217; job is to build and preserve the firm&amp;amp;#8217;s context, then make it accessible through whatever interface [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.lawnext.com/feed&lt;/small&gt;</description>
-      <pubDate>Fri, 30 Oct 2026 13:21:39 +0000</pubDate>
       <source url="https://www.lawnext.com">www.lawnext.com</source>
     </item>
   </channel>
