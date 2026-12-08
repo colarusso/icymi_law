@@ -5,8 +5,38 @@
     <link>https://icymilaw.org/#aipapers</link>
     <description>Popular AI paper-like links shared recently on Bluesky.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 05:07:43 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 05:08:00 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/aipapers.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>EdgeVDB: A 324 KB Vector Database for Sub-Millisecond On-Device RAG</title>
+      <link>https://arxiv.org/abs/2612.07423</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.07423</guid>
+      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:iakjx7d3ypfa5ycegrylvt2m/bafkreidqmqwy3yg4tl3phag6b33z4zqxmqu4b2m6eya4gutzr2weqdsdui" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;Retrieval-augmented generation is moving onto phones and other edge devices, where the retrieval layer must fit in a small binary, run without a server, and perform well on mobile processors. We prese...&lt;br&gt;&lt;br&gt;&lt;small&gt; 🔥 · reposts: 1 · likes: 6&lt;/small&gt;</description>
+      <pubDate>Tue, 08 Dec 2026 05:08:00 -0500</pubDate>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:iakjx7d3ypfa5ycegrylvt2m/bafkreidqmqwy3yg4tl3phag6b33z4zqxmqu4b2m6eya4gutzr2weqdsdui" medium="image" type="image/jpeg" />
+      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:iakjx7d3ypfa5ycegrylvt2m/bafkreidqmqwy3yg4tl3phag6b33z4zqxmqu4b2m6eya4gutzr2weqdsdui" type="image/jpeg" length="0" />
+      <source url="https://arxiv.org">arxiv.org</source>
+    </item>
+    <item>
+      <title>AI agents in the wild spontaneously develop shared vocabularies</title>
+      <link>https://arxiv.org/abs/2612.06544</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.06544</guid>
+      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:d3hkcs4lca46ic74i6hcytfi/bafkreidqmqwy3yg4tl3phag6b33z4zqxmqu4b2m6eya4gutzr2weqdsdui" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;Shared names let a group refer to a place, tool or plan without describing it. AI agents develop them in controlled experiments, but do they do so in open-ended interactions in the wild? We follow nam...&lt;br&gt;&lt;br&gt;&lt;small&gt;reposts: 1 · likes: 3&lt;/small&gt;</description>
+      <pubDate>Tue, 08 Dec 2026 05:08:00 -0500</pubDate>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:d3hkcs4lca46ic74i6hcytfi/bafkreidqmqwy3yg4tl3phag6b33z4zqxmqu4b2m6eya4gutzr2weqdsdui" medium="image" type="image/jpeg" />
+      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:d3hkcs4lca46ic74i6hcytfi/bafkreidqmqwy3yg4tl3phag6b33z4zqxmqu4b2m6eya4gutzr2weqdsdui" type="image/jpeg" length="0" />
+      <source url="https://arxiv.org">arxiv.org</source>
+    </item>
+    <item>
+      <title>Closing the Analyze-to-Design Gap: An Authorization-Bounded Agent for Self-Driving Laboratories</title>
+      <link>https://arxiv.org/abs/2611.25043</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.25043</guid>
+      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:cxbkmnuhy6pjnjfxheyze4em/bafkreiflo6xt7is6b2iafwghkjahlgggocme5jwjsbeuqqwcywuvjhmszm" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;Artificial intelligence (AI) agents are increasingly integrated into self-driving laboratories (SDLs) to plan experiments and interpret results. However, analytical reasoning alone does not make a laboratory autonomous: autonomy in an SDL is achievable only when the agent can be trusted to act on physical hardware unsupervised and knows when to defer to a human. Here, we present an architecture that integrates an agent at the Analyze-Design interface of the Design-Make-Test-Analyze (DMTA) cycle, enabling agent-driven measurement selection and data interpretation while ensuring that state-changing operations are authorized, validated, and auditable. We demonstrate this architecture on a liquid chromatography-mass spectrometry (LC-MS) instrument in an oxidant-screening campaign for synthesizing an organic dye. Within human-defined campaign limits, the agent submitted measurement jobs, interpreted mass spectrometry (MS) and diode-array detection (DAD) data, flagged failed experiments, and produced an oxidant ranking. This ranking matched that obtained from scripted peak integration, and organic chemists confirmed the agent&amp;#x27;s spectral interpretations and failure assignments. In a simulated environment that replays the archived LC-MS data, where the agent chose which wells to inject under varying injection limits, it measured the highest-yielding condition at about its seventh injection, against 14.5 on average for a random order, and identified it in every campaign with a limit of eight or more injections. An agent can therefore close the analysis-to-design gap while its actions stay bounded and verifiable, which is a step toward greater autonomy for SDLs.&lt;br&gt;&lt;br&gt;&lt;small&gt;reposts: 1 · likes: 3&lt;/small&gt;</description>
+      <pubDate>Tue, 08 Dec 2026 05:08:00 -0500</pubDate>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:cxbkmnuhy6pjnjfxheyze4em/bafkreiflo6xt7is6b2iafwghkjahlgggocme5jwjsbeuqqwcywuvjhmszm" medium="image" type="image/jpeg" />
+      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:cxbkmnuhy6pjnjfxheyze4em/bafkreiflo6xt7is6b2iafwghkjahlgggocme5jwjsbeuqqwcywuvjhmszm" type="image/jpeg" length="0" />
+      <source url="https://arxiv.org">arxiv.org</source>
+    </item>
     <item>
       <title>Reckoning with the Political Economy of AI: Avoiding Decoys in Pursuit of Accountability</title>
       <link>https://arxiv.org/abs/2604.16106</link>
@@ -461,36 +491,6 @@
       <pubDate>Sun, 22 Nov 2026 05:08:22 -0500</pubDate>
       <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreiejmbuytvi6ifn7g5pakewsvrsd5qyqhgheviemvussd77w2pibiy" medium="image" type="image/jpeg" />
       <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreiejmbuytvi6ifn7g5pakewsvrsd5qyqhgheviemvussd77w2pibiy" type="image/jpeg" length="0" />
-      <source url="https://arxiv.org">arxiv.org</source>
-    </item>
-    <item>
-      <title>WorkWorlds: Evaluating Agents in a Company Built Before the Task</title>
-      <link>https://arxiv.org/abs/2609.23806</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2609.23806</guid>
-      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreibrlgkvfydiegztdsjaw2l5l7qjh34opyso4cg7mhbn37pznq7kwe" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;ArXiv link for WorkWorlds: Evaluating Agents in a Company Built Before the Task&lt;br&gt;&lt;br&gt;&lt;small&gt; 🔥 · reposts: 0 · likes: 4&lt;/small&gt;</description>
-      <pubDate>Sun, 22 Nov 2026 05:08:22 -0500</pubDate>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreibrlgkvfydiegztdsjaw2l5l7qjh34opyso4cg7mhbn37pznq7kwe" medium="image" type="image/jpeg" />
-      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreibrlgkvfydiegztdsjaw2l5l7qjh34opyso4cg7mhbn37pznq7kwe" type="image/jpeg" length="0" />
-      <source url="https://arxiv.org">arxiv.org</source>
-    </item>
-    <item>
-      <title>Reward misalignment as an opportunity for materials discovery</title>
-      <link>https://arxiv.org/abs/2611.26186</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.26186</guid>
-      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreibuwkwgfwp7tw2tmvrksxz3o7rlllyrflzfvigcgwhwujmo7dce6q" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;ArXiv link for Reward misalignment as an opportunity for materials discovery&lt;br&gt;&lt;br&gt;&lt;small&gt; 🔥 · reposts: 1 · likes: 1&lt;/small&gt;</description>
-      <pubDate>Sun, 22 Nov 2026 05:08:22 -0500</pubDate>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreibuwkwgfwp7tw2tmvrksxz3o7rlllyrflzfvigcgwhwujmo7dce6q" medium="image" type="image/jpeg" />
-      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreibuwkwgfwp7tw2tmvrksxz3o7rlllyrflzfvigcgwhwujmo7dce6q" type="image/jpeg" length="0" />
-      <source url="https://arxiv.org">arxiv.org</source>
-    </item>
-    <item>
-      <title>System-One RSI: Building Muscle Memory for Interactive Agents through Guided Practice</title>
-      <link>https://arxiv.org/abs/2611.26007</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.26007</guid>
-      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreickvvtrmcv3nwnesd2ds52akaxuacib73wbamkhjp2ncrz3lojuuy" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;ArXiv link for System-One RSI: Building Muscle Memory for Interactive Agents through Guided Practice&lt;br&gt;&lt;br&gt;&lt;small&gt; 🔥 · reposts: 1 · likes: 1&lt;/small&gt;</description>
-      <pubDate>Sun, 22 Nov 2026 05:08:22 -0500</pubDate>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreickvvtrmcv3nwnesd2ds52akaxuacib73wbamkhjp2ncrz3lojuuy" medium="image" type="image/jpeg" />
-      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreickvvtrmcv3nwnesd2ds52akaxuacib73wbamkhjp2ncrz3lojuuy" type="image/jpeg" length="0" />
       <source url="https://arxiv.org">arxiv.org</source>
     </item>
   </channel>
