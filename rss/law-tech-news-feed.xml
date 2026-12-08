@@ -5,8 +5,16 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 12:56:22 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 13:55:59 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it</title>
+      <link>https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety</link>
+      <guid isPermaLink="true">https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety</guid>
+      <description>Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: &amp;quot;Humanity has lost control, collectively, over the AI we have created.&amp;quot; The response, he said, should be swift legislative action as Congress&amp;#x27; balance of power shifts. Smith said that IT teams across universities, utilities, and every other sector [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.theverge.com/rss/index.xml&lt;/small&gt;</description>
+      <pubDate>Tue, 08 Dec 2026 18:21:20 +0000</pubDate>
+      <source url="https://www.theverge.com">www.theverge.com</source>
+    </item>
     <item>
       <title>Social media ban will be 'emergency brake' for online harm to children, government says</title>
       <link>https://www.bbc.co.uk/news/articles/c620521px5xzo?at_medium=RSS&amp;at_campaign=rss</link>
@@ -4370,16 +4378,6 @@
       <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/10/GettyImages-1425343562-1152x648.jpg" medium="image" type="image/jpeg" />
       <enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/10/GettyImages-1425343562-1152x648.jpg" type="image/jpeg" length="0" />
       <source url="https://arstechnica.com">arstechnica.com</source>
-    </item>
-    <item>
-      <title>Experts warn AI copyright changes could breach Australian constitution and spark huge compensation rights case</title>
-      <link>https://www.theguardian.com/law/2026/oct/31/experts-warn-ai-copyright-changes-could-breach-australian-constitution-and-spark-huge-compensation-rights-case</link>
-      <guid isPermaLink="true">https://www.theguardian.com/law/2026/oct/31/experts-warn-ai-copyright-changes-could-breach-australian-constitution-and-spark-huge-compensation-rights-case</guid>
-      <description>Scraping copyrighted material from internet could ‘potentially’ amount to acquisition of property by government, Anne Twomey saysGet our daily political email, free app or daily news podcastAltering copyright law to allow AI companies to scrape music, books and journalism could trigger a constitutional breach, Coalition senators and the recording industry have warned, as they raise new fears it could open Australia to massive legal action and compensation claims from rights holders worldwide.The attorney general’s department admitted it was “extremely alive” to the issue, and Australia’s leading constitutional expert, Anne Twomey, agreed there was “potentially” a concern – depending how legislation was drafted – that granting AI companies permission to scrape copyrighted material from the internet could amount to an acquisition of property by the government. Continue reading...&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.theguardian.com/us/technology/rss&lt;/small&gt;</description>
-      <pubDate>Fri, 30 Oct 2026 14:00:18 +0000</pubDate>
-      <media:content url="https://i.guim.co.uk/img/media/3e7a0fdd3ee1b88bfd479f84f93eb5b6dec2668e/703_0_4478_3583/master/4478.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=2593b4fbc81435c52aba38620941ff0c" medium="image" type="image/jpeg" />
-      <enclosure url="https://i.guim.co.uk/img/media/3e7a0fdd3ee1b88bfd479f84f93eb5b6dec2668e/703_0_4478_3583/master/4478.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=2593b4fbc81435c52aba38620941ff0c" type="image/jpeg" length="0" />
-      <source url="https://www.theguardian.com">www.theguardian.com</source>
     </item>
   </channel>
 </rss>
