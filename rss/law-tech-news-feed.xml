@@ -5,8 +5,26 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 13:55:59 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 14:56:06 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>DOJ links Megaspeed to alleged Nvidia chip smuggling</title>
+      <link>https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj</link>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj</guid>
+      <description>The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia&amp;#x27;s powerful AI chips to China, as reported earlier by the Associated Press and The New York Times. The updated indictment, unsealed on Tuesday, builds on a federal case against other individuals, including Super Micro co-founder Yih-Shyan &amp;quot;Wally&amp;quot; [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.theverge.com/rss/index.xml&lt;/small&gt;</description>
+      <pubDate>Tue, 08 Dec 2026 19:40:46 +0000</pubDate>
+      <source url="https://www.theverge.com">www.theverge.com</source>
+    </item>
+    <item>
+      <title>New York Times sues SpaceX to stop Grok from stealing news in real time</title>
+      <link>https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/</link>
+      <guid isPermaLink="true">https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/</guid>
+      <description>NYT wants all Grok models trained on its articles destroyed.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: http://feeds.arstechnica.com/arstechnica/index&lt;/small&gt;</description>
+      <pubDate>Tue, 08 Dec 2026 19:22:29 +0000</pubDate>
+      <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305777177-1024x648.jpg" medium="image" type="image/jpeg" />
+      <enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305777177-1024x648.jpg" type="image/jpeg" length="0" />
+      <source url="https://arstechnica.com">arstechnica.com</source>
+    </item>
     <item>
       <title>Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it</title>
       <link>https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety</link>
@@ -4358,26 +4376,6 @@
       <description>But as the company looks more like Apple, do its partners have reason to worry? The post Clio Shows Off Clean, Intuitive Design Reminiscent Of An Apple Product Launch appeared first on Above the Law.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://abovethelaw.com/feed/&lt;/small&gt;</description>
       <pubDate>Fri, 30 Oct 2026 17:48:00 +0000</pubDate>
       <source url="https://abovethelaw.com">abovethelaw.com</source>
-    </item>
-    <item>
-      <title>It’s always North Korea</title>
-      <link>https://www.citationneeded.news/its-always-north-korea/</link>
-      <guid isPermaLink="true">https://www.citationneeded.news/its-always-north-korea/</guid>
-      <description>Answering your questions about who was behind the Binance hack, how they launder the money, and where it goes&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.citationneeded.news/rss/&lt;/small&gt;</description>
-      <pubDate>Fri, 30 Oct 2026 17:03:56 +0000</pubDate>
-      <media:content url="https://www.citationneeded.news/content/images/2026/10/dprk-binance.png" medium="image" type="image/png" />
-      <enclosure url="https://www.citationneeded.news/content/images/2026/10/dprk-binance.png" type="image/png" length="0" />
-      <source url="https://www.citationneeded.news">www.citationneeded.news</source>
-    </item>
-    <item>
-      <title>Thousands of “ghost students” use AI to steal millions in student loans, DOJ says</title>
-      <link>https://arstechnica.com/tech-policy/2026/10/doj-exposes-ghost-students-using-ai-to-complete-courses-steal-student-loans/</link>
-      <guid isPermaLink="true">https://arstechnica.com/tech-policy/2026/10/doj-exposes-ghost-students-using-ai-to-complete-courses-steal-student-loans/</guid>
-      <description>Applying for FAFSA may get messy as DOJ “ghost student” crackdown ramps up.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: http://feeds.arstechnica.com/arstechnica/index&lt;/small&gt;</description>
-      <pubDate>Fri, 30 Oct 2026 16:53:49 +0000</pubDate>
-      <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/10/GettyImages-1425343562-1152x648.jpg" medium="image" type="image/jpeg" />
-      <enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/10/GettyImages-1425343562-1152x648.jpg" type="image/jpeg" length="0" />
-      <source url="https://arstechnica.com">arstechnica.com</source>
     </item>
   </channel>
 </rss>
