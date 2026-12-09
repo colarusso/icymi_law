@@ -5,8 +5,16 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 14:56:09 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 15:56:17 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Senator Hawley introduces a data center moratorium bill, the first from a Republican</title>
+      <link>https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/</guid>
+      <description>Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://techcrunch.com/feed/&lt;/small&gt;</description>
+      <pubDate>Wed, 09 Dec 2026 20:53:13 +0000</pubDate>
+      <source url="https://techcrunch.com">techcrunch.com</source>
+    </item>
     <item>
       <title>Congress Can Take Action Now To Restore Strong Patent Reviews</title>
       <link>https://www.eff.org/deeplinks/2026/12/congress-can-take-action-now-restore-strong-patent-reviews</link>
@@ -4366,14 +4374,6 @@
       <media:content url="https://i.guim.co.uk/img/media/52be4530d7e3640e661d83a08791923838efe95f/514_0_5031_4024/master/5031.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=41de7dd66d7ff4ac769757dd305e4700" medium="image" type="image/jpeg" />
       <enclosure url="https://i.guim.co.uk/img/media/52be4530d7e3640e661d83a08791923838efe95f/514_0_5031_4024/master/5031.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=41de7dd66d7ff4ac769757dd305e4700" type="image/jpeg" length="0" />
       <source url="https://www.theguardian.com">www.theguardian.com</source>
-    </item>
-    <item>
-      <title>Last Weil And Testament — See Generally</title>
-      <link>https://abovethelaw.com/2026/11/last-weil-and-testament-see-generally/</link>
-      <guid isPermaLink="true">https://abovethelaw.com/2026/11/last-weil-and-testament-see-generally/</guid>
-      <description>Last Weil And Testament: Weil Gotshal will close up shop after 95 years, following a partner exodus and a failed merger. The farewell message to associates promises up to 90 days of salary and benefits, January bonuses for those who stick around, and a reminder to keep billing. Should Auld Salaries Be Forgot: Fenwick &amp;amp;#38; West will move associates on its 1,950-hour track to the $235K salary scale effective January 1, 2027. Pay The Piper: DLA Piper matched Milbank&amp;#x27;s $235K scale and summer special bonuses, then added enhanced bonuses worth up to 50 percent of market for every 100 hours an associate bills beyond 2,000. Requesting A Mulligan: Hours after Judge Ana Reyes enjoined the administration from felling more trees at East Potomac Golf Course, Trump announced on Truth Social that the course will close for renovation on November 15. Comey Again?: Just as we learned that Judge Jesse Furman ordered Maurene Comey reinstated with back pay over her unlawful firing, the DOJ unsealed its third attempt to prosecute her father, this time over an alleged 2016 leak charged through a waiverless information in a questionable bid to avoid the statute of limitations. One More Thing: Jack Newton closed his ClioCon keynote with an Apple-smooth demo that carried a matter from AI-answered intake call to asking the client for a review. But as Clio adds more features, one has to wonder what&amp;#x27;s going to be left for the partners. The post Last Weil And Testament &amp;amp;#8212; See Generally appeared first on Above the Law.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://abovethelaw.com/feed/&lt;/small&gt;</description>
-      <pubDate>Mon, 02 Nov 2026 00:41:45 +0000</pubDate>
-      <source url="https://abovethelaw.com">abovethelaw.com</source>
     </item>
   </channel>
 </rss>
