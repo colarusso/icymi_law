@@ -5,8 +5,26 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 15:56:17 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 16:56:04 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Oura faces U.S. patent setback in smart ring battle with Ultrahuman</title>
+      <link>https://techcrunch.com/2026/12/09/oura-faces-u-s-patent-setback-in-smart-ring-battle-with-ultrahuman/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/09/oura-faces-u-s-patent-setback-in-smart-ring-battle-with-ultrahuman/</guid>
+      <description>A foundational U.S. patent office decision has gone against Oura, but it doesn&amp;#x27;t automatically cancel the U.S. import ban on Ultrahuman&amp;#x27;s Ring Air. Oura says it will appeal if necessary.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://techcrunch.com/feed/&lt;/small&gt;</description>
+      <pubDate>Wed, 09 Dec 2026 21:43:58 +0000</pubDate>
+      <source url="https://techcrunch.com">techcrunch.com</source>
+    </item>
+    <item>
+      <title>Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China</title>
+      <link>https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/</link>
+      <guid isPermaLink="true">https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/</guid>
+      <description>First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: http://feeds.arstechnica.com/arstechnica/index&lt;/small&gt;</description>
+      <pubDate>Wed, 09 Dec 2026 21:15:28 +0000</pubDate>
+      <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/via-DOJ-Nvidia-chip-smuggling-charges-1152x648-1796848878.jpg" medium="image" type="image/jpeg" />
+      <enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/via-DOJ-Nvidia-chip-smuggling-charges-1152x648-1796848878.jpg" type="image/jpeg" length="0" />
+      <source url="https://arstechnica.com">arstechnica.com</source>
+    </item>
     <item>
       <title>Senator Hawley introduces a data center moratorium bill, the first from a Republican</title>
       <link>https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/</link>
@@ -4356,24 +4374,6 @@
       <description>Scissero, an AI-enabled law firm, has told Artificial Lawyer they are seeking to bring aboard talent and assets from Weil Gotshal as the New York ...&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.artificiallawyer.com/feed/&lt;/small&gt;</description>
       <pubDate>Mon, 02 Nov 2026 08:07:32 +0000</pubDate>
       <source url="https://www.artificiallawyer.com">www.artificiallawyer.com</source>
-    </item>
-    <item>
-      <title>How Specialist AI Agents Support Evidence-Based Arbitrator Selection</title>
-      <link>https://www.artificiallawyer.com/2026/11/02/how-specialist-ai-agents-support-evidence-based-arbitrator-selection/</link>
-      <guid isPermaLink="true">https://www.artificiallawyer.com/2026/11/02/how-specialist-ai-agents-support-evidence-based-arbitrator-selection/</guid>
-      <description>By Jean-Rémi de Maistre, CEO, Jus Mundi. Arbitrator selection: a consequential decision, a fragmented process Arbitration is a consensual dispute resolution mechanism widely used to ...&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.artificiallawyer.com/feed/&lt;/small&gt;</description>
-      <pubDate>Mon, 02 Nov 2026 07:31:46 +0000</pubDate>
-      <source url="https://www.artificiallawyer.com">www.artificiallawyer.com</source>
-    </item>
-    <item>
-      <title>Police use facial recognition to scan one million faces in WA trial leading to 122 arrests</title>
-      <link>https://www.theguardian.com/australia-news/2026/nov/02/wa-police-facial-recognition-technology-trial</link>
-      <guid isPermaLink="true">https://www.theguardian.com/australia-news/2026/nov/02/wa-police-facial-recognition-technology-trial</guid>
-      <description>Deployments of surveillance vans over five months resulted in nine false alerts and led officers to engage with 146 registered sex offendersGet our breaking news email, free app or daily news podcastMore than a million people have had their faces scanned in a trial of real-time facial recognition technology in Western Australia, resulting in 122 arrests and nine incorrect alerts.WA police said under the five-month trial, which concluded on Saturday, the technology scanned 1,380,882 faces after 100 deployments across 43 regional and metropolitan locations. Continue reading...&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.theguardian.com/us/technology/rss&lt;/small&gt;</description>
-      <pubDate>Mon, 02 Nov 2026 06:12:52 +0000</pubDate>
-      <media:content url="https://i.guim.co.uk/img/media/52be4530d7e3640e661d83a08791923838efe95f/514_0_5031_4024/master/5031.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=41de7dd66d7ff4ac769757dd305e4700" medium="image" type="image/jpeg" />
-      <enclosure url="https://i.guim.co.uk/img/media/52be4530d7e3640e661d83a08791923838efe95f/514_0_5031_4024/master/5031.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=41de7dd66d7ff4ac769757dd305e4700" type="image/jpeg" length="0" />
-      <source url="https://www.theguardian.com">www.theguardian.com</source>
     </item>
   </channel>
 </rss>
