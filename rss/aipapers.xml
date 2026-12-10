@@ -5,8 +5,28 @@
     <link>https://icymilaw.org/#aipapers</link>
     <description>Popular AI paper-like links shared recently on Bluesky.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 05:09:08 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 05:08:38 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/aipapers.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The NIH wants to mandate preprints. Will the policy erode trust in federally funded research?</title>
+      <link>https://www.statnews.com/2026/12/09/nih-preprint-policy-change-experts-see-proposed-mandate-as-speed-vs-trust/</link>
+      <guid isPermaLink="true">https://www.statnews.com/2026/12/09/nih-preprint-policy-change-experts-see-proposed-mandate-as-speed-vs-trust/</guid>
+      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:f5j66gguacu2rqrqxdqzozpa/bafkreigfxgaxdyuwzwevh4ou3esjujll4eiop63sre32r5eo3uzoc3wdai" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;NIH Director Jay Bhattacharya wants agency-funded researchers to publish their work on preprint servers. Some experts worry about the impact on trust in science.&lt;br&gt;&lt;br&gt;&lt;small&gt; 🔥🔥🔥🔥 · reposts: 14 · likes: 29&lt;/small&gt;</description>
+      <pubDate>Thu, 10 Dec 2026 05:08:38 -0500</pubDate>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:f5j66gguacu2rqrqxdqzozpa/bafkreigfxgaxdyuwzwevh4ou3esjujll4eiop63sre32r5eo3uzoc3wdai" medium="image" type="image/jpeg" />
+      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:f5j66gguacu2rqrqxdqzozpa/bafkreigfxgaxdyuwzwevh4ou3esjujll4eiop63sre32r5eo3uzoc3wdai" type="image/jpeg" length="0" />
+      <source url="https://www.statnews.com">www.statnews.com</source>
+    </item>
+    <item>
+      <title>NIH wants to require grantees to post their papers as preprints</title>
+      <link>https://www.science.org/content/article/nih-wants-require-grantees-post-their-papers-preprints</link>
+      <guid isPermaLink="true">https://www.science.org/content/article/nih-wants-require-grantees-post-their-papers-preprints</guid>
+      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:5talrvwomnljxgdvcmpddyu7/bafkreidm7c4y6rxwvkpxg6ajygrn24h42e6zbztovv7f25jfnc3un5yh4y" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;Proposed policy would speed dissemination of findings before they are peer reviewed&lt;br&gt;&lt;br&gt;&lt;small&gt;reposts: 2 · likes: 2&lt;/small&gt;</description>
+      <pubDate>Thu, 10 Dec 2026 05:08:38 -0500</pubDate>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:5talrvwomnljxgdvcmpddyu7/bafkreidm7c4y6rxwvkpxg6ajygrn24h42e6zbztovv7f25jfnc3un5yh4y" medium="image" type="image/jpeg" />
+      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:5talrvwomnljxgdvcmpddyu7/bafkreidm7c4y6rxwvkpxg6ajygrn24h42e6zbztovv7f25jfnc3un5yh4y" type="image/jpeg" length="0" />
+      <source url="https://www.science.org">www.science.org</source>
+    </item>
     <item>
       <title>How OpenAI Proved Parity $\notin$ QAC$^0$ and the State of Quantum Circuit Complexity</title>
       <link>https://arxiv.org/abs/2612.13040</link>
@@ -471,26 +491,6 @@
       <pubDate>Mon, 23 Nov 2026 05:08:20 -0500</pubDate>
       <media:content url="/static/browse/0.3.4/images/arxiv-logo-fb.png" medium="image" type="image/png" />
       <enclosure url="/static/browse/0.3.4/images/arxiv-logo-fb.png" type="image/png" length="0" />
-      <source url="https://arxiv.org">arxiv.org</source>
-    </item>
-    <item>
-      <title>EverydayBench: Evaluating Satisfactory Completion of Live User-Facing Digital Work</title>
-      <link>https://arxiv.org/abs/2611.25146</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.25146</guid>
-      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreice5cs5grw3d2tbd72eyncu3jpw4hg5o2553jnrflczc6cbvjhl4i" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;ArXiv link for EverydayBench: Evaluating Satisfactory Completion of Live User-Facing Digital Work&lt;br&gt;&lt;br&gt;&lt;small&gt; 🔥🔥🔥 · reposts: 1 · likes: 5&lt;/small&gt;</description>
-      <pubDate>Sun, 22 Nov 2026 05:08:22 -0500</pubDate>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreice5cs5grw3d2tbd72eyncu3jpw4hg5o2553jnrflczc6cbvjhl4i" medium="image" type="image/jpeg" />
-      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreice5cs5grw3d2tbd72eyncu3jpw4hg5o2553jnrflczc6cbvjhl4i" type="image/jpeg" length="0" />
-      <source url="https://arxiv.org">arxiv.org</source>
-    </item>
-    <item>
-      <title>When AI Analysts Disagree: Agentic Multiverse Analysis and the Robustness of Empirical Research</title>
-      <link>https://arxiv.org/abs/2611.25198</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.25198</guid>
-      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:67o3vyje5wbsvdzufzpauikr/bafkreicr3mneaf2wlkwqo7q4f5hc424cplbdblc4y5u4xiazo7wqcqirzu" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;Abstract page for arXiv paper 2611.25198: When AI Analysts Disagree: Agentic Multiverse Analysis and the Robustness of Empirical Research&lt;br&gt;&lt;br&gt;&lt;small&gt; 🔥🔥 · reposts: 0 · likes: 5&lt;/small&gt;</description>
-      <pubDate>Sun, 22 Nov 2026 05:08:22 -0500</pubDate>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:67o3vyje5wbsvdzufzpauikr/bafkreicr3mneaf2wlkwqo7q4f5hc424cplbdblc4y5u4xiazo7wqcqirzu" medium="image" type="image/jpeg" />
-      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:67o3vyje5wbsvdzufzpauikr/bafkreicr3mneaf2wlkwqo7q4f5hc424cplbdblc4y5u4xiazo7wqcqirzu" type="image/jpeg" length="0" />
       <source url="https://arxiv.org">arxiv.org</source>
     </item>
   </channel>
