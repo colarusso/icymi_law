@@ -5,8 +5,52 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 15:55:47 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 16:55:58 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>EFF Fights for the Right to Post Repair Guides Online</title>
+      <link>https://www.eff.org/deeplinks/2026/12/eff-fights-right-post-repair-guides-online</link>
+      <guid isPermaLink="true">https://www.eff.org/deeplinks/2026/12/eff-fights-right-post-repair-guides-online</guid>
+      <description>When crucial medical devices break, people should be able to fix them. iFixit, an EFF ally, provides the public with the information necessary to do so. iFixit’s Repair Guide Database contains repair guides and manuals for thousands of products, including medical equipment. Thanks to this project, biomedical technicians can quickly and easily access information they need to keep their equipment running—saving time, money, and lives. Not everyone appreciates iFixit’s life-saving work. A representative of Philips, a major manufacturer of medical equipment, is misusing copyright law to have materials in this database taken offline. The firm sent a copyright infringement notice to Amazon Web Services, which hosts the database, regarding a service manual for a medical imaging device. Under the Digital Millennium Copyright Act, these kinds of notices often prompt websites to take down the allegedly infringing material, making them a nearly effortless means of censoring the web. EFF is helping iFixit fight back. We sent a letter to the firm explaining that iFixit’s posting of the service manual was a non-infringing fair use, and iFixit won’t be taking down the post. As EFF explained in its letter, posting factual material to further an important public interest—here, providing repair information—is a “transformative” use. Allowing the device manufacturer to control access to repair information would effectively give that company a monopoly over the market for device maintenance. These anticompetitive effects also support fair use. Additionally, iFixit’s posting of the manual promotes the public interest by improving access to the information needed so that device technicians—and the hospitals they work for—to do their jobs effectively. Meanwhile, the incentive provided by copyright law just isn’t needed here, because Phillips isn’t in the business of selling manuals—it sells medical devices. The right to repair means nothing if private companies can exploit copyright to lock up the information necessary to fix devices. EFF will continue to stand up for the right to repair—and the rights to share and access the information necessary to do so.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.eff.org/rss/updates.xml&lt;/small&gt;</description>
+      <pubDate>Thu, 10 Dec 2026 21:48:27 +0000</pubDate>
+      <media:content url="https://www.eff.org/files/banner_library/tinker-tech_0.png" medium="image" type="image/png" />
+      <enclosure url="https://www.eff.org/files/banner_library/tinker-tech_0.png" type="image/png" length="0" />
+      <source url="https://www.eff.org">www.eff.org</source>
+    </item>
+    <item>
+      <title>Congress Can Learn Lessons From a Video Privacy Law Passed in the 1980s</title>
+      <link>https://www.eff.org/deeplinks/2026/12/congress-can-learn-lessons-video-privacy-law-passed-1980s</link>
+      <guid isPermaLink="true">https://www.eff.org/deeplinks/2026/12/congress-can-learn-lessons-video-privacy-law-passed-1980s</guid>
+      <description>The 1988 Video Privacy Protection Act (VPPA) was passed long before the modern internet, but it should serve as a model for a future comprehensive consumer privacy law to protect all personal data. The VPPA Protects the Privacy of Videos You Watch The VPPA is not perfect. But even with its flaws, its 38-year-old protections are stronger than many of the privacy proposals we see today from Congress and the states. That needs to change. The law restricts companies from disclosing the movies and videos you watch, recognizing that your viewing history can open a window into who you are. The law was passed with a little bit of lawmakers’ own self-interest in mind. The idea to protect video rental history gained traction after judicial nominee Robert Bork&amp;#x27;s rental history was disclosed amid confirmation hearings. The VPPA typically requires a company to obtain opt-in consent to disclose your video data to other companies, and a court order to disclose it to police. Most importantly, the law gives consumers themselves the ability to defend their rights in court—with significant financial penalties if companies fail to comply. Companies don’t like that. The Law Just Survived a Challenge at the Supreme Court This week, the Supreme Court issued a unanimous opinion that held that if you watch videos on a website and subscribe to any of its offerings (not just video subscriptions), the law prevents that website from later disclosing your video watching history without consent. It is a relatively modest decision, but the Court dismissed a tactic companies were trying to use to weaken the law. As companies increasingly share your personal data to target you with online behavioral advertising, VPPA lawsuits have shot up. And companies have attempted to end these lawsuits with hyper technical arguments to limit the type of consumers who are protected and the type of companies regulated by the law. Some companies have even unsuccessfully argued that disclosing your video data is their First Amendment right. At least in this case, the Supreme Court sided with consumer privacy. In the opinion, Supreme Court Justice Neil Gorsuch asked: why didn’t Congress “take the next step and protect the personally identifiable information of everyone who requests a video, regardless of whether they engage in any commercial transaction with a provider?” That is a good question, but it is still too narrow. The right questions are: Why hasn’t Congress taken the next step to protect all types of personal data—not just video watch history? And why are modern-day privacy bills weaker than laws passed in the 1980s? They should be stronger, because corporate collection and exploitation of our personal data has been supercharged in the age of online behavioral advertising, surveillance pricing, and AI training. Congress Can Use the VPPA as a Guide For More Comprehensive Privacy Congress can learn a thing or two from their predecessors who passed the VPPA. First, enforcement is key. If you want companies to change their behavior and respect people’s privacy, there needs to be real enforcement. And that must come directly from consumers themselves—by giving them the ability to defend their rights in court and win financial damages. The Federal Trade Commission and other regulators have limited resources and can only go after the highest-profile offenders, so enforcement cannot be left to regulators alone. Next, real consumer privacy laws protect you from both companies and the government. Often corporate data collection and government surveillance share the same pipeline. The VPPA limits the way companies can turn over user data to law enforcement. They typically need a warrant or court order, and only after the user has been given notice and the opportunity to challenge it. Finally, the law is relatively straightforward and concise. It is about three pages and easier to understand by companies and the general public. Compare that to the 50-page bills that are typical these days, often bloated by complicated loopholes that diminish privacy protection. The VPPA should be a baseline for any modern privacy law. Still, the law is not perfect, and any comprehensive bill should include modern protections. For example, the VPPA relies too much on consumer consent. But decades of experience has taught us that online consent is often not real. Modern online consent is full of dark patterns, terms buried in privacy policies, and click-through agreements that no one reads. Today, we need not just consent, but also data minimization—the idea that companies should not process your data unless it is strictly necessary to provide you the service you requested.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.eff.org/rss/updates.xml&lt;/small&gt;</description>
+      <pubDate>Thu, 10 Dec 2026 21:45:25 +0000</pubDate>
+      <media:content url="https://www.eff.org/files/banner_library/law-4.png" medium="image" type="image/png" />
+      <enclosure url="https://www.eff.org/files/banner_library/law-4.png" type="image/png" length="0" />
+      <source url="https://www.eff.org">www.eff.org</source>
+    </item>
+    <item>
+      <title>The Stealth Bot Prohibition Act Doesn’t Target Bad Bots—And Hurts Everyone Else.</title>
+      <link>https://www.techdirt.com/2026/12/10/the-stealth-bot-prohibition-act-doesnt-target-bad-bots-and-hurts-everyone-else/</link>
+      <guid isPermaLink="true">https://www.techdirt.com/2026/12/10/the-stealth-bot-prohibition-act-doesnt-target-bad-bots-and-hurts-everyone-else/</guid>
+      <description>The open web relies on automated web crawlers, or “bots,” that allow people to search, access, and archive information online. But misconfigured or malicious bots sometimes crawl too aggressively, which can slow down websites or even take them offline—an increasingly prevalent problem in the AI era. In an attempt to deal with this problem, Senators [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.techdirt.com/feed/&lt;/small&gt;</description>
+      <pubDate>Thu, 10 Dec 2026 21:21:31 +0000</pubDate>
+      <source url="https://www.techdirt.com">www.techdirt.com</source>
+    </item>
+    <item>
+      <title>Here is Jensen Huang’s plan to stop Nvidia chip diversion</title>
+      <link>https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/</guid>
+      <description>The embattled Nvidia CEO testified in Congress for the third time this month.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://techcrunch.com/feed/&lt;/small&gt;</description>
+      <pubDate>Thu, 10 Dec 2026 21:20:03 +0000</pubDate>
+      <source url="https://techcrunch.com">techcrunch.com</source>
+    </item>
+    <item>
+      <title>FBI data breach exposed personal information of 100,000 people, lawmaker says</title>
+      <link>https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/</guid>
+      <description>Rep. Jamie Raskin accused the FBI director of attempting to cover up a second data breach at the FBI this year.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://techcrunch.com/feed/&lt;/small&gt;</description>
+      <pubDate>Thu, 10 Dec 2026 21:09:39 +0000</pubDate>
+      <source url="https://techcrunch.com">techcrunch.com</source>
+    </item>
     <item>
       <title>The FCC has failed to whack DJI’s latest mole</title>
       <link>https://www.theverge.com/gadgets/1053232/xtra-tech-camera-fcc-muse-2-pro-on-sale-in-us-despite-ban</link>
@@ -4340,48 +4384,6 @@
       <description>In both a 2021 essay and my 2022 book, A Hacker&amp;amp;#8217;s Mind, I talk about AIs finding vulnerabilities and exploits&amp;amp;#8212;hacking&amp;amp;#8212;the legal system. Here&amp;amp;#8217;s some demonstrations of this from Germany: Legal systems encode the foundations of social order in natural language. Similar to computer systems, the written law can contain vulnerabilities that invite exploitation.1 Courts absorb most exploits through interpretation, and such vulnerabilities rarely surface in the first place. With highly capable AI systems enabling the discovery of vulnerabilities at unprecedented scale, we believe the latter could change...&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.schneier.com/feed/&lt;/small&gt;</description>
       <pubDate>Tue, 03 Nov 2026 12:01:00 +0000</pubDate>
       <source url="https://www.schneier.com">www.schneier.com</source>
-    </item>
-    <item>
-      <title>Copilot for Legal – AL Interview: Carina Negreanu, Microsoft</title>
-      <link>https://www.artificiallawyer.com/2026/11/03/copilot-for-legal-al-interview-carina-negreanu-microsoft/</link>
-      <guid isPermaLink="true">https://www.artificiallawyer.com/2026/11/03/copilot-for-legal-al-interview-carina-negreanu-microsoft/</guid>
-      <description>Microsoft’s new Copilot for Legal is here for the long term and eventually will be available to potentially 100,000s of lawyers worldwide, Legal Vertical leader ...&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.artificiallawyer.com/feed/&lt;/small&gt;</description>
-      <pubDate>Tue, 03 Nov 2026 08:21:31 +0000</pubDate>
-      <source url="https://www.artificiallawyer.com">www.artificiallawyer.com</source>
-    </item>
-    <item>
-      <title>‘A serious failure’: CPS prosecutor cites imaginary case to high court after AI search</title>
-      <link>https://www.theguardian.com/technology/2026/nov/03/a-serious-failure-cps-prosecutor-cites-imaginary-case-to-high-court-after-ai-search</link>
-      <guid isPermaLink="true">https://www.theguardian.com/technology/2026/nov/03/a-serious-failure-cps-prosecutor-cites-imaginary-case-to-high-court-after-ai-search</guid>
-      <description>Exclusive: Nonexistent precedent cited in alleged child rape case adds to dozens of AI-related errors plaguing court proceedingsA senior crown prosecutor acting in a high court case cited an imaginary legal precedent in an error that has sparked fresh concerns about AI hallucinations infecting the justice system.Ravinder Dhillon, representing the Crown Prosecution Service (CPS), referenced an entirely made-up case during a dispute over whether a child should be prosecuted for the rape of his younger sister, court documents have revealed. Continue reading...&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.theguardian.com/us/technology/rss&lt;/small&gt;</description>
-      <pubDate>Tue, 03 Nov 2026 06:00:40 +0000</pubDate>
-      <media:content url="https://i.guim.co.uk/img/media/00c1de4ba03f6807582e6a7932fadc08aaf73c71/676_0_6659_5331/master/6659.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=cbc5910c6d63554f48d67327411258dc" medium="image" type="image/jpeg" />
-      <enclosure url="https://i.guim.co.uk/img/media/00c1de4ba03f6807582e6a7932fadc08aaf73c71/676_0_6659_5331/master/6659.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=cbc5910c6d63554f48d67327411258dc" type="image/jpeg" length="0" />
-      <source url="https://www.theguardian.com">www.theguardian.com</source>
-    </item>
-    <item>
-      <title>‘I Miss Brad’: Heading Into The Midterms Without The Legal Might Of Paul, Weiss — See Also</title>
-      <link>https://abovethelaw.com/2026/11/i-miss-brad-heading-into-the-midterms-without-the-legal-might-of-paul-weiss-see-also/</link>
-      <guid isPermaLink="true">https://abovethelaw.com/2026/11/i-miss-brad-heading-into-the-midterms-without-the-legal-might-of-paul-weiss-see-also/</guid>
-      <description>Biglaw’s Pro Bono Payola Is Paying Off For Trump: The firms that bent the knee are nowhere to be found in the fight over the election. &amp;quot;With Just Enough Of Learning To Misquote&amp;quot;: Jonathan Turley misquoting the McCarthy hearings in his tirade about the Alaska senate race wouldn&amp;#x27;t be a big deal by itself, except that it speaks to his overall lack of intellectual rigor. The Class Of 2026 Bombed The Bar Exam, On The Old Test, No Less: You can’t blame the new test for this one. The 4 Scariest Words For Lawyers: This is actually a pretty frightening phrase! Awards Season!: The American Legal Technology Awards take us back to first principles. The post ‘I Miss Brad’: Heading Into The Midterms Without The Legal Might Of Paul, Weiss &amp;amp;#8212; See Also appeared first on Above the Law.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://abovethelaw.com/feed/&lt;/small&gt;</description>
-      <pubDate>Tue, 03 Nov 2026 00:31:00 +0000</pubDate>
-      <source url="https://abovethelaw.com">abovethelaw.com</source>
-    </item>
-    <item>
-      <title>Legal Ethics Roundup: Can AI Be Ethical?, DOJ Lawyers Under Scrutiny, Weil Gotshal Implodes, ‘Rogue Activist Judges,’ Reading Recommendations, Jobs &amp; More</title>
-      <link>https://abovethelaw.com/2026/11/legal-ethics-roundup-can-ai-be-ethical-doj-lawyers-under-scrutiny-weil-gotshal-implodes-rogue-activist-judges-reading-recommendations-jobs-more/</link>
-      <guid isPermaLink="true">https://abovethelaw.com/2026/11/legal-ethics-roundup-can-ai-be-ethical-doj-lawyers-under-scrutiny-weil-gotshal-implodes-rogue-activist-judges-reading-recommendations-jobs-more/</guid>
-      <description>Your tour of all things related to lawyer and judicial ethics, with University of Houston law professor Renee Knake Jefferson. The post Legal Ethics Roundup: Can AI Be Ethical?, DOJ Lawyers Under Scrutiny, Weil Gotshal Implodes, ‘Rogue Activist Judges,’ Reading Recommendations, Jobs &amp;amp;amp; More appeared first on Above the Law.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://abovethelaw.com/feed/&lt;/small&gt;</description>
-      <pubDate>Mon, 02 Nov 2026 23:34:00 +0000</pubDate>
-      <source url="https://abovethelaw.com">abovethelaw.com</source>
-    </item>
-    <item>
-      <title>Build, Buy, Integrate, Or Wait: The AI Decision Legal Leaders Need To Own</title>
-      <link>https://abovethelaw.com/2026/11/build-buy-integrate-or-wait-the-ai-decision-legal-leaders-need-to-own/</link>
-      <guid isPermaLink="true">https://abovethelaw.com/2026/11/build-buy-integrate-or-wait-the-ai-decision-legal-leaders-need-to-own/</guid>
-      <description>The deep-dish pizza that is enterprise technology meetings. The post Build, Buy, Integrate, Or Wait: The AI Decision Legal Leaders Need To Own appeared first on Above the Law.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://abovethelaw.com/feed/&lt;/small&gt;</description>
-      <pubDate>Mon, 02 Nov 2026 23:02:00 +0000</pubDate>
-      <source url="https://abovethelaw.com">abovethelaw.com</source>
     </item>
   </channel>
 </rss>
