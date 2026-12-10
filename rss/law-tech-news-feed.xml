@@ -5,8 +5,34 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 08:56:38 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 09:56:10 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Proof That AI Is Changing How Inhouse Lawyers Work</title>
+      <link>https://www.artificiallawyer.com/2026/12/10/proof-that-ai-is-changing-how-inhouse-lawyers-work/</link>
+      <guid isPermaLink="true">https://www.artificiallawyer.com/2026/12/10/proof-that-ai-is-changing-how-inhouse-lawyers-work/</guid>
+      <description>A major report by Spellbook provides solid proof that AI is changing how inhouse lawyers work. The pioneering company noted that lawyers using the platform ...&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.artificiallawyer.com/feed/&lt;/small&gt;</description>
+      <pubDate>Thu, 10 Dec 2026 14:09:11 +0000</pubDate>
+      <source url="https://www.artificiallawyer.com">www.artificiallawyer.com</source>
+    </item>
+    <item>
+      <title>Introhive Adds New Task-Specific Relationship Tools to Its MCP Server, for Faster Answers in Claude and Copilot</title>
+      <link>https://www.lawnext.com/2026/12/introhive-adds-new-task-specific-relationship-tools-to-its-mcp-server-for-faster-answers-in-claude-and-copilot.html</link>
+      <guid isPermaLink="true">https://www.lawnext.com/2026/12/introhive-adds-new-task-specific-relationship-tools-to-its-mcp-server-for-faster-answers-in-claude-and-copilot.html</guid>
+      <description>Introhive, a relationship-intelligence platform for professional services firms, has added new workflow capabilities to its Model Context Protocol (MCP) server designed to more specifically address the questions professionals ask most often. The new capabilities are designed to enable lawyers and business development teams to get answers about firm relationships quickly, without leaving Microsoft Copilot or [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.lawnext.com/feed&lt;/small&gt;</description>
+      <pubDate>Thu, 10 Dec 2026 14:08:47 +0000</pubDate>
+      <source url="https://www.lawnext.com">www.lawnext.com</source>
+    </item>
+    <item>
+      <title>Justices hear third-country deportation case</title>
+      <link>https://www.scotusblog.com/2026/12/justices-hear-third-country-deportation-case/</link>
+      <guid isPermaLink="true">https://www.scotusblog.com/2026/12/justices-hear-third-country-deportation-case/</guid>
+      <description>Plus, the court decided a data privacy case.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.scotusblog.com/feed/&lt;/small&gt;</description>
+      <pubDate>Thu, 10 Dec 2026 14:00:00 +0000</pubDate>
+      <media:content url="https://cdn.sanity.io/images/pito4za5/production/d9859e7706474213efb48f53e5f281d6f579f544-2560x1708.jpg?w=1200&amp;fit=max" medium="image" type="image/jpeg" />
+      <enclosure url="https://cdn.sanity.io/images/pito4za5/production/d9859e7706474213efb48f53e5f281d6f579f544-2560x1708.jpg?w=1200&amp;fit=max" type="image/jpeg" length="0" />
+      <source url="https://www.scotusblog.com">www.scotusblog.com</source>
+    </item>
     <item>
       <title>Technological Disruption in the Housing Market: Institutional Investors and Proptech</title>
       <link>https://feedpress.me/link/16850/17567084/technological-disruption-in-the-housing-market-institutional-investors-and-proptech</link>
@@ -4354,30 +4380,6 @@
       <description>Ford vowed to never sell customer driving data to third-party data brokers as part of a new privacy promise aimed at setting the automaker apart from competitors that have faced legal and regulatory blowback for sharing telematics with data brokers without authorization. As part of its new promise, Ford says it will strive to protect [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.theverge.com/rss/index.xml&lt;/small&gt;</description>
       <pubDate>Mon, 02 Nov 2026 19:05:46 +0000</pubDate>
       <source url="https://www.theverge.com">www.theverge.com</source>
-    </item>
-    <item>
-      <title>Legal Tech Awards ‘Ask Why’ — And The Answer Keeps Coming Back To Lawyers Can’t Do It Alone</title>
-      <link>https://abovethelaw.com/2026/11/legal-tech-awards-ask-why-and-the-answer-keeps-coming-back-to-lawyers-cant-do-it-alone/</link>
-      <guid isPermaLink="true">https://abovethelaw.com/2026/11/legal-tech-awards-ask-why-and-the-answer-keeps-coming-back-to-lawyers-cant-do-it-alone/</guid>
-      <description>The American Legal Technology Awards refocused on what matters this year. The post Legal Tech Awards &amp;amp;#8216;Ask Why&amp;amp;#8217; &amp;amp;#8212; And The Answer Keeps Coming Back To Lawyers Can&amp;amp;#8217;t Do It Alone appeared first on Above the Law.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://abovethelaw.com/feed/&lt;/small&gt;</description>
-      <pubDate>Mon, 02 Nov 2026 18:45:00 +0000</pubDate>
-      <source url="https://abovethelaw.com">abovethelaw.com</source>
-    </item>
-    <item>
-      <title>The New York Times and other publications sue Brave web browser for AI scraping and bypassing paywalls</title>
-      <link>https://www.theverge.com/tech/1024588/brave-lawsuit-ai-scraping-new-york-times</link>
-      <guid isPermaLink="true">https://www.theverge.com/tech/1024588/brave-lawsuit-ai-scraping-new-york-times</guid>
-      <description>The New York Times and a group of other publications have filed lawsuits against the company that makes the Brave web browser over alleged unlawful scraping to train AI and also letting users bypass their paywalls, as reported by Reuters. According to a complaint filed by the companies that run New York Daily News, the [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.theverge.com/rss/index.xml&lt;/small&gt;</description>
-      <pubDate>Mon, 02 Nov 2026 17:51:19 +0000</pubDate>
-      <source url="https://www.theverge.com">www.theverge.com</source>
-    </item>
-    <item>
-      <title>The Content Layer Wins: Why Treatises Matter More In The Age Of Agentic AI</title>
-      <link>https://bit.ly/4iNAQTR</link>
-      <guid isPermaLink="true">https://bit.ly/4iNAQTR</guid>
-      <description>[Sponsored] AI agents can orchestrate work, but they can only be as reliable as what they’re grounded in. That is where the real competitive question sits … and where lawyers should focus their attention. The post The Content Layer Wins: Why Treatises Matter More In The Age Of Agentic AI appeared first on Above the Law.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://abovethelaw.com/feed/&lt;/small&gt;</description>
-      <pubDate>Mon, 02 Nov 2026 16:32:00 +0000</pubDate>
-      <source url="https://bit.ly">bit.ly</source>
     </item>
   </channel>
 </rss>
