@@ -5,8 +5,26 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 13:56:23 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 14:56:41 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Nvidia CEO Jensen Huang to Testify Before House Intelligence Panel in Closed-Door Hearing</title>
+      <link>https://www.nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html</guid>
+      <description>The embattled Nvidia chief executive outlined new security measures in a statement released before he faced a House panel. He is expected to discuss classified matters behind closed doors.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml&lt;/small&gt;</description>
+      <pubDate>Thu, 10 Dec 2026 19:03:48 +0000</pubDate>
+      <media:content url="https://static01.nyt.com/images/2026/12/10/multimedia/10biz-huang-hearing-lmtf/10biz-huang-hearing-lmtf-mediumSquareAt3X.jpg" medium="image" type="image/jpeg" />
+      <enclosure url="https://static01.nyt.com/images/2026/12/10/multimedia/10biz-huang-hearing-lmtf/10biz-huang-hearing-lmtf-mediumSquareAt3X.jpg" type="image/jpeg" length="0" />
+      <source url="https://www.nytimes.com">www.nytimes.com</source>
+    </item>
+    <item>
+      <title>The Back Office is Back</title>
+      <link>https://abovethelaw.com/2026/12/the-back-office-is-back/</link>
+      <guid isPermaLink="true">https://abovethelaw.com/2026/12/the-back-office-is-back/</guid>
+      <description>[Sponsored] Why We Built Filevine Finance. The post The Back Office is Back appeared first on Above the Law.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://abovethelaw.com/feed/&lt;/small&gt;</description>
+      <pubDate>Thu, 10 Dec 2026 18:01:00 +0000</pubDate>
+      <source url="https://abovethelaw.com">abovethelaw.com</source>
+    </item>
     <item>
       <title>Meet the man who designed Anthropic’s wild corporate structure</title>
       <link>https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei</link>
@@ -4364,22 +4382,6 @@
       <description>Last week Cathy wrote about the amicus brief we filed in the big multi-district litigation (MDL) that consolidated a bunch of different lawsuits claiming that OpenAI and Microsoft infringed the plaintiffs&amp;amp;#8217; copyrights by training AI models on their works. A lot of people and groups offered proposed amicus briefs. For boring procedural reasons, unlike in [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.techdirt.com/feed/&lt;/small&gt;</description>
       <pubDate>Mon, 02 Nov 2026 21:15:17 +0000</pubDate>
       <source url="https://www.techdirt.com">www.techdirt.com</source>
-    </item>
-    <item>
-      <title>New York Times and other outlets sue web browser Brave over alleged content scraping</title>
-      <link>https://techcrunch.com/2026/11/02/new-york-times-and-other-outlets-sue-web-browser-brave-over-alleged-content-scraping/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/11/02/new-york-times-and-other-outlets-sue-web-browser-brave-over-alleged-content-scraping/</guid>
-      <description>The New York Times is suing privacy-focused web browser company Brave for allegedly scraping the outlet’s copyrighted and unlawfully distributing it to its own customers, like Anthropic and Perplexity.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://techcrunch.com/feed/&lt;/small&gt;</description>
-      <pubDate>Mon, 02 Nov 2026 19:19:17 +0000</pubDate>
-      <source url="https://techcrunch.com">techcrunch.com</source>
-    </item>
-    <item>
-      <title>Snap settles lawsuit accusing platform of fueling teen depression and eating disorders</title>
-      <link>https://techcrunch.com/2026/11/02/snap-settles-lawsuit-accusing-platform-of-fueling-teen-depression-and-eating-disorders/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/11/02/snap-settles-lawsuit-accusing-platform-of-fueling-teen-depression-and-eating-disorders/</guid>
-      <description>The plaintiffs said they started using YouTube as young as age 3 and other social media platforms at around age 9 and developed compulsive usage habits that they attributed to features such as autoplay and infinite scrolling.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://techcrunch.com/feed/&lt;/small&gt;</description>
-      <pubDate>Mon, 02 Nov 2026 19:11:49 +0000</pubDate>
-      <source url="https://techcrunch.com">techcrunch.com</source>
     </item>
   </channel>
 </rss>
