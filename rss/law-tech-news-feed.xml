@@ -5,8 +5,16 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 10:56:12 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 11:55:58 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Sex, drugs, and security clearances: The trouble with nationalizing AI</title>
+      <link>https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/</guid>
+      <description>U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://techcrunch.com/feed/&lt;/small&gt;</description>
+      <pubDate>Fri, 11 Dec 2026 16:05:06 +0000</pubDate>
+      <source url="https://techcrunch.com">techcrunch.com</source>
+    </item>
     <item>
       <title>Trust, But Verify: Why Effective Legal AI Needs A Human In The Loop</title>
       <link>https://abovethelaw.com/2026/12/trust-but-verify-why-effective-legal-ai-needs-a-human-in-the-loop/</link>
@@ -4376,14 +4384,6 @@
       <description>Checking in on X&amp;amp;#8217;s TOS formation after its embarrassing TOS formation loss in the Skaggs case. If you don&amp;amp;#8217;t recall that opinion, maybe start with that post? Rose v. SpaceXAI LLC, 2026 WL 3169664 (N.D. Cal. Oct. 22, 2026) Some... The post Catching Up on X&amp;amp;#8217;s TOS Formation Cases appeared first on Technology &amp;amp;amp; Marketing Law Blog.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://blog.ericgoldman.org/feed&lt;/small&gt;</description>
       <pubDate>Tue, 03 Nov 2026 20:00:07 +0000</pubDate>
       <source url="https://blog.ericgoldman.org">blog.ericgoldman.org</source>
-    </item>
-    <item>
-      <title>NetDocuments CPO Dan Hauck on the Company’s Redesigned Platform, the Legal Context Graph, and Building an Agentic DMS</title>
-      <link>https://www.lawnext.com/2026/11/netdocuments-cpo-dan-hauck-on-the-companys-redesigned-platform-the-legal-context-graph-and-building-an-agentic-dms.html</link>
-      <guid isPermaLink="true">https://www.lawnext.com/2026/11/netdocuments-cpo-dan-hauck-on-the-companys-redesigned-platform-the-legal-context-graph-and-building-an-agentic-dms.html</guid>
-      <description>As NetDocuments rolls out a completely redesigned user experience, a new Microsoft 365 integration, and real-time co-authoring, LawNext host Bob Ambrogi speaks with Chief Product Officer Dan Hauck in an episode recorded live at the company’s Inspire conference in Orlando in October. Hauck, who last appeared on the show in 2022, explains how the company [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.lawnext.com/feed&lt;/small&gt;</description>
-      <pubDate>Tue, 03 Nov 2026 19:56:31 +0000</pubDate>
-      <source url="https://www.lawnext.com">www.lawnext.com</source>
     </item>
   </channel>
 </rss>
