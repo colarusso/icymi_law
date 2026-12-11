@@ -5,8 +5,16 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 17:56:07 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 18:55:53 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The AI Acceleration Problem And Law Firm Management: Herding Cats</title>
+      <link>https://abovethelaw.com/2026/12/the-ai-acceleration-problem-and-law-firm-management-herding-cats/</link>
+      <guid isPermaLink="true">https://abovethelaw.com/2026/12/the-ai-acceleration-problem-and-law-firm-management-herding-cats/</guid>
+      <description>Where everyone controls the outcome, no one controls it. The post The AI Acceleration Problem And Law Firm Management: Herding Cats appeared first on Above the Law.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://abovethelaw.com/feed/&lt;/small&gt;</description>
+      <pubDate>Fri, 11 Dec 2026 23:34:00 +0000</pubDate>
+      <source url="https://abovethelaw.com">abovethelaw.com</source>
+    </item>
     <item>
       <title>Clients Sometimes Use AI To Their Detriment</title>
       <link>https://abovethelaw.com/2026/12/clients-sometimes-use-ai-to-their-detriment/</link>
@@ -4370,16 +4378,6 @@
       <description>Data center developers are poised to face a more restrictive building environment after voters across the country voted in candidates who favor moratoriums and ballot measures that put more obstacles on their expansion, delivering a stinging blow to a central pillar of the AI industry. Of voters polled by NBC News on Election Day, 76 [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.theverge.com/rss/index.xml&lt;/small&gt;</description>
       <pubDate>Wed, 04 Nov 2026 16:05:39 +0000</pubDate>
       <source url="https://www.theverge.com">www.theverge.com</source>
-    </item>
-    <item>
-      <title>Crypto and AI’s $250 million election goes sideways</title>
-      <link>https://www.citationneeded.news/2026-election-results/</link>
-      <guid isPermaLink="true">https://www.citationneeded.news/2026-election-results/</guid>
-      <description>The industries’ biggest bets lost almost across the board.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.citationneeded.news/rss/&lt;/small&gt;</description>
-      <pubDate>Wed, 04 Nov 2026 14:14:44 +0000</pubDate>
-      <media:content url="https://www.citationneeded.news/content/images/2026/11/us-sen-sherrod-brown-visits-the-121st-air-refueling-561af4.jpg" medium="image" type="image/jpeg" />
-      <enclosure url="https://www.citationneeded.news/content/images/2026/11/us-sen-sherrod-brown-visits-the-121st-air-refueling-561af4.jpg" type="image/jpeg" length="0" />
-      <source url="https://www.citationneeded.news">www.citationneeded.news</source>
     </item>
   </channel>
 </rss>
