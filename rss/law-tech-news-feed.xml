@@ -5,8 +5,16 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 09:55:52 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 10:56:12 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Trust, But Verify: Why Effective Legal AI Needs A Human In The Loop</title>
+      <link>https://abovethelaw.com/2026/12/trust-but-verify-why-effective-legal-ai-needs-a-human-in-the-loop/</link>
+      <guid isPermaLink="true">https://abovethelaw.com/2026/12/trust-but-verify-why-effective-legal-ai-needs-a-human-in-the-loop/</guid>
+      <description>[Sponsored] AI can streamline legal work, but human judgment remains essential. The post Trust, But Verify: Why Effective Legal AI Needs A Human In The Loop appeared first on Above the Law.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://abovethelaw.com/feed/&lt;/small&gt;</description>
+      <pubDate>Fri, 11 Dec 2026 15:34:00 +0000</pubDate>
+      <source url="https://abovethelaw.com">abovethelaw.com</source>
+    </item>
     <item>
       <title>Elizabeth Warren is sharpening her knives for AI industry</title>
       <link>https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang</link>
@@ -4376,16 +4384,6 @@
       <description>As NetDocuments rolls out a completely redesigned user experience, a new Microsoft 365 integration, and real-time co-authoring, LawNext host Bob Ambrogi speaks with Chief Product Officer Dan Hauck in an episode recorded live at the company’s Inspire conference in Orlando in October. Hauck, who last appeared on the show in 2022, explains how the company [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.lawnext.com/feed&lt;/small&gt;</description>
       <pubDate>Tue, 03 Nov 2026 19:56:31 +0000</pubDate>
       <source url="https://www.lawnext.com">www.lawnext.com</source>
-    </item>
-    <item>
-      <title>NYT demands Brave shut down its paywall blocker and end deals with AI firms</title>
-      <link>https://arstechnica.com/tech-policy/2026/11/nyt-demands-brave-shut-down-its-paywall-blocker-and-end-deals-with-ai-firms/</link>
-      <guid isPermaLink="true">https://arstechnica.com/tech-policy/2026/11/nyt-demands-brave-shut-down-its-paywall-blocker-and-end-deals-with-ai-firms/</guid>
-      <description>Lawsuit calls Brave &amp;quot;supplier, dealer, and distributor&amp;quot; of stolen news content.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: http://feeds.arstechnica.com/arstechnica/index&lt;/small&gt;</description>
-      <pubDate>Tue, 03 Nov 2026 18:30:27 +0000</pubDate>
-      <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/brave-1152x648.jpg" medium="image" type="image/jpeg" />
-      <enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/brave-1152x648.jpg" type="image/jpeg" length="0" />
-      <source url="https://arstechnica.com">arstechnica.com</source>
     </item>
   </channel>
 </rss>
