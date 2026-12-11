@@ -5,8 +5,16 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 14:56:02 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 15:56:09 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Harley-Davidson&amp;#8217;s electric motorcycle spin-off LiveWire filed for bankruptcy</title>
+      <link>https://www.theverge.com/transportation/1055143/harley-davidson-livewire-bankruptcy</link>
+      <guid isPermaLink="true">https://www.theverge.com/transportation/1055143/harley-davidson-livewire-bankruptcy</guid>
+      <description>Electric motorcycle company LiveWire announced it has filed for Chapter 11 bankruptcy, after saying in October there was &amp;quot;substantial doubt&amp;quot; it could continue. At the time, the Harley-Davidson spin-off raised concerns about &amp;quot;recurring operating losses&amp;quot; and &amp;quot;negative cash flows,&amp;quot; and said it had formed a restructuring committee to look into solutions, including a sale. LiveWire [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.theverge.com/rss/index.xml&lt;/small&gt;</description>
+      <pubDate>Fri, 11 Dec 2026 19:55:45 +0000</pubDate>
+      <source url="https://www.theverge.com">www.theverge.com</source>
+    </item>
     <item>
       <title>myQ revises terms of service after seeking “irrevocable” rights to users’ footage</title>
       <link>https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage/</link>
@@ -4374,14 +4382,6 @@
       <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2023/06/getty-fiber-1152x648.jpg" medium="image" type="image/jpeg" />
       <enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2023/06/getty-fiber-1152x648.jpg" type="image/jpeg" length="0" />
       <source url="https://arstechnica.com">arstechnica.com</source>
-    </item>
-    <item>
-      <title>Your Client’s Best Evidence Might Be Sitting In Their Phone</title>
-      <link>https://abovethelaw.com/2026/11/your-clients-best-evidence-might-be-sitting-in-their-phone/</link>
-      <guid isPermaLink="true">https://abovethelaw.com/2026/11/your-clients-best-evidence-might-be-sitting-in-their-phone/</guid>
-      <description>Phones can also help with something much more basic: reconstructing a timeline. The post Your Client’s Best Evidence Might Be Sitting In Their Phone appeared first on Above the Law.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://abovethelaw.com/feed/&lt;/small&gt;</description>
-      <pubDate>Tue, 03 Nov 2026 22:33:00 +0000</pubDate>
-      <source url="https://abovethelaw.com">abovethelaw.com</source>
     </item>
   </channel>
 </rss>
