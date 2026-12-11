@@ -5,8 +5,18 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 12:56:04 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 13:55:55 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>myQ revises terms of service after seeking “irrevocable” rights to users’ footage</title>
+      <link>https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage/</link>
+      <guid isPermaLink="true">https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage/</guid>
+      <description>Previous terms forced users to allow their footage to be used for AI training.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: http://feeds.arstechnica.com/arstechnica/index&lt;/small&gt;</description>
+      <pubDate>Fri, 11 Dec 2026 18:41:06 +0000</pubDate>
+      <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/smart-cam-outdoor.png" medium="image" type="image/png" />
+      <enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/smart-cam-outdoor.png" type="image/png" length="0" />
+      <source url="https://arstechnica.com">arstechnica.com</source>
+    </item>
     <item>
       <title>Sneaking a warrantless wiretapping extension into Congress failed — for now</title>
       <link>https://www.theverge.com/policy/1053262/fisa-section-702-ndaa</link>
@@ -4372,16 +4382,6 @@
       <description>Phones can also help with something much more basic: reconstructing a timeline. The post Your Client’s Best Evidence Might Be Sitting In Their Phone appeared first on Above the Law.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://abovethelaw.com/feed/&lt;/small&gt;</description>
       <pubDate>Tue, 03 Nov 2026 22:33:00 +0000</pubDate>
       <source url="https://abovethelaw.com">abovethelaw.com</source>
-    </item>
-    <item>
-      <title>US tech stocks recover after selloff spooks investors over AI spending</title>
-      <link>https://www.theguardian.com/business/2026/nov/03/us-tech-stocks-recovery-ai-spending</link>
-      <guid isPermaLink="true">https://www.theguardian.com/business/2026/nov/03/us-tech-stocks-recovery-ai-spending</guid>
-      <description>Midterms didn’t appear to have huge impact, though predicted wins for Democrats could mean more regulationUS tech stocks made a recovery on Tuesday afternoon after a selloff spooked investors over AI spending.Tuesday’s midterm elections didn’t appear to have a huge impact on Wall Street, though investors are predicting Democrats get at least a majority in the House and potentially gain seats in the Senate, which could lead to more AI regulation. Continue reading...&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.theguardian.com/us/technology/rss&lt;/small&gt;</description>
-      <pubDate>Tue, 03 Nov 2026 22:18:45 +0000</pubDate>
-      <media:content url="https://i.guim.co.uk/img/media/4deeff6920cbe68eb5c102d876b4df883151e8e9/584_0_5820_4658/master/5820.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=8238b94676086c03a6d2f7f30f55d524" medium="image" type="image/jpeg" />
-      <enclosure url="https://i.guim.co.uk/img/media/4deeff6920cbe68eb5c102d876b4df883151e8e9/584_0_5820_4658/master/5820.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=8238b94676086c03a6d2f7f30f55d524" type="image/jpeg" length="0" />
-      <source url="https://www.theguardian.com">www.theguardian.com</source>
     </item>
   </channel>
 </rss>
