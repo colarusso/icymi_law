@@ -5,8 +5,18 @@
     <link>https://icymilaw.org/#aipapers</link>
     <description>Popular AI paper-like links shared recently on Bluesky.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 13 Dec 2026 05:08:18 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 05:08:01 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/aipapers.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans</title>
+      <link>https://arxiv.org/abs/2612.17326</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.17326</guid>
+      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreihzk7jlrofx2gzgp5vf5l62cjtp33lnam6uvhdmthklm3457l4egu" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;ArXiv link for Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans&lt;br&gt;&lt;br&gt;&lt;small&gt;reposts: 1 · likes: 5&lt;/small&gt;</description>
+      <pubDate>Mon, 14 Dec 2026 05:08:01 -0500</pubDate>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreihzk7jlrofx2gzgp5vf5l62cjtp33lnam6uvhdmthklm3457l4egu" medium="image" type="image/jpeg" />
+      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreihzk7jlrofx2gzgp5vf5l62cjtp33lnam6uvhdmthklm3457l4egu" type="image/jpeg" length="0" />
+      <source url="https://arxiv.org">arxiv.org</source>
+    </item>
     <item>
       <title>math/preprints/Schanuels-conjecture-December-11-2026/paper.pdf at main · openai/math</title>
       <link>https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf</link>
@@ -483,16 +493,6 @@
       <pubDate>Wed, 25 Nov 2026 05:09:04 -0500</pubDate>
       <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:qdzqlbvkptikc5xvuap3mxo6/bafkreifxk5ivx7a2fzaapwmlr7jivr7olw3juswcbjsgs44qg6l5tqst2a" medium="image" type="image/jpeg" />
       <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:qdzqlbvkptikc5xvuap3mxo6/bafkreifxk5ivx7a2fzaapwmlr7jivr7olw3juswcbjsgs44qg6l5tqst2a" type="image/jpeg" length="0" />
-      <source url="https://github.com">github.com</source>
-    </item>
-    <item>
-      <title>math/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026 at main · openai/math</title>
-      <link>https://github.com/openai/math/tree/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026</link>
-      <guid isPermaLink="true">https://github.com/openai/math/tree/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026</guid>
-      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:xqp2wfy2sz5m7n2mu322izo2/bafkreic7w2bb4o6kzs73dsq25kozzpqmiwvvkrmukhlmhplpwyneftxxny" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;Contribute to openai/math development by creating an account on GitHub.&lt;br&gt;&lt;br&gt;&lt;small&gt; 🔥 · reposts: 2 · likes: 19&lt;/small&gt;</description>
-      <pubDate>Wed, 25 Nov 2026 05:09:04 -0500</pubDate>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:xqp2wfy2sz5m7n2mu322izo2/bafkreic7w2bb4o6kzs73dsq25kozzpqmiwvvkrmukhlmhplpwyneftxxny" medium="image" type="image/jpeg" />
-      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:xqp2wfy2sz5m7n2mu322izo2/bafkreic7w2bb4o6kzs73dsq25kozzpqmiwvvkrmukhlmhplpwyneftxxny" type="image/jpeg" length="0" />
       <source url="https://github.com">github.com</source>
     </item>
   </channel>
