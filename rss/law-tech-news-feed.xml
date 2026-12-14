@@ -5,8 +5,16 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 11:55:54 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 12:56:17 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Obama Floats A Stronger FCC To Police Social Media. Has He Met Brendan Carr?</title>
+      <link>https://www.techdirt.com/2026/12/14/obama-floats-a-stronger-fcc-to-police-social-media-has-he-met-brendan-carr/</link>
+      <guid isPermaLink="true">https://www.techdirt.com/2026/12/14/obama-floats-a-stronger-fcc-to-police-social-media-has-he-met-brendan-carr/</guid>
+      <description>When he was president, Barack Obama was never as great on either free speech or civil liberties as he suggested he would be during his campaign. But he&amp;amp;#8217;s continued to be a massive disappointment on this topic since leaving office. Back in 2022 he called for repealing Section 230 and regulating social media (yes, he [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.techdirt.com/feed/&lt;/small&gt;</description>
+      <pubDate>Mon, 14 Dec 2026 17:29:20 +0000</pubDate>
+      <source url="https://www.techdirt.com">www.techdirt.com</source>
+    </item>
     <item>
       <title>Publishers say Meta planned book-scanning operation to train AI on millions of titles</title>
       <link>https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning</link>
@@ -4366,14 +4374,6 @@
       <description>Tech CEO hearings. Tougher AI and data center guardrails. Investigations of Elon Musk&amp;#x27;s DOGE cuts. The gates are open for Democrats once they regain control of committee gavels come January after a historic win of majorities in both the House and Senate on Tuesday. &amp;quot;LAWYER UP,&amp;quot; the top Democrat on the House Oversight Committee wrote [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.theverge.com/rss/index.xml&lt;/small&gt;</description>
       <pubDate>Thu, 05 Nov 2026 14:11:27 +0000</pubDate>
       <source url="https://www.theverge.com">www.theverge.com</source>
-    </item>
-    <item>
-      <title>A new bill could change how the US builds energy infrastructure</title>
-      <link>https://www.technologyreview.com/2026/11/05/1148062/permitting-reform/</link>
-      <guid isPermaLink="true">https://www.technologyreview.com/2026/11/05/1148062/permitting-reform/</guid>
-      <description>A sweeping bit of legislation designed to cut red tape could speed up the buildout of energy infrastructure in the US. With the dust barely settled on this week’s momentous midterms, the Senate is set to vote on the Bipartisan American Affordability and Jobs Act (BAAJA) on November 9. It’s a plan that could finally&amp;amp;#8230;&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.technologyreview.com/feed/&lt;/small&gt;</description>
-      <pubDate>Thu, 05 Nov 2026 10:00:00 +0000</pubDate>
-      <source url="https://www.technologyreview.com">www.technologyreview.com</source>
     </item>
   </channel>
 </rss>
