@@ -5,8 +5,18 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 16:56:05 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 17:55:54 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Why Did the Cop Search the Flock ALPR Data? "Because."</title>
+      <link>https://www.eff.org/deeplinks/2026/12/why-did-cop-search-flock-alpr-data-because</link>
+      <guid isPermaLink="true">https://www.eff.org/deeplinks/2026/12/why-did-cop-search-flock-alpr-data-because</guid>
+      <description>&amp;quot;BECAUSE.&amp;quot; That&amp;#x27;s the one-word reason a San Joaquin County deputy sheriff cited to justify 28 searches of automated license plate reader (ALPR) data through the Flock network in 2025. The deputy ran six other searches using the misspelling &amp;quot;becasue.&amp;quot; When a cop searches Flock ALPR data, they are generally required to leave a description of the reason for the search. Over the last year, EFF has analyzed search logs from thousands of agencies, uncovering reasons related to protests and racist language. The logs also revealed a widespread lack of accountability, with officers entering &amp;quot;LOL,&amp;quot; &amp;quot;LMAO,&amp;quot; or even just mashing their keyboards when asked for justification. These findings come from the same kind of Network Audit Logs that have also revealed searches related to immigration enforcement and abortion. But perhaps nothing better captures the recklessness and hubris of these searches than the (at least) 33 agencies nationwide where an official ran an ALPR search and, when prompted to explain why, simply wrote &amp;quot;because.&amp;quot; Or, as one Flock user at the Missouri&amp;#x27;s Callaway County Sheriff&amp;#x27;s Office put it: &amp;quot;BECAUSE I SAID SO.&amp;quot; Click here for the PDF version. Virtually every standard policy (and several state laws) governing ALPR usage require officials to document a legitimate reason for each search, such as the type of crime under investigation or case number. &amp;quot;Because&amp;quot; is not a legitimate reason. Yet some of those searches were allowed to probe more than 6,300 camera networks nationwide, most of which belong to other agencies. EFF reached out to the San Joaquin County Sheriff&amp;#x27;s Office for comment a week before publication. We will post their response, if and when we receive one. Cops around the country are responding to the crisis of public trust over their automated license plate readers by promising new regulations and &amp;quot;guardrails.&amp;quot; But that&amp;#x27;s what they said the last time, and the time before that. Meanwhile, the companies building the tech are touting new &amp;quot;accountability features,&amp;quot; some of which actually make our research, and other independent oversight, harder. Flock Safety claims it has improved its system by requiring officers to select from a dropdown list of crimes before running a search. In reality, this update has only made it easier for cops to hide improper searches behind the veneer of uniformity. Replacing free text justifications with one-click excuses is a huge loss for transparency. There is no policy solution or software patch for mass surveillance: ALPR use must end. Why? BECAUSE. BECAUSE: it invites this exact abuse without accountability. BECAUSE: it enables racial and ethnic profiling and disproportionate policing. BECAUSE: it chills protected First Amendment speech. BECAUSE: it turns reproductive healthcare into a nationwide search. BECAUSE: the databases become stalking tools for abusers who happen to wear badges. BECAUSE: this data can be vulnerable to cybersecurity breaches. BECAUSE: the systems make mistakes, plunging innocent people into traumatic encounters with law enforcement. BECAUSE: we all deserve to be able to live our lives like no one&amp;#x27;s recording. BECAUSE: it is indiscriminate, warrantless mass surveillance. And while we’re at it…. &amp;quot;JUST BECAUSE.&amp;quot; Fed up with Flock? Support EFF&amp;#x27;s Fight Against Mass Surveillance Special thanks to Fil Corbett at The Wind, who flagged this issue for us.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.eff.org/rss/updates.xml&lt;/small&gt;</description>
+      <pubDate>Mon, 14 Dec 2026 22:01:02 +0000</pubDate>
+      <media:content url="https://www.eff.org/files/banner_library/flock-vector-2b.png" medium="image" type="image/png" />
+      <enclosure url="https://www.eff.org/files/banner_library/flock-vector-2b.png" type="image/png" length="0" />
+      <source url="https://www.eff.org">www.eff.org</source>
+    </item>
     <item>
       <title>The Justice Department Is Helping Patent Owners Dodge Antitrust Scrutiny</title>
       <link>https://www.techdirt.com/2026/12/14/the-justice-department-is-helping-patent-owners-dodge-antitrust-scrutiny/</link>
@@ -4362,16 +4372,6 @@
       <media:content url="https://static01.nyt.com/images/2026/11/05/business/05biz-addiction-lawsuit/05biz-addiction-lawsuit-mediumSquareAt3X.jpg" medium="image" type="image/jpeg" />
       <enclosure url="https://static01.nyt.com/images/2026/11/05/business/05biz-addiction-lawsuit/05biz-addiction-lawsuit-mediumSquareAt3X.jpg" type="image/jpeg" length="0" />
       <source url="https://www.nytimes.com">www.nytimes.com</source>
-    </item>
-    <item>
-      <title>Lawsuit: Man introduced his wife to ChatGPT. She used it to plan his murder.</title>
-      <link>https://arstechnica.com/tech-policy/2026/11/lawsuit-man-introduced-his-wife-to-chatgpt-she-used-it-to-plan-his-murder/</link>
-      <guid isPermaLink="true">https://arstechnica.com/tech-policy/2026/11/lawsuit-man-introduced-his-wife-to-chatgpt-she-used-it-to-plan-his-murder/</guid>
-      <description>Bitter energy drinks turned out to be ChatGPT-steered poisoning, lawsuit says.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: http://feeds.arstechnica.com/arstechnica/index&lt;/small&gt;</description>
-      <pubDate>Thu, 05 Nov 2026 21:39:40 +0000</pubDate>
-      <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2240656304-1024x648.jpg" medium="image" type="image/jpeg" />
-      <enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2240656304-1024x648.jpg" type="image/jpeg" length="0" />
-      <source url="https://arstechnica.com">arstechnica.com</source>
     </item>
   </channel>
 </rss>
