@@ -5,8 +5,18 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 13 Dec 2026 18:56:11 -0500</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 19:56:14 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>U.N. Outlines A.I.’s Potential for Child Harm in New Report</title>
+      <link>https://www.nytimes.com/2026/12/13/technology/un-ai-children.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/13/technology/un-ai-children.html</guid>
+      <description>The report is intended to guide the development of A.I. safety regulations for children.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml&lt;/small&gt;</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:05 +0000</pubDate>
+      <media:content url="https://static01.nyt.com/images/2026/12/13/multimedia/13biz-AI-UN-qzhp/13biz-AI-UN-qzhp-mediumSquareAt3X.jpg" medium="image" type="image/jpeg" />
+      <enclosure url="https://static01.nyt.com/images/2026/12/13/multimedia/13biz-AI-UN-qzhp/13biz-AI-UN-qzhp-mediumSquareAt3X.jpg" type="image/jpeg" length="0" />
+      <source url="https://www.nytimes.com">www.nytimes.com</source>
+    </item>
     <item>
       <title>Get Ready! The Public Domain Game Jam Starts In January</title>
       <link>https://www.techdirt.com/2026/12/12/get-ready-the-public-domain-game-jam-starts-in-january/</link>
@@ -4368,14 +4378,6 @@
       <media:content url="https://static01.nyt.com/images/2026/11/04/multimedia/04biz-ai-bluewave-sign-jgwf/04biz-ai-bluewave-sign-jgwf-mediumSquareAt3X.jpg" medium="image" type="image/jpeg" />
       <enclosure url="https://static01.nyt.com/images/2026/11/04/multimedia/04biz-ai-bluewave-sign-jgwf/04biz-ai-bluewave-sign-jgwf-mediumSquareAt3X.jpg" type="image/jpeg" length="0" />
       <source url="https://www.nytimes.com">www.nytimes.com</source>
-    </item>
-    <item>
-      <title>Texas was the new epicenter of the AI data center buildout. That might be kaput.</title>
-      <link>https://www.technologyreview.com/2026/11/04/1148043/texas-was-the-new-epicenter-of-the-ai-data-center-buildout-that-might-be-kaput/</link>
-      <guid isPermaLink="true">https://www.technologyreview.com/2026/11/04/1148043/texas-was-the-new-epicenter-of-the-ai-data-center-buildout-that-might-be-kaput/</guid>
-      <description>Texas is the fastest-growing data center market in the US and ground zero for Big Tech&amp;amp;#8217;s largest AI buildouts. But the blue wave that swept the Lone Star State may jeopardize that position. Democrat James Talarico won the US Senate seat against Ken Paxton. Gina Hinojosa won the race for governor against the Republican incumbent,&amp;amp;#8230;&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.technologyreview.com/feed/&lt;/small&gt;</description>
-      <pubDate>Wed, 04 Nov 2026 18:50:55 +0000</pubDate>
-      <source url="https://www.technologyreview.com">www.technologyreview.com</source>
     </item>
   </channel>
 </rss>
