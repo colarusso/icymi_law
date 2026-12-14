@@ -5,8 +5,18 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 12:56:17 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 13:55:55 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>A Child Safety Bill Would Make Using Encryption a Liability for Companies</title>
+      <link>https://www.wired.com/story/a-child-safety-bill-would-make-using-encryption-a-liability-for-companies/</link>
+      <guid isPermaLink="true">https://www.wired.com/story/a-child-safety-bill-would-make-using-encryption-a-liability-for-companies/</guid>
+      <description>The STOP CSAM Act, attached to a defense bill the House hopes to pass this week, would let survivors sue platforms for reckless conduct but may also push companies to scan encrypted files.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.wired.com/feed/category/security/latest/rss&lt;/small&gt;</description>
+      <pubDate>Mon, 14 Dec 2026 17:55:49 +0000</pubDate>
+      <media:content url="https://media.wired.com/photos/6b1ff9f2cf2c2058bb1136ff/master/pass/GettyImages-2297668313.jpg" medium="image" type="image/jpeg" />
+      <enclosure url="https://media.wired.com/photos/6b1ff9f2cf2c2058bb1136ff/master/pass/GettyImages-2297668313.jpg" type="image/jpeg" length="0" />
+      <source url="https://www.wired.com">www.wired.com</source>
+    </item>
     <item>
       <title>Obama Floats A Stronger FCC To Police Social Media. Has He Met Brendan Carr?</title>
       <link>https://www.techdirt.com/2026/12/14/obama-floats-a-stronger-fcc-to-police-social-media-has-he-met-brendan-carr/</link>
@@ -4366,14 +4376,6 @@
       <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2258/live/1f0da230-d934-11f1-8bce-2396c9c50357.jpg" medium="image" type="image/jpeg" />
       <enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2258/live/1f0da230-d934-11f1-8bce-2396c9c50357.jpg" type="image/jpeg" length="0" />
       <source url="https://www.bbc.co.uk">www.bbc.co.uk</source>
-    </item>
-    <item>
-      <title>Tech is about to get hammered in Congress</title>
-      <link>https://www.theverge.com/policy/1027430/democratic-control-congress-tech-policy</link>
-      <guid isPermaLink="true">https://www.theverge.com/policy/1027430/democratic-control-congress-tech-policy</guid>
-      <description>Tech CEO hearings. Tougher AI and data center guardrails. Investigations of Elon Musk&amp;#x27;s DOGE cuts. The gates are open for Democrats once they regain control of committee gavels come January after a historic win of majorities in both the House and Senate on Tuesday. &amp;quot;LAWYER UP,&amp;quot; the top Democrat on the House Oversight Committee wrote [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.theverge.com/rss/index.xml&lt;/small&gt;</description>
-      <pubDate>Thu, 05 Nov 2026 14:11:27 +0000</pubDate>
-      <source url="https://www.theverge.com">www.theverge.com</source>
     </item>
   </channel>
 </rss>
