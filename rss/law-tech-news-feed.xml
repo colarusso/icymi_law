@@ -5,8 +5,18 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 18:55:53 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 19:56:04 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>2 White House Aides Played Role in Helping Trump Reassure Nvidia About Huang</title>
+      <link>https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html</guid>
+      <description>Jay Clayton, the director of national intelligence, and Cliff Sims, JD Vance’s national security adviser, spoke with a lawyer who was advising Nvidia’s board, people with knowledge of the conversations said.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml&lt;/small&gt;</description>
+      <pubDate>Mon, 14 Dec 2026 23:24:35 +0000</pubDate>
+      <media:content url="https://static01.nyt.com/images/2026/12/11/multimedia/00biz-nvidia-board1-vwzl/00biz-nvidia-board1-vwzl-mediumSquareAt3X.jpg" medium="image" type="image/jpeg" />
+      <enclosure url="https://static01.nyt.com/images/2026/12/11/multimedia/00biz-nvidia-board1-vwzl/00biz-nvidia-board1-vwzl-mediumSquareAt3X.jpg" type="image/jpeg" length="0" />
+      <source url="https://www.nytimes.com">www.nytimes.com</source>
+    </item>
     <item>
       <title>Why Did the Cop Search the Flock ALPR Data? "Because."</title>
       <link>https://www.eff.org/deeplinks/2026/12/why-did-cop-search-flock-alpr-data-because</link>
@@ -4362,16 +4372,6 @@
       <media:content url="https://www.eff.org/files/banner_library/og-aaronswartz-credit.jpg" medium="image" type="image/jpeg" />
       <enclosure url="https://www.eff.org/files/banner_library/og-aaronswartz-credit.jpg" type="image/jpeg" length="0" />
       <source url="https://www.eff.org">www.eff.org</source>
-    </item>
-    <item>
-      <title>Google, Meta and TikTok Sue California Over Ban on Features for Kids</title>
-      <link>https://www.nytimes.com/2026/11/05/technology/social-media-child-safety-california.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/11/05/technology/social-media-child-safety-california.html</guid>
-      <description>Separate lawsuits were filed by Google, Meta and TikTok, which have been battling a flood of claims that their services are addictive.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml&lt;/small&gt;</description>
-      <pubDate>Thu, 05 Nov 2026 22:10:24 +0000</pubDate>
-      <media:content url="https://static01.nyt.com/images/2026/11/05/business/05biz-addiction-lawsuit/05biz-addiction-lawsuit-mediumSquareAt3X.jpg" medium="image" type="image/jpeg" />
-      <enclosure url="https://static01.nyt.com/images/2026/11/05/business/05biz-addiction-lawsuit/05biz-addiction-lawsuit-mediumSquareAt3X.jpg" type="image/jpeg" length="0" />
-      <source url="https://www.nytimes.com">www.nytimes.com</source>
     </item>
   </channel>
 </rss>
