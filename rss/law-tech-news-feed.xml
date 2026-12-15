@@ -5,8 +5,16 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 20:55:49 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 08:56:36 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct</title>
+      <link>https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/</guid>
+      <description>CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://techcrunch.com/feed/&lt;/small&gt;</description>
+      <pubDate>Tue, 15 Dec 2026 12:41:58 +0000</pubDate>
+      <source url="https://techcrunch.com">techcrunch.com</source>
+    </item>
     <item>
       <title>2 White House Aides Played Role in Helping Trump Reassure Nvidia About Huang</title>
       <link>https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html</link>
@@ -4361,16 +4369,6 @@
       <pubDate>Thu, 05 Nov 2026 23:33:19 +0000</pubDate>
       <media:content url="https://www.eff.org/files/banner_library/california-bear2023.png" medium="image" type="image/png" />
       <enclosure url="https://www.eff.org/files/banner_library/california-bear2023.png" type="image/png" length="0" />
-      <source url="https://www.eff.org">www.eff.org</source>
-    </item>
-    <item>
-      <title>Join EFF to Celebrate the Life of Aaron Swartz</title>
-      <link>https://www.eff.org/deeplinks/2026/11/join-eff-celebrate-life-aaron-swartz</link>
-      <guid isPermaLink="true">https://www.eff.org/deeplinks/2026/11/join-eff-celebrate-life-aaron-swartz</guid>
-      <description>Join us to celebrate the legacy of Aaron Swartz on Nov. 8, 2026. With the organizers of Aaron Swartz Day, we’re honoring his life with an in-person and remote hackathon. This event is supported by several organizations that carry on his work, including the Internet Archive—which is hosting the in-person event—the Freedom of the Press Foundation, Creative Commons and the Free Law Project. Aaron Swartz was a digital rights champion who believed in the need for an open internet. His life was cut short in 2013, after federal prosecutors charged him under the Computer Fraud and Abuse Act (CFAA) for systematically downloading academic journal articles from the online database JSTOR. Facing the prospect of a long and unjust sentence, Aaron died by suicide at the age of 26. EFF was proud to call Aaron a friend and ally. We continue to stand with programmers and developers engaged in cutting-edge exploration of technology through our Coders&amp;#x27; Rights Project. Hackathon participants can contribute code, documentation, and design to several open-source and public-interest projects. These include Secure Drop, Open Library, Quantifying the Commons, Onion Press, and our own Atlas of Surveillance. EFF Director of State Affairs Hayley Tsukayama will also join hackathon participants at the Internet Archive at 11 a.m. for an Atlas of Surveillance on-boarding session. Contributors across experience levels are welcome. The Aaron Swartz Day organizers are also open to adding new projects and workshops, so please contact them at aaronswartzday@gmail.com if you’d like to suggest a workshop or project—particularly open-source projects on Github that participants can continue to work on after the event. For more details on how to participate in-person or remotely, please visit the Aaron Swartz Day and International Hackathon page at www.aaronswartzday.org. Event Details Date: Sunday, November 8, 2026 Time: 10:00 AM – 5:00 PM PST Social Lunch: 1:00 PM – 3:00 PM PST In-person Location: Internet Archive Headquarters, 300 Funston Ave, San Francisco, CA 94118 Admission: Free, but please RSVP here&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.eff.org/rss/updates.xml&lt;/small&gt;</description>
-      <pubDate>Thu, 05 Nov 2026 23:21:45 +0000</pubDate>
-      <media:content url="https://www.eff.org/files/banner_library/og-aaronswartz-credit.jpg" medium="image" type="image/jpeg" />
-      <enclosure url="https://www.eff.org/files/banner_library/og-aaronswartz-credit.jpg" type="image/jpeg" length="0" />
       <source url="https://www.eff.org">www.eff.org</source>
     </item>
   </channel>
