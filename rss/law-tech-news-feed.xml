@@ -5,8 +5,24 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 15 Dec 2026 09:56:10 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 10:56:01 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Nvidia reportedly pauses AI chip shipments to China</title>
+      <link>https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/</guid>
+      <description>Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export control laws.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://techcrunch.com/feed/&lt;/small&gt;</description>
+      <pubDate>Tue, 15 Dec 2026 15:11:14 +0000</pubDate>
+      <source url="https://techcrunch.com">techcrunch.com</source>
+    </item>
+    <item>
+      <title>Is This The DEA Rule That Telemedicine Advocates Have Been Waiting For?</title>
+      <link>https://medcitynews.com/2026/12/is-this-the-dea-rule-that-telemedicine-advocates-have-been-waiting-for/</link>
+      <guid isPermaLink="true">https://medcitynews.com/2026/12/is-this-the-dea-rule-that-telemedicine-advocates-have-been-waiting-for/</guid>
+      <description>The DEA&amp;#x27;s permanent telehealth prescribing rule is a major win for advocates, although some concerns remain about its implementation and impact on patient access. The post Is This The DEA Rule That Telemedicine Advocates Have Been Waiting For? appeared first on Above the Law.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://abovethelaw.com/feed/&lt;/small&gt;</description>
+      <pubDate>Tue, 15 Dec 2026 15:02:00 +0000</pubDate>
+      <source url="https://medcitynews.com">medcitynews.com</source>
+    </item>
     <item>
       <title>Morning Docket: 12.15.26</title>
       <link>https://abovethelaw.com/2026/12/morning-docket-12-15-26/</link>
@@ -4350,24 +4366,6 @@
       <description>Let’s start this Wrap with some thoughts on Harvey&amp;amp;#8217;s and also Legora’s IPO plans. News ‘leaked&amp;amp;#8217; 🙂 yesterday that Harvey has chatted to advisors about ...&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.artificiallawyer.com/feed/&lt;/small&gt;</description>
       <pubDate>Fri, 06 Nov 2026 08:53:13 +0000</pubDate>
       <source url="https://www.artificiallawyer.com">www.artificiallawyer.com</source>
-    </item>
-    <item>
-      <title>Google, Meta and TikTok sue California to block law protecting children from addiction risk</title>
-      <link>https://www.theguardian.com/technology/2026/nov/05/california-children-social-media-lawsuit-tiktok-google-meta</link>
-      <guid isPermaLink="true">https://www.theguardian.com/technology/2026/nov/05/california-children-social-media-lawsuit-tiktok-google-meta</guid>
-      <description>Law bans social media platforms from providing minors features such as autoplay that lead to compulsive useGoogle, Meta and TikTok have sued California to block enforcement of ⁠a new state law intended ⁠to limit the risk ​of addicting children under 16 to social media platforms.The law, known as Assembly Bill 1709, prohibits such platforms from offering underage children “psychologically exploitative features” that could lead to compulsive use, such as providing ⁠personal recommendations and sending videos through autoplay features. It also requires the deletion of children’s accounts with those features. Continue reading...&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.theguardian.com/us/technology/rss&lt;/small&gt;</description>
-      <pubDate>Thu, 05 Nov 2026 21:10:21 +0000</pubDate>
-      <media:content url="https://i.guim.co.uk/img/media/2e625b0b0dc104fac0991f36acae25500080dbde/1000_0_5000_4000/master/5000.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=3ca9b7f82baa3bf8a02490736c080090" medium="image" type="image/jpeg" />
-      <enclosure url="https://i.guim.co.uk/img/media/2e625b0b0dc104fac0991f36acae25500080dbde/1000_0_5000_4000/master/5000.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=3ca9b7f82baa3bf8a02490736c080090" type="image/jpeg" length="0" />
-      <source url="https://www.theguardian.com">www.theguardian.com</source>
-    </item>
-    <item>
-      <title>Meta, Google, and TikTok sue California AG over teen social media law</title>
-      <link>https://techcrunch.com/2026/11/05/meta-google-and-tiktok-sue-california-ag-over-teen-social-media-law/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/11/05/meta-google-and-tiktok-sue-california-ag-over-teen-social-media-law/</guid>
-      <description>If it goes into effect next year, this California law would restrict social media access for children under 16.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://techcrunch.com/feed/&lt;/small&gt;</description>
-      <pubDate>Fri, 06 Nov 2026 00:01:38 +0000</pubDate>
-      <source url="https://techcrunch.com">techcrunch.com</source>
     </item>
   </channel>
 </rss>
