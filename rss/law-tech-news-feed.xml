@@ -5,8 +5,16 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 10:56:00 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 11:55:56 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Legora’s Holiday Gift to Pro Bono: $750,000</title>
+      <link>https://www.lawnext.com/2026/12/legoras-holiday-gift-to-pro-bono-750000.html</link>
+      <guid isPermaLink="true">https://www.lawnext.com/2026/12/legoras-holiday-gift-to-pro-bono-750000.html</guid>
+      <description>Five pro bono organizations are waking up this morning to a little something extra for the holidays — their share of a $750,000 gift from the legal AI company Legora. The company said it is donating the money to five pro bono organizations in the U.S. and the U.K.: the Pro Bono Institute, American Bar [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.lawnext.com/feed&lt;/small&gt;</description>
+      <pubDate>Wed, 16 Dec 2026 16:01:48 +0000</pubDate>
+      <source url="https://www.lawnext.com">www.lawnext.com</source>
+    </item>
     <item>
       <title>Meta adds teen safety features, including 15-minute break reminders, after $18B settlement</title>
       <link>https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/</link>
@@ -4348,16 +4356,6 @@
       <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2290156853-1024x648.jpg" medium="image" type="image/jpeg" />
       <enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2290156853-1024x648.jpg" type="image/jpeg" length="0" />
       <source url="https://arstechnica.com">arstechnica.com</source>
-    </item>
-    <item>
-      <title>The datacentre arms race hits pause in south-east Asia</title>
-      <link>https://www.theguardian.com/technology/2026/nov/07/datacentres-southeast-asia</link>
-      <guid isPermaLink="true">https://www.theguardian.com/technology/2026/nov/07/datacentres-southeast-asia</guid>
-      <description>Power and water constraints are pressuring what seemed like a juggernaut of growth for the region just months agoIn early 2026, Thailand’s datacentre industry was on a roll. The country’s board of investment had recently announced approval of datacentre projects from Tiktok, a UAE-based Skyline datacentre and Singapore’s Bridge datacentres, totalling a planned investment of $27bn.As the year has passed, however, what once seemed like a new industrial juggernaut has ground to a halt. Thailand paused construction on 49 projects and approval decisions on 117 more in September 2026, amidst growing concern about the lack of sufficient details for regulation and monitoring. It is not alone in reconsidering datacentre projects. In neighbouring Indonesia, the governor of the country’s most populous province of West Java halted construction on a datacentre due to lack of permits and an incomplete environmental assessment process. Continue reading...&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.theguardian.com/us/technology/rss&lt;/small&gt;</description>
-      <pubDate>Sat, 07 Nov 2026 10:00:07 +0000</pubDate>
-      <media:content url="https://i.guim.co.uk/img/media/97317ac683d16a9b43f8f91ba651c0c5be5113a7/836_0_4164_3333/master/4164.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=b3dcfcb97fc179796641df3a7d439106" medium="image" type="image/jpeg" />
-      <enclosure url="https://i.guim.co.uk/img/media/97317ac683d16a9b43f8f91ba651c0c5be5113a7/836_0_4164_3333/master/4164.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=b3dcfcb97fc179796641df3a7d439106" type="image/jpeg" length="0" />
-      <source url="https://www.theguardian.com">www.theguardian.com</source>
     </item>
   </channel>
 </rss>
