@@ -5,8 +5,28 @@
     <link>https://icymilaw.org/#aipapers</link>
     <description>Popular AI paper-like links shared recently on Bluesky.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 15 Dec 2026 05:08:18 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 05:08:38 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/aipapers.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The Chiral Ring and the Mass Gap in Four-Dimensional Super Yang-Mills Theory</title>
+      <link>https://arxiv.org/abs/2612.20720</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.20720</guid>
+      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:3le7dvxqc2rhvyswiida2cgf/bafkreifa2wylk6yt7yvshmvvwedptaubw7glvquzoen5u5xnqmu7isayhm" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;In four-dimensional $\mathcal N=1$ super Yang-Mills theory, the chiral ring determines the possible values of the gluino condensate. Can this information about the vacuum exclude excitations of arbitr...&lt;br&gt;&lt;br&gt;&lt;small&gt; 🔥🔥🔥🔥🔥 · reposts: 6 · likes: 61&lt;/small&gt;</description>
+      <pubDate>Wed, 16 Dec 2026 05:08:38 -0500</pubDate>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:3le7dvxqc2rhvyswiida2cgf/bafkreifa2wylk6yt7yvshmvvwedptaubw7glvquzoen5u5xnqmu7isayhm" medium="image" type="image/jpeg" />
+      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:3le7dvxqc2rhvyswiida2cgf/bafkreifa2wylk6yt7yvshmvvwedptaubw7glvquzoen5u5xnqmu7isayhm" type="image/jpeg" length="0" />
+      <source url="https://arxiv.org">arxiv.org</source>
+    </item>
+    <item>
+      <title>Adaptive AI influence on collective beliefs: From convergence to runaway amplification</title>
+      <link>https://arxiv.org/abs/2612.22391</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.22391</guid>
+      <description>&lt;p&gt;&lt;img src="/static/browse/0.3.4/images/arxiv-logo-fb.png" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;As artificial intelligence systems increasingly participate in collective decision-making, understanding how AI influence shapes collective beliefs becomes pivotal to the healthy management of hybrid human-AI systems. While prior work has examined how AI confidence signals and human trust affect reliance on AI advice, less is known about the effect of adaptive AI influence on collective belief dynamics.&lt;br&gt;&lt;br&gt;&lt;small&gt;reposts: 1 · likes: 3&lt;/small&gt;</description>
+      <pubDate>Wed, 16 Dec 2026 05:08:38 -0500</pubDate>
+      <media:content url="/static/browse/0.3.4/images/arxiv-logo-fb.png" medium="image" type="image/png" />
+      <enclosure url="/static/browse/0.3.4/images/arxiv-logo-fb.png" type="image/png" length="0" />
+      <source url="https://arxiv.org">arxiv.org</source>
+    </item>
     <item>
       <title>Early career researcher responses to AI in math</title>
       <link>https://arxiv.org/abs/2610.40584</link>
@@ -475,26 +495,6 @@
       <guid isPermaLink="true">https://arxiv.org/html/2611.34179v1</guid>
       <description>&lt;br&gt;&lt;br&gt;&lt;small&gt;reposts: 1 · likes: 1&lt;/small&gt;</description>
       <pubDate>Sun, 29 Nov 2026 05:07:40 -0500</pubDate>
-      <source url="https://arxiv.org">arxiv.org</source>
-    </item>
-    <item>
-      <title>CAPTA: Identifying LLMs Behind AI Agents</title>
-      <link>https://arxiv.org/abs/2611.32686</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.32686</guid>
-      <description>&lt;p&gt;&lt;img src="/static/browse/0.3.4/images/arxiv-logo-fb.png" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;br&gt;&lt;br&gt;&lt;small&gt;reposts: 0 · likes: 2&lt;/small&gt;</description>
-      <pubDate>Sun, 29 Nov 2026 05:07:40 -0500</pubDate>
-      <media:content url="/static/browse/0.3.4/images/arxiv-logo-fb.png" medium="image" type="image/png" />
-      <enclosure url="/static/browse/0.3.4/images/arxiv-logo-fb.png" type="image/png" length="0" />
-      <source url="https://arxiv.org">arxiv.org</source>
-    </item>
-    <item>
-      <title>Understanding Double Descent through Universal Compression</title>
-      <link>https://arxiv.org/abs/2611.33759</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.33759</guid>
-      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreifxxdneo32utydi65tkglmt6xcs24yilv3a2xmyg7lmlrgnbc7o4y" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;ArXiv link for Understanding Double Descent through Universal Compression&lt;br&gt;&lt;br&gt;&lt;small&gt;reposts: 0 · likes: 2&lt;/small&gt;</description>
-      <pubDate>Sun, 29 Nov 2026 05:07:40 -0500</pubDate>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreifxxdneo32utydi65tkglmt6xcs24yilv3a2xmyg7lmlrgnbc7o4y" medium="image" type="image/jpeg" />
-      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreifxxdneo32utydi65tkglmt6xcs24yilv3a2xmyg7lmlrgnbc7o4y" type="image/jpeg" length="0" />
       <source url="https://arxiv.org">arxiv.org</source>
     </item>
   </channel>
