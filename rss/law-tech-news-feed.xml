@@ -5,8 +5,16 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 09:56:04 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 10:56:00 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Meta adds teen safety features, including 15-minute break reminders, after $18B settlement</title>
+      <link>https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/</guid>
+      <description>Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://techcrunch.com/feed/&lt;/small&gt;</description>
+      <pubDate>Wed, 16 Dec 2026 15:34:04 +0000</pubDate>
+      <source url="https://techcrunch.com">techcrunch.com</source>
+    </item>
     <item>
       <title>US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI</title>
       <link>https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&amp;at_campaign=rss</link>
@@ -4349,16 +4357,6 @@
       <pubDate>Sat, 07 Nov 2026 10:00:07 +0000</pubDate>
       <media:content url="https://i.guim.co.uk/img/media/97317ac683d16a9b43f8f91ba651c0c5be5113a7/836_0_4164_3333/master/4164.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=b3dcfcb97fc179796641df3a7d439106" medium="image" type="image/jpeg" />
       <enclosure url="https://i.guim.co.uk/img/media/97317ac683d16a9b43f8f91ba651c0c5be5113a7/836_0_4164_3333/master/4164.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=b3dcfcb97fc179796641df3a7d439106" type="image/jpeg" length="0" />
-      <source url="https://www.theguardian.com">www.theguardian.com</source>
-    </item>
-    <item>
-      <title>Reform UK councillor promoted collapsed $1.9bn ‘Ponzi scheme’ HyperVerse that left victims suicidal</title>
-      <link>https://www.theguardian.com/politics/2026/nov/07/reform-uk-councillor-promoted-alleged-ponzi-scheme-hyperverse</link>
-      <guid isPermaLink="true">https://www.theguardian.com/politics/2026/nov/07/reform-uk-councillor-promoted-alleged-ponzi-scheme-hyperverse</guid>
-      <description>Susan Lawrence, elected to Wolverhampton city council, sits on committee overseeing financial reporting of multimillion-pound budgetA woman who promoted a notorious cryptocurrency scam has been elected as a Reform UK councillor and now sits on the audit and risk committee of a major city council.Susan Lawrence was one of the main UK promoters of the HyperVerse cryptocurrency scheme, which was named in US court documents as an alleged “pyramid and Ponzi scheme” that cheated investors worldwide out of a “staggering” $1.89bn (£1.41bn). Continue reading...&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.theguardian.com/us/technology/rss&lt;/small&gt;</description>
-      <pubDate>Sat, 07 Nov 2026 07:00:04 +0000</pubDate>
-      <media:content url="https://i.guim.co.uk/img/media/c4ab352229a9553522afe3e33aaa405141978fb4/781_95_1724_1380/master/1724.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=a76aedad354b9a23642fbc9bedce6e64" medium="image" type="image/jpeg" />
-      <enclosure url="https://i.guim.co.uk/img/media/c4ab352229a9553522afe3e33aaa405141978fb4/781_95_1724_1380/master/1724.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=a76aedad354b9a23642fbc9bedce6e64" type="image/jpeg" length="0" />
       <source url="https://www.theguardian.com">www.theguardian.com</source>
     </item>
   </channel>
