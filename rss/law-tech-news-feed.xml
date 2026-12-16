@@ -5,8 +5,104 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 15 Dec 2026 20:56:09 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 08:56:55 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Meta launches changes for teens in US following $18bn settlement</title>
+      <link>https://www.bbc.co.uk/news/articles/cjzx9lrrnwl1o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="true">https://www.bbc.co.uk/news/articles/cjzx9lrrnwl1o?at_medium=RSS&amp;at_campaign=rss</guid>
+      <description>Teens will be told to take screen breaks and parents will be able to partly control their feeds.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://feeds.bbci.co.uk/news/technology/rss.xml&lt;/small&gt;</description>
+      <pubDate>Wed, 16 Dec 2026 13:31:55 +0000</pubDate>
+      <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7163/live/d0531dd0-f91a-11f1-a177-cdd300155b36.jpg" medium="image" type="image/jpeg" />
+      <enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7163/live/d0531dd0-f91a-11f1-a177-cdd300155b36.jpg" type="image/jpeg" length="0" />
+      <source url="https://www.bbc.co.uk">www.bbc.co.uk</source>
+    </item>
+    <item>
+      <title>Meta will soon limit teens to two hours of scrolling a day and restrict use at night and during school</title>
+      <link>https://www.theverge.com/report/1057043/meta-child-safety-settlement-time-limit-teens</link>
+      <guid isPermaLink="true">https://www.theverge.com/report/1057043/meta-child-safety-settlement-time-limit-teens</guid>
+      <description>The first wave of changes is coming for teenagers on Instagram and Facebook following a settlement this summer between Meta and state attorneys general across the US, with much bigger changes happening next year. As part of the agreement, Meta will significantly limit how teens can use its platforms. Beginning Wednesday, children on Instagram and [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.theverge.com/rss/index.xml&lt;/small&gt;</description>
+      <pubDate>Wed, 16 Dec 2026 13:30:00 +0000</pubDate>
+      <source url="https://www.theverge.com">www.theverge.com</source>
+    </item>
+    <item>
+      <title>States sue AI giants to halt ‘ultrahazardous’ AI development</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity</link>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity</guid>
+      <description>Four states are suing some of the world&amp;#x27;s biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New York Times, comes amid mounting concerns that AI companies [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.theverge.com/rss/index.xml&lt;/small&gt;</description>
+      <pubDate>Wed, 16 Dec 2026 13:13:06 +0000</pubDate>
+      <source url="https://www.theverge.com">www.theverge.com</source>
+    </item>
+    <item>
+      <title>States Sue A.I. Companies Over ‘Ultrahazardous Activity’</title>
+      <link>https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html</guid>
+      <description>A group of states led by New Mexico urged a federal court to force OpenAI, Anthropic and others to more safely develop technology they compared to nuclear weapons.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml&lt;/small&gt;</description>
+      <pubDate>Wed, 16 Dec 2026 12:30:06 +0000</pubDate>
+      <media:content url="https://static01.nyt.com/images/2026/12/15/multimedia/15biz-AI-SUIT-jqpm/15biz-AI-SUIT-jqpm-mediumSquareAt3X.jpg" medium="image" type="image/jpeg" />
+      <enclosure url="https://static01.nyt.com/images/2026/12/15/multimedia/15biz-AI-SUIT-jqpm/15biz-AI-SUIT-jqpm-mediumSquareAt3X.jpg" type="image/jpeg" length="0" />
+      <source url="https://www.nytimes.com">www.nytimes.com</source>
+    </item>
+    <item>
+      <title>ChatGPT helped a man fight Airbnb. But his use of AI could cost him.</title>
+      <link>https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/</link>
+      <guid isPermaLink="true">https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/</guid>
+      <description>Kansas man fighting Airbnb faces sanctions over his AI use.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: http://feeds.arstechnica.com/arstechnica/index&lt;/small&gt;</description>
+      <pubDate>Wed, 16 Dec 2026 12:15:53 +0000</pubDate>
+      <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/gavel-circuit-1152x648.jpg" medium="image" type="image/jpeg" />
+      <enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/gavel-circuit-1152x648.jpg" type="image/jpeg" length="0" />
+      <source url="https://arstechnica.com">arstechnica.com</source>
+    </item>
+    <item>
+      <title>Hacking the Law</title>
+      <link>https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html</link>
+      <guid isPermaLink="true">https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html</guid>
+      <description>In 2021 I first wrote about AIs finding loopholes&amp;amp;#8212;vulnerabilities and exploits&amp;amp;#8212;in the tax code, and in law in general. Someone just compiled a LEAN proof to find loopholes in the US tax code, and then in the tax law of 202 countries. This is all early days for this sort of thing, but really interesting. Don&amp;amp;#8217;t think of it as AIs automatically finding tax loopholes and filing returns. Think of them as highlighting candidate loopholes, which get verified by human hackers&amp;amp;#8212;attorneys and accountants&amp;amp;#8212;before use. I&amp;amp;#8217;m sure this kind of thing is happening in the basements of large investment banks right now...&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.schneier.com/feed/&lt;/small&gt;</description>
+      <pubDate>Wed, 16 Dec 2026 12:02:57 +0000</pubDate>
+      <source url="https://www.schneier.com">www.schneier.com</source>
+    </item>
+    <item>
+      <title>Detroit can’t hide from Chinese cars forever</title>
+      <link>https://www.theverge.com/transportation/1057014/congress-ban-chinese-cars-ev-protectionism-privacy</link>
+      <guid isPermaLink="true">https://www.theverge.com/transportation/1057014/congress-ban-chinese-cars-ev-protectionism-privacy</guid>
+      <description>This month, the House of Representatives unanimously passed the Connected Vehicle Security Act of 2026, a bipartisan bill backed by General Motors, Ford, and Stellantis (Detroit&amp;#x27;s so-called &amp;quot;Big Three&amp;quot; automakers) that bans the import and sale of Chinese cars in the US through at least 2042. While the bill faces friction in the Senate - [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.theverge.com/rss/index.xml&lt;/small&gt;</description>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
+      <source url="https://www.theverge.com">www.theverge.com</source>
+    </item>
+    <item>
+      <title>Buying Legal AI Starts Before the Demo</title>
+      <link>https://www.artificiallawyer.com/2026/12/16/buying-legal-ai-starts-before-the-demo/</link>
+      <guid isPermaLink="true">https://www.artificiallawyer.com/2026/12/16/buying-legal-ai-starts-before-the-demo/</guid>
+      <description>By Suzanna O&amp;amp;#8217;Donohue, LexisNexis. A demo shows what a tool can do. Your baseline tells you whether it matters to your business. I really appreciated ...&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.artificiallawyer.com/feed/&lt;/small&gt;</description>
+      <pubDate>Wed, 16 Dec 2026 11:03:29 +0000</pubDate>
+      <source url="https://www.artificiallawyer.com">www.artificiallawyer.com</source>
+    </item>
+    <item>
+      <title>AL Interview: Jason Boehmig – OpenAI + Astra for Law</title>
+      <link>https://www.artificiallawyer.com/2026/12/16/al-interview-jason-boehmig-openai-astra-for-law/</link>
+      <guid isPermaLink="true">https://www.artificiallawyer.com/2026/12/16/al-interview-jason-boehmig-openai-astra-for-law/</guid>
+      <description>In this in-depth Artificial Lawyer interview with Jason Boehmig, who is heading OpenAI’s Astra for Law, we explore many important questions, such as: is OpenAI ...&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.artificiallawyer.com/feed/&lt;/small&gt;</description>
+      <pubDate>Wed, 16 Dec 2026 09:12:42 +0000</pubDate>
+      <source url="https://www.artificiallawyer.com">www.artificiallawyer.com</source>
+    </item>
+    <item>
+      <title>Artificial Lawyer Predictions 2027 – Part Two</title>
+      <link>https://www.artificiallawyer.com/2026/12/16/artificial-lawyer-predictions-2027-part-two/</link>
+      <guid isPermaLink="true">https://www.artificiallawyer.com/2026/12/16/artificial-lawyer-predictions-2027-part-two/</guid>
+      <description>Welcome to Part Two of Artificial Lawyer’s landmark annual predictions, featuring a range of views from experts across the sector. There are two questions: what ...&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.artificiallawyer.com/feed/&lt;/small&gt;</description>
+      <pubDate>Wed, 16 Dec 2026 07:42:30 +0000</pubDate>
+      <source url="https://www.artificiallawyer.com">www.artificiallawyer.com</source>
+    </item>
+    <item>
+      <title>The key questions US Commerce Secretary Lutnick could face over Nvidia scandal</title>
+      <link>https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="true">https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&amp;at_campaign=rss</guid>
+      <description>Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia&amp;#x27;s chips and China.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://feeds.bbci.co.uk/news/technology/rss.xml&lt;/small&gt;</description>
+      <pubDate>Wed, 16 Dec 2026 05:55:59 +0000</pubDate>
+      <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f1a/live/0af01aa0-f7cd-11f1-9602-df1e2a6c7f07.jpg" medium="image" type="image/jpeg" />
+      <enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f1a/live/0af01aa0-f7cd-11f1-9602-df1e2a6c7f07.jpg" type="image/jpeg" length="0" />
+      <source url="https://www.bbc.co.uk">www.bbc.co.uk</source>
+    </item>
     <item>
       <title>Why Copyright Means Future AI-Controlled Robots Are Unlikely To Realize Their Full Potential</title>
       <link>https://www.techdirt.com/2026/12/15/why-copyright-means-future-ai-controlled-robots-are-unlikely-to-realize-their-full-potential/</link>
@@ -4262,106 +4358,6 @@
       <description>AI Tweet by Paul Weitzel on bluebooking with ChatGPT Google is re-organizing its AI tools for educational customers, allowing schools to decide whether to restrict or allow students access to AI apps as part of Google Classroom, with the caveat that not opting in to AI tools means that students would not have access to Google Search [NY Times ($) | Former FTC Commissioner Alvaro Bedoya - LinkedIn post | The New Republic | CNBC]Does AI use by attorneys and law firms require reducing fees paid by clients for legal work? [The pro argument | The con argument] “AI-Native” law firms in the U.S. and UK, including Crosby, Scissero, and VETTA, are bidding for assets of Weil, Gotshal and Manges, including internal firm data, playbooks, &amp;amp;amp; KM systems [Reuters | TechCrunch] A new lawsuit against OpenAI alleges that the company refused to deploy reasonable safeguards while a woman used ChatGPT to help plot her attempt to poison her husband via his energy drinks [Ars Technica | Tech Justice Law press release | Complaint (Google Drive)] From Wired Magazine [$]: It was discovered that a personal AI agent was given access to the Pentagon’s network by an Accenture contractor for 2 months, allowing it to access systems with “controlled unclassified information” [cdo Magazine | Cyber Security News | Wired podcast] Fabrication Follies Farhat v. Cutera [Docket | Order Discharging Order to Show Cause] Miscellaneous One link in the chain that resulted in the $6.3 billion hack of cryptocurrency firm Binance was an employee who was spear-phished via a job interview&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://buttondown.email/LawyerExMachina/rss&lt;/small&gt;</description>
       <pubDate>Fri, 06 Nov 2026 21:21:35 +0000</pubDate>
       <source url="https://buttondown.com">buttondown.com</source>
-    </item>
-    <item>
-      <title>Three men charged in US with using AI to impersonate CEOs and steal millions</title>
-      <link>https://www.theguardian.com/us-news/2026/nov/06/ai-ceo-impersonation-theft</link>
-      <guid isPermaLink="true">https://www.theguardian.com/us-news/2026/nov/06/ai-ceo-impersonation-theft</guid>
-      <description>Men allegedly impersonated voices and images of executives to convince employees to send large paymentsThree foreign nationals were arrested and charged with using AI to allegedly impersonate corporate CEOs and attorneys to steal over $100m, according to an indictment that was newly unsealed by the US Department of Justice.According to a press release from the United States attorney’s office for the southern district of New York, three men – Jacob Soall, Sharon Hazan, and Guy Sheetrit – were arrested for using AI to alter and impersonate the voices and images of executives and attorneys at various companies in order to convince employees to send over large payments. Soall and Hazan were arrested in Spain over the summer, while Sheetrit was arrested in the United Kingdom in September. The alleged fraud took place between 2024 and 2026. Continue reading...&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.theguardian.com/us/technology/rss&lt;/small&gt;</description>
-      <pubDate>Fri, 06 Nov 2026 21:20:49 +0000</pubDate>
-      <media:content url="https://i.guim.co.uk/img/media/c3a832e799ac1dd8a85e6c73794399c038d7678b/250_0_2500_2001/master/2500.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=ea760337f8b9936ab96b5415c0bb868d" medium="image" type="image/jpeg" />
-      <enclosure url="https://i.guim.co.uk/img/media/c3a832e799ac1dd8a85e6c73794399c038d7678b/250_0_2500_2001/master/2500.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=ea760337f8b9936ab96b5415c0bb868d" type="image/jpeg" length="0" />
-      <source url="https://www.theguardian.com">www.theguardian.com</source>
-    </item>
-    <item>
-      <title>Google Forcing AI on Students Is BS</title>
-      <link>https://www.eff.org/deeplinks/2026/11/google-forcing-ai-students-bs</link>
-      <guid isPermaLink="true">https://www.eff.org/deeplinks/2026/11/google-forcing-ai-students-bs</guid>
-      <description>Google is rightfully facing blowback for forcing K-12 schools to enable AI if they wanted to keep using Google search. The company quickly backtracked and decoupled and turned off the services by default, but made it clear search will continue to be just another AI chatbot. This mandate forces an ultimatum on educators: accept generative AI or de-google your school. Students, teachers, and parents across the U.S. are now years into an argument about how schools should respond to the growth of AI-enabled tools. Google decided to skip this debate and take this choice from schools. In August it activated AI chatbot Gemini for 150 million K-12 students on Google Classroom, leaving educators scrambling to respond. A few months later, Google introduced a new way to turn it off — but now administrators would also be turning off Google search. Google walked this back somewhat, clarifying that Gemini, Gemini notebook, and Search will have their own controls and will be off by default. But because of Google’s broader approach to force AI on all search users, this change is still an example of a tech monopolist pushing unwanted changes into the classroom. Tying AI to Search It’s no secret that the biggest companies in AI are operating at a huge loss, in the hope they can follow Uber’s enshittification playbook. Offer a cheap convenience at a major loss until old systems atrophy, then flip the script to reduce wages and raise consumer costs—whether that’s paying with cash or with data. This puts Google in the odd position of an incumbent, with around 90% of search traffic. It needs to not only make good on its own AI investment, but protect its dominance from new AI tools. It’s not just enough to offer its own AI mode, it needs to turn search into AI mode, while engaging in clumsy self-preferencing that is eating its own ad revenue. The problem with this approach is the public is split on AI, to put it mildly. Some users will welcome these changes, but the rest are stuck in an all-or-nothing bargain. Anyone concerned about the accuracy of AI overviews or their impact on click-through rates for online communities and small publishers can just deal with it. The bet is any inconvenience in switching to an alternative is enough to keep you trapped. Google can and should offer a way to disable AI overviews. Smaller services like DuckDuckGo* and Brave search have simple and persisting AI settings which don’t require login. These services also don&amp;#x27;t mince words and make a distinction between generated AI summaries, suspected AI results, and the backend use of AI to curate links. It’s not enough to point to opaque workarounds, either. Adding “-ai” to your Google search will usually remove AI Overview, but so will “-unicorn”. This trick isn’t meant to be an AI off-switch, it’s a quirk of how AI Overview was implemented and can change at any time. These tricks also don’t generalize well to settings for system administrators. Hacks might work for now, but everyone—including administrators—deserve clear set-and-forget controls for the tools they rely on. Pushing AI on Schools De-googling your life isn’t easy, and for schools it can be even more difficult. For decades Google has gone after schools to foster life-long Google users—resulting in many institutions being deeply entrenched in its ecosystem despite data privacy concerns. That’s because schools face major switching costs when moving to a competitor. It takes more than flipping a setting—it means a lengthy contract process, staff retraining, and a cumbersome migration of past work. The difficulty of switching makes granular controls even more essential, particularly for a hot-button issue like generative AI. Few parents would send their kids to AI-driven schools, but they may want their kids to learn tools like search as they exist outside of the classroom. However, many parents and teachers concerned with AI disrupting learning are pushing major school districts to implement temporary AI moratoriums for young students. These pauses are meant to make sure any introduction of AI fits the needs of students and is done in a way that actually makes sure educators are prepared. But in either camp, this is a choice that must be made by schools, not Google. Teachers know more about what their students need than a trillion-dollar tech company, and this expertise should be respected in their own classrooms. Google’s self-preferencing and desperate attempt to eventually recoup on an AI money pit must be tempered with more fine-tune controls over generative AI. It’s in Google’s own interest to stop abusing its dominance to piss off users, advertisers, and school communities. It’s also Google’s responsibility as an adjudicated monopolist. *DuckDuckGo is an EFF donor. EFF donors do not influence our agenda or our positions.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.eff.org/rss/updates.xml&lt;/small&gt;</description>
-      <pubDate>Fri, 06 Nov 2026 19:14:22 +0000</pubDate>
-      <media:content url="https://www.eff.org/files/banner_library/og-studentprivacygoogle_0.png" medium="image" type="image/png" />
-      <enclosure url="https://www.eff.org/files/banner_library/og-studentprivacygoogle_0.png" type="image/png" length="0" />
-      <source url="https://www.eff.org">www.eff.org</source>
-    </item>
-    <item>
-      <title>After the midterms, is the AI industry in for a rough two years?</title>
-      <link>https://techcrunch.com/video/after-the-midterms-is-the-ai-industry-in-for-a-rough-two-years/</link>
-      <guid isPermaLink="true">https://techcrunch.com/video/after-the-midterms-is-the-ai-industry-in-for-a-rough-two-years/</guid>
-      <description>Democrats’ historic victories in this week’s U.S. midterm elections could also transform the tech industry. The public voted on 41 data center-related ballot measures on Tuesday — in all but one, the majority voted to impose more restrictions on data center development. And even when data centers weren’t on the ballot directly, they were a [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://techcrunch.com/feed/&lt;/small&gt;</description>
-      <pubDate>Fri, 06 Nov 2026 17:23:52 +0000</pubDate>
-      <source url="https://techcrunch.com">techcrunch.com</source>
-    </item>
-    <item>
-      <title>Biglaw’s Best-Paid Partners Now Live In Silicon Valley, Sorry Manhattan</title>
-      <link>https://abovethelaw.com/2026/11/biglaws-best-paid-partners-now-live-in-silicon-valley-sorry-manhattan/</link>
-      <guid isPermaLink="true">https://abovethelaw.com/2026/11/biglaws-best-paid-partners-now-live-in-silicon-valley-sorry-manhattan/</guid>
-      <description>The AI boom hits Biglaw, if you will. The post Biglaw’s Best-Paid Partners Now Live In Silicon Valley, Sorry Manhattan appeared first on Above the Law.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://abovethelaw.com/feed/&lt;/small&gt;</description>
-      <pubDate>Fri, 06 Nov 2026 17:12:00 +0000</pubDate>
-      <source url="https://abovethelaw.com">abovethelaw.com</source>
-    </item>
-    <item>
-      <title>EFF Submission to OHCHR Consultation on Child Rights and Safety in the Digital Environment</title>
-      <link>https://www.eff.org/deeplinks/2026/11/eff-submission-ohchr-consultation-child-rights-and-safety-digital-environment</link>
-      <guid isPermaLink="true">https://www.eff.org/deeplinks/2026/11/eff-submission-ohchr-consultation-child-rights-and-safety-digital-environment</guid>
-      <description>“The safety of young people in the digital environment cannot be assessed without also considering the safety of young people in offline environments. For millions of young people around the world, the digital environment is their safe place, their haven from an unsafe physical environment, community, or family situation. The digital environment may be the best, perhaps only, place for them to find critical safety information and community, to explore ideas that are controversial in their families and larger physical environments, and to otherwise nourish their personal autonomy. “For these young people, regulatory efforts that limit their access to online services or to certain features they find valuable, make their lives, in total, less safe, even if there has been some marginal safety benefit to their digital environment. “The OHCHR must thus consider the whole of young persons&amp;#x27; lives in any recommendations that come out of this process and not treat ‘safety, physical or mental health, and rights in the digital environment’ as disconnected from safety, physical or mental health, and rights elsewhere.” So begins EFF’s submission to the global Call for Inputs on Child Rights and Safety in the Digital Environment conducted by the United Nations Office of the High Commissioner on Human Rights. The OHCHR is preparing a report on the issue to be presented to the UN Human Rights Council at its 64th session in the first quarter of 2027. The Human Rights Council requested the OHCHR to solicit input from a wide range of stakeholders, including child and youth perspectives, and convene five regional consultations to assess the risks to the safety of the child in the digital environment and best practices to address these risks in different geographical areas, bearing in mind current and emerging business models. The OHCHR acknowledges that young people today navigate a digital environment with both “unprecedented opportunities” and “serious and evolving risks,” and sets out a rights-based framing whereby “Children&amp;#x27;s &amp;#x27;safety&amp;#x27; is therefore addressed through the full framework of their rights — with freedom from violence (Art. 19) and protection from exploitation and abuse (Arts. 34–36) as clearly defined obligations, situated alongside privacy (Art. 16), access to information (Arts. 13 and 17), expression (Art. 13), participation (Art. 12), and development (Art. 6). Protection and the full range of children&amp;#x27;s rights are understood as reinforcing rather than competing imperatives, and measures taken in the name of safety must not be used to restrict the enjoyment of other rights, such as the right to privacy and the right to participate.” In light of this, EFF’s submission focused on the current general disregard for young people&amp;#x27;s speech and privacy rights by regulators around the world, all of whom seem far more interested in empowering parents rather than young people themselves, or meaningfully involving young people in the regulatory process. We emphasized the human rights-centered uses young people make of social media that were not specifically set out in the concept note. We also explained that too often, policy proposals aiming to remedy the issues of online safety for young people introduce limitations on access to online services and content rather than tackling the specific problems that people experience. More specifically, our submission looks at: the most significant risks to young people’s safety in the digital environment how digital product design and business models drive risks to children&amp;#x27;s rights online, including in AI-mediated services the inclusion of young people’s views in the design, governance, and regulation of digital environments how equality and non-discrimination in access and protection can be ensured the promotion of digital literacy, skills, and empowerment for young people the impact of legislative and regulatory measures from the United States to Indonesia and Australia importance of broader, more systemic interventions that can address address online harms how global instruments and processes can protect young people online. The internet is where young people learn, find community, explore their identities, access important information, and express themselves. Curtailing these opportunities doesn&amp;#x27;t make them safer. And requiring everyone to hand over sensitive personal information just to access online spaces creates privacy risks for all users. As the OHCHR has acknowledged, the solution to the issue of online safety should not require a choice between protecting young people from danger or protecting their rights. Instead of restricting access, governments should focus on the systems that create these risks in the first place; tech companies must be accountable for their design choices, data practices, and surveillance-driven business models; and young people need to be included in the decisions that affect them. Read our full submission here.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.eff.org/rss/updates.xml&lt;/small&gt;</description>
-      <pubDate>Fri, 06 Nov 2026 15:55:49 +0000</pubDate>
-      <media:content url="https://www.eff.org/files/banner_library/ageverification-banner2-3a.png" medium="image" type="image/png" />
-      <enclosure url="https://www.eff.org/files/banner_library/ageverification-banner2-3a.png" type="image/png" length="0" />
-      <source url="https://www.eff.org">www.eff.org</source>
-    </item>
-    <item>
-      <title>Could the US midterms put a pin in the AI bubble?</title>
-      <link>https://www.bbc.co.uk/news/articles/crlykkzwwpydo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="true">https://www.bbc.co.uk/news/articles/crlykkzwwpydo?at_medium=RSS&amp;at_campaign=rss</guid>
-      <description>Fears of more AI regulation appear to have sparked fear among investors, but concerns about the industry have been growing for some time.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://feeds.bbci.co.uk/news/technology/rss.xml&lt;/small&gt;</description>
-      <pubDate>Fri, 06 Nov 2026 15:39:30 +0000</pubDate>
-      <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e383/live/c572bfd0-d9f6-11f1-84c1-dbcae60402d7.jpg" medium="image" type="image/jpeg" />
-      <enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e383/live/c572bfd0-d9f6-11f1-84c1-dbcae60402d7.jpg" type="image/jpeg" length="0" />
-      <source url="https://www.bbc.co.uk">www.bbc.co.uk</source>
-    </item>
-    <item>
-      <title>Nvidia CEO Jensen Huang summoned by Congress over Chinese espionage concerns</title>
-      <link>https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-jensen-huang-summoned-by-congress-over-chinese-espionage-concerns/</link>
-      <guid isPermaLink="true">https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-jensen-huang-summoned-by-congress-over-chinese-espionage-concerns/</guid>
-      <description>Lawmakers want answers about Jensen Huang’s ties to an alleged Chinese intelligence asset.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: http://feeds.arstechnica.com/arstechnica/index&lt;/small&gt;</description>
-      <pubDate>Fri, 06 Nov 2026 14:13:32 +0000</pubDate>
-      <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/08/GettyImages-2285710586-1024x648.jpg" medium="image" type="image/jpeg" />
-      <enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/08/GettyImages-2285710586-1024x648.jpg" type="image/jpeg" length="0" />
-      <source url="https://arstechnica.com">arstechnica.com</source>
-    </item>
-    <item>
-      <title>TikTok&amp;#8217;s For You page needs to change, says the EU</title>
-      <link>https://www.theverge.com/tech/1028597/tiktok-eu-for-you-algorithm-rabbit-hole-effect</link>
-      <guid isPermaLink="true">https://www.theverge.com/tech/1028597/tiktok-eu-for-you-algorithm-rabbit-hole-effect</guid>
-      <description>The European Commission claims TikTok broke its online platform rules by offering a recommendation algorithm that creates a &amp;quot;rabbit hole effect&amp;quot; on users. In an announcement on Friday, the regulators allege TikTok&amp;#x27;s algorithm can harm users with &amp;quot;endless and repeated exposure&amp;quot; to content related to sadness, isolation, or body image. The findings come months after [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.theverge.com/rss/index.xml&lt;/small&gt;</description>
-      <pubDate>Fri, 06 Nov 2026 14:00:49 +0000</pubDate>
-      <source url="https://www.theverge.com">www.theverge.com</source>
-    </item>
-    <item>
-      <title>Litera and filerskeepers Bridge the Gap Between Global Retention Requirements and Records Governance</title>
-      <link>https://www.lawnext.com/2026/11/litera-and-filerskeepers-bridge-the-gap-between-global-retention-requirements-and-records-governance.html</link>
-      <guid isPermaLink="true">https://www.lawnext.com/2026/11/litera-and-filerskeepers-bridge-the-gap-between-global-retention-requirements-and-records-governance.html</guid>
-      <description>FileTrail’s records management workflows complement filerskeepers’ legal retention intelligence to help organizations put retention requirements into practice CHICAGO and AMSTERDAM – Nov. 5, 2026 – Litera, the legal AI platform provider that best unifies the practice and business of law, announced a partnership with filerskeepers, a provider of global data retention intelligence and services, to [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.lawnext.com/feed&lt;/small&gt;</description>
-      <pubDate>Fri, 06 Nov 2026 14:00:30 +0000</pubDate>
-      <source url="https://www.lawnext.com">www.lawnext.com</source>
-    </item>
-    <item>
-      <title>EU charges TikTok with failing to protect users’ mental health</title>
-      <link>https://www.theguardian.com/technology/2026/nov/06/eu-charges-tiktok-failure-to-protect-users-mental-health</link>
-      <guid isPermaLink="true">https://www.theguardian.com/technology/2026/nov/06/eu-charges-tiktok-failure-to-protect-users-mental-health</guid>
-      <description>Regulator’s initial ruling says algorithm ‘can be harmful’ and led young and vulnerable viewers ‘down rabbit holes they can’t easily escape’Business live – latest updatesTikTok has been charged by the European Commission with failing to protect users’ mental health by exposing them to a relentless stream of content that risks worsening eating disorders and anxiety in a case that strikes at its business model.Issuing a preliminary ruling on Friday, the EU regulator said TikTok’s algorithm “can be harmful” and was leading young and vulnerable users “down rabbit holes they cannot easily escape from”. Continue reading...&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.theguardian.com/us/technology/rss&lt;/small&gt;</description>
-      <pubDate>Fri, 06 Nov 2026 13:49:39 +0000</pubDate>
-      <media:content url="https://i.guim.co.uk/img/media/73530bb71968af6a5b5d2dca4fd682c0f680fd80/0_253_3524_2819/master/3524.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=d05db8a6116ac1b16f99fce1b22ac8e5" medium="image" type="image/jpeg" />
-      <enclosure url="https://i.guim.co.uk/img/media/73530bb71968af6a5b5d2dca4fd682c0f680fd80/0_253_3524_2819/master/3524.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=d05db8a6116ac1b16f99fce1b22ac8e5" type="image/jpeg" length="0" />
-      <source url="https://www.theguardian.com">www.theguardian.com</source>
-    </item>
-    <item>
-      <title>Introducing SimpleDocs 360: AI-Native Contract Lifecycle Management</title>
-      <link>https://www.lawnext.com/2026/11/introducing-simpledocs-360-ai-native-contract-lifecycle-management.html</link>
-      <guid isPermaLink="true">https://www.lawnext.com/2026/11/introducing-simpledocs-360-ai-native-contract-lifecycle-management.html</guid>
-      <description>The promise of CLM, without the complexity. MIAMI, FL — November 2026 — SimpleDocs, an award-winning provider of AI-powered contract solutions and parent company of Law Insider, today announced the launch of SimpleDocs 360, a comprehensive AI-native contract lifecycle management (CLM) platform designed to simplify how organizations manage contracts. For years, traditional CLM systems have [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.lawnext.com/feed&lt;/small&gt;</description>
-      <pubDate>Fri, 06 Nov 2026 13:00:00 +0000</pubDate>
-      <source url="https://www.lawnext.com">www.lawnext.com</source>
     </item>
   </channel>
 </rss>
