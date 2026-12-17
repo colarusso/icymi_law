@@ -5,8 +5,18 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 13:56:04 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 14:55:59 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Lutnick Says Indictment Coming for Alice Huang Over Nvidia Scandal</title>
+      <link>https://www.nytimes.com/2026/12/17/us/politics/alice-huang-indictment-nvidia-lutnick-blanche.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/17/us/politics/alice-huang-indictment-nvidia-lutnick-blanche.html</guid>
+      <description>Even as the commerce secretary made the disclosure during his Senate testimony, the attorney general remained noncommittal about the possibility.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml&lt;/small&gt;</description>
+      <pubDate>Thu, 17 Dec 2026 19:49:58 +0000</pubDate>
+      <media:content url="https://static01.nyt.com/images/2026/12/17/multimedia/17lutnick-live-alice-kang-indictment-fgzt/17lutnick-live-alice-kang-indictment-fgzt-mediumSquareAt3X.jpg" medium="image" type="image/jpeg" />
+      <enclosure url="https://static01.nyt.com/images/2026/12/17/multimedia/17lutnick-live-alice-kang-indictment-fgzt/17lutnick-live-alice-kang-indictment-fgzt-mediumSquareAt3X.jpg" type="image/jpeg" length="0" />
+      <source url="https://www.nytimes.com">www.nytimes.com</source>
+    </item>
     <item>
       <title>Takeaways From Lutnick’s Senate Testimony on Nvidia and Megaspeed</title>
       <link>https://www.nytimes.com/2026/12/17/technology/howard-lutnick-megaspeed-nvidia-testimony-takeaways.html</link>
@@ -4347,14 +4357,6 @@
       <guid isPermaLink="true">https://www.artificiallawyer.com/2026/11/10/crosby-insures-paralegal-agents-interview/</guid>
       <description>New model, AI native law firm, Crosby has rolled out two key initiatives: paralegal agents that keep working on client matters; and a groundbreaking new ...&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.artificiallawyer.com/feed/&lt;/small&gt;</description>
       <pubDate>Tue, 10 Nov 2026 09:51:18 +0000</pubDate>
-      <source url="https://www.artificiallawyer.com">www.artificiallawyer.com</source>
-    </item>
-    <item>
-      <title>Artificial Lawyer In Conversation With Axiom</title>
-      <link>https://www.artificiallawyer.com/2026/11/10/artificial-lawyer-in-conversation-with-axiom/</link>
-      <guid isPermaLink="true">https://www.artificiallawyer.com/2026/11/10/artificial-lawyer-in-conversation-with-axiom/</guid>
-      <description>Artificial Lawyer’s founder spoke to Daniel Hayter, Managing Director for Europe at Axiom, about the legal AI landscape. We cover: where we are today, how ...&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.artificiallawyer.com/feed/&lt;/small&gt;</description>
-      <pubDate>Tue, 10 Nov 2026 08:18:54 +0000</pubDate>
       <source url="https://www.artificiallawyer.com">www.artificiallawyer.com</source>
     </item>
   </channel>
