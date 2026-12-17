@@ -5,8 +5,16 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 09:56:03 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 10:56:08 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>TikTok fined $2B by EU over harmful impact of its ‘addictive design’</title>
+      <link>https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/</guid>
+      <description>Regulators are demanding changes to features such as infinite scrolling and autoplay, which lead to &amp;quot;excessive and compulsive use of its service,&amp;quot; the commission said in its announcement on Thursday.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://techcrunch.com/feed/&lt;/small&gt;</description>
+      <pubDate>Thu, 17 Dec 2026 15:14:50 +0000</pubDate>
+      <source url="https://techcrunch.com">techcrunch.com</source>
+    </item>
     <item>
       <title>Brazil Passes Crucial Law Stepping Up Digital Competition</title>
       <link>https://www.eff.org/deeplinks/2026/12/brazil-passes-crucial-law-stepping-digital-competition</link>
@@ -4350,14 +4358,6 @@
       <media:content url="https://www.eff.org/files/banner_library/siren_v._san_jose.png" medium="image" type="image/png" />
       <enclosure url="https://www.eff.org/files/banner_library/siren_v._san_jose.png" type="image/png" length="0" />
       <source url="https://www.eff.org">www.eff.org</source>
-    </item>
-    <item>
-      <title>Ninth Circuit Easily Rejects (Most of) a “Predator Access” Lawsuit on Section 230 Grounds–Doe (KB) v. Facebook</title>
-      <link>https://blog.ericgoldman.org/archives/2026/11/ninth-circuit-easily-rejects-most-of-a-predator-access-lawsuit-on-section-230-grounds-doe-kb-v-facebook.htm</link>
-      <guid isPermaLink="true">https://blog.ericgoldman.org/archives/2026/11/ninth-circuit-easily-rejects-most-of-a-predator-access-lawsuit-on-section-230-grounds-doe-kb-v-facebook.htm</guid>
-      <description>This is a FOSTA-and-more claim against Instagram. As I previously summarized, the plaintiff claimed (1) Instagram is a “breeding ground” for sex trafficking, and (2) Instagram’s algorithms matched the criminal with the victim. The plaintiff&amp;amp;#8217;s lawyers tried the full range... The post Ninth Circuit Easily Rejects (Most of) a &amp;amp;#8220;Predator Access&amp;amp;#8221; Lawsuit on Section 230 Grounds&amp;amp;#8211;Doe (KB) v. Facebook appeared first on Technology &amp;amp;amp; Marketing Law Blog.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://blog.ericgoldman.org/feed&lt;/small&gt;</description>
-      <pubDate>Mon, 09 Nov 2026 21:40:53 +0000</pubDate>
-      <source url="https://blog.ericgoldman.org">blog.ericgoldman.org</source>
     </item>
   </channel>
 </rss>
