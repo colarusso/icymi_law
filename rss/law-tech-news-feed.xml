@@ -5,8 +5,28 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 10:56:08 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 11:55:54 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Lutnick Says Indictment Coming for Alice Huang Over Nvidia Scandal</title>
+      <link>https://www.nytimes.com/2026/12/17/technology/alice-huang-kang-wei-indictments-nvidia-lutnick.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/17/technology/alice-huang-kang-wei-indictments-nvidia-lutnick.html</guid>
+      <description>During a Senate hearing, the commerce department secretary said that the Justice Department would soon indict the woman at the center of a scandal embroiling Nvidia as well as her associate.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml&lt;/small&gt;</description>
+      <pubDate>Thu, 17 Dec 2026 16:54:03 +0000</pubDate>
+      <media:content url="https://static01.nyt.com/images/2026/12/17/multimedia/17lutnick-live-alice-kang-indictment-fgzt/17lutnick-live-alice-kang-indictment-fgzt-mediumSquareAt3X.jpg" medium="image" type="image/jpeg" />
+      <enclosure url="https://static01.nyt.com/images/2026/12/17/multimedia/17lutnick-live-alice-kang-indictment-fgzt/17lutnick-live-alice-kang-indictment-fgzt-mediumSquareAt3X.jpg" type="image/jpeg" length="0" />
+      <source url="https://www.nytimes.com">www.nytimes.com</source>
+    </item>
+    <item>
+      <title>California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M</title>
+      <link>https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/</link>
+      <guid isPermaLink="true">https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/</guid>
+      <description>Nvidia got the chips back, but the US smuggling probe comes amid intense scrutiny.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: http://feeds.arstechnica.com/arstechnica/index&lt;/small&gt;</description>
+      <pubDate>Thu, 17 Dec 2026 16:51:38 +0000</pubDate>
+      <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/via-Fontana-PD-Nvidia-cargo-theft.jpeg" medium="image" type="image/jpeg" />
+      <enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/via-Fontana-PD-Nvidia-cargo-theft.jpeg" type="image/jpeg" length="0" />
+      <source url="https://arstechnica.com">arstechnica.com</source>
+    </item>
     <item>
       <title>TikTok fined $2B by EU over harmful impact of its ‘addictive design’</title>
       <link>https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/</link>
@@ -4340,24 +4360,6 @@
       <description>Your tour of all things related to lawyer and judicial ethics, with University of Houston law professor Renee Knake Jefferson. The post Legal Ethics Roundup: DOJ Ethics Probe, Bar Exam Tampering, AI Billing Limits, TX Reconsiders ABA Accreditation Council, Biglaw Shakeup, AI Privilege &amp;amp;amp; More appeared first on Above the Law.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://abovethelaw.com/feed/&lt;/small&gt;</description>
       <pubDate>Mon, 09 Nov 2026 22:34:00 +0000</pubDate>
       <source url="https://abovethelaw.com">abovethelaw.com</source>
-    </item>
-    <item>
-      <title>The race is on to sue Nvidia</title>
-      <link>https://techcrunch.com/2026/11/09/the-race-is-on-to-sue-nvidia/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/11/09/the-race-is-on-to-sue-nvidia/</guid>
-      <description>Nvidia’s stock slid more than 4% after its board opened an investigation into Jensen Huang’s relationship with a suspected Chinese spy, and one securities law expert says the company’s earlier insistence that it was all “normal” could turn into a very expensive problem.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://techcrunch.com/feed/&lt;/small&gt;</description>
-      <pubDate>Mon, 09 Nov 2026 22:23:42 +0000</pubDate>
-      <source url="https://techcrunch.com">techcrunch.com</source>
-    </item>
-    <item>
-      <title>We’re Asking an Appeals Court to Require a Warrant for ALPR Searches</title>
-      <link>https://www.eff.org/deeplinks/2026/11/were-asking-appeals-court-require-warrant-alpr-searches</link>
-      <guid isPermaLink="true">https://www.eff.org/deeplinks/2026/11/were-asking-appeals-court-require-warrant-alpr-searches</guid>
-      <description>Today, along with the ACLU, EFF filed an amicus brief in the Sixth Circuit court of appeals in United States v. Sturdivant, a case where police warrantlessly tracked a suspect’s movements using Automated License Plate Reader (ALPR) data. Our brief details the vast, interconnected network of ALPRs that constantly track drivers around the country and argues that this tracking is a “search” under the meaning of the Fourth Amendment. Sturdivant involves a series of robberies in and around Cleveland, Ohio. Using surveillance camera footage, police identified the make, model and color of the robber’s car, but they did not know its license plate number. After running an open-ended search of two ALPR databases, Flock and ELSAG, officers learned a car belonging to the defendant had been tracked near sites of the robberies, eventually leading to his arrest. Faced with a motion to suppress the ALPR evidence, the district court held that Mr. Sturdivant had no reasonable expectation of privacy in his license plate number because it could be observed by members of the public, and that therefore he had no Fourth Amendment interest in not having his car tracked in public places. But ALPRs are simply not comparable to observing an individual license plate on a passing car. As we’ve explained in many amicus briefs and in our lawsuits directly challenging ALPR use in San Jose, California and Wisconsin, ALPRs give law enforcement “a virtual time machine to view suspects’, or anyone else’s, past movements (and much more) with just the click of a button.” Just last month, a federal district court agreed and held that ALPRs are a “form of indiscriminate mass surveillance” that can violate the Fourth Amendment. We hope the Sixth Circuit will reverse the lower court in this case and hold that ALPR searches require a warrant. Related Cases:&amp;amp;nbsp;Wisconsin Council of Churches v. Milwaukee, Racine, Kenosha &amp;amp;amp; Green BaySIREN and CAIR-CA v. San Jose&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.eff.org/rss/updates.xml&lt;/small&gt;</description>
-      <pubDate>Mon, 09 Nov 2026 22:09:24 +0000</pubDate>
-      <media:content url="https://www.eff.org/files/banner_library/siren_v._san_jose.png" medium="image" type="image/png" />
-      <enclosure url="https://www.eff.org/files/banner_library/siren_v._san_jose.png" type="image/png" length="0" />
-      <source url="https://www.eff.org">www.eff.org</source>
     </item>
   </channel>
 </rss>
