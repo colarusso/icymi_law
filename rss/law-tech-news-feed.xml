@@ -5,8 +5,80 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 20:56:06 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 08:56:58 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Who’s responsible for what an AI agent does with your money? No one’s sure</title>
+      <link>https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law</link>
+      <guid isPermaLink="true">https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law</guid>
+      <description>Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don&amp;#x27;t come crying to us. As users begin giving agents access to just about everything in their lives, institutions are adding sections to policies specifically [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.theverge.com/rss/index.xml&lt;/small&gt;</description>
+      <pubDate>Thu, 17 Dec 2026 13:30:00 +0000</pubDate>
+      <source url="https://www.theverge.com">www.theverge.com</source>
+    </item>
+    <item>
+      <title>TikTok hit with record $1.6 billion EU fine over ‘addictive’ design</title>
+      <link>https://www.theverge.com/tech/1058002/tiktok-eu-dsa-fine-addictive-design-features</link>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1058002/tiktok-eu-dsa-fine-addictive-design-features</guid>
+      <description>TikTok has been fined &amp;amp;#8364;1.91 billion (about $1.6 billion) under the European Union&amp;#x27;s online protection laws for &amp;quot;neglecting the harmful impact of its addictive design&amp;quot; on its users. The European Commission says it found that TikTok features such as infinite scroll, autoplay, short videos, and personalised feeds lead to &amp;quot;excessive and compulsive use of the [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.theverge.com/rss/index.xml&lt;/small&gt;</description>
+      <pubDate>Thu, 17 Dec 2026 13:07:21 +0000</pubDate>
+      <source url="https://www.theverge.com">www.theverge.com</source>
+    </item>
+    <item>
+      <title>How we tested California's data deletion request tool to see how data brokers responded</title>
+      <link>https://themarkup.org/show-your-work/2026/12/17/how-we-tested-californias-data-deletion-request-tool-to-see-how-data-brokers-responded</link>
+      <guid isPermaLink="true">https://themarkup.org/show-your-work/2026/12/17/how-we-tested-californias-data-deletion-request-tool-to-see-how-data-brokers-responded</guid>
+      <description>CalMatters led a group of volunteers in an effort to test the state&amp;#x27;s data deletion request tool and gauge how data brokers responded. We found that not all data brokers took action with those requests.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://themarkup.org/feeds/rss.xml&lt;/small&gt;</description>
+      <pubDate>Thu, 17 Dec 2026 13:00:00 +0000</pubDate>
+      <media:content url="https://mrkp-static-production.themarkup.org/uploads/2026/12/120926-Office-Worker-Istock-SYW-MU-01.jpg" medium="image" type="image/jpeg" />
+      <enclosure url="https://mrkp-static-production.themarkup.org/uploads/2026/12/120926-Office-Worker-Istock-SYW-MU-01.jpg" type="image/jpeg" length="0" />
+      <source url="https://themarkup.org">themarkup.org</source>
+    </item>
+    <item>
+      <title>Dozens of data brokers broke California’s privacy law</title>
+      <link>https://themarkup.org/privacy/2026/12/17/dozens-of-data-brokers-broke-californias-privacy-law</link>
+      <guid isPermaLink="true">https://themarkup.org/privacy/2026/12/17/dozens-of-data-brokers-broke-californias-privacy-law</guid>
+      <description>You told data brokers to delete your personal information. We found out which ones complied.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://themarkup.org/feeds/rss.xml&lt;/small&gt;</description>
+      <pubDate>Thu, 17 Dec 2026 13:00:00 +0000</pubDate>
+      <media:content url="https://mrkp-static-production.themarkup.org/uploads/2026/12/120926-Office-Worker-Istock-MU-01.jpg" medium="image" type="image/jpeg" />
+      <enclosure url="https://mrkp-static-production.themarkup.org/uploads/2026/12/120926-Office-Worker-Istock-MU-01.jpg" type="image/jpeg" length="0" />
+      <source url="https://themarkup.org">themarkup.org</source>
+    </item>
+    <item>
+      <title>TikTok fined €1.9bn and told to stop 'addictive features'</title>
+      <link>https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="true">https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&amp;at_campaign=rss</guid>
+      <description>The social media platform said it strongly disagreed with the decision and would be appealing.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://feeds.bbci.co.uk/news/technology/rss.xml&lt;/small&gt;</description>
+      <pubDate>Thu, 17 Dec 2026 12:29:05 +0000</pubDate>
+      <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a40/live/f452a7a0-fa19-11f1-83aa-1be806eb3ef7.jpg" medium="image" type="image/jpeg" />
+      <enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a40/live/f452a7a0-fa19-11f1-83aa-1be806eb3ef7.jpg" type="image/jpeg" length="0" />
+      <source url="https://www.bbc.co.uk">www.bbc.co.uk</source>
+    </item>
+    <item>
+      <title>Howard Lutnick to Face Senate Grilling About Nvidia and Jensen Huang</title>
+      <link>https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html</guid>
+      <description>Commerce Secretary Howard Lutnick will face a grilling from the Senate on Thursday over his treatment of Nvidia and technology sales to China.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml&lt;/small&gt;</description>
+      <pubDate>Thu, 17 Dec 2026 10:05:04 +0000</pubDate>
+      <media:content url="https://static01.nyt.com/images/2026/12/17/multimedia/17dc-lutnick-jwtz/17dc-lutnick-jwtz-mediumSquareAt3X.jpg" medium="image" type="image/jpeg" />
+      <enclosure url="https://static01.nyt.com/images/2026/12/17/multimedia/17dc-lutnick-jwtz/17dc-lutnick-jwtz-mediumSquareAt3X.jpg" type="image/jpeg" length="0" />
+      <source url="https://www.nytimes.com">www.nytimes.com</source>
+    </item>
+    <item>
+      <title>AL Interview: Robert Mahari, Head of Claude for Legal</title>
+      <link>https://www.artificiallawyer.com/2026/12/17/al-interview-robert-mahari-head-of-claude-for-legal/</link>
+      <guid isPermaLink="true">https://www.artificiallawyer.com/2026/12/17/al-interview-robert-mahari-head-of-claude-for-legal/</guid>
+      <description>Anthropic made a major splash when it launched into the legal vertical. In this AL Interview, Robert Mahari, Head of Claude for Legal, and who ...&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.artificiallawyer.com/feed/&lt;/small&gt;</description>
+      <pubDate>Thu, 17 Dec 2026 08:01:35 +0000</pubDate>
+      <source url="https://www.artificiallawyer.com">www.artificiallawyer.com</source>
+    </item>
+    <item>
+      <title>‘Strict liability’: The legal standard several states are using to try to rein in AI</title>
+      <link>https://theconversation.com/strict-liability-the-legal-standard-several-states-are-using-to-try-to-rein-in-ai-299348</link>
+      <guid isPermaLink="true">https://theconversation.com/strict-liability-the-legal-standard-several-states-are-using-to-try-to-rein-in-ai-299348</guid>
+      <description>The attorneys general of New Mexico, Rhode Island, Kentucky and New Hampshire sued AI companies on Dec. 16, 2026, in the U.S. District Court for the District of Rhode Island. Tony Luong for The Washington Post via Getty ImagesThe attorneys general of New Mexico, Rhode Island, Kentucky and New Hampshire filed a federal lawsuit on Dec. 16, 2026, against the makers of advanced artificial intelligence models, claiming that the companies are not doing enough to protect the public from the risks their technologies pose. The suit names U.S. AI companies Anthropic, Google, OpenAI, Meta and SpaceX, and Chinese companies Alibaba, DeepSeek, Moonshot AI and Z.ai. The attorneys general asked the court to force the companies to halt the training and release of new high-risk models until the companies verifiably make the models “reasonably safe.” They also asked the court to hold the companies “strictly liable” for harms their products cause. The move follows a growing number of lawsuits filed by individuals that attempt to rein in AI companies and the harms they are creating. In October 2026, the parents of Bowen Wan sued OpenAI, charging that its ChatGPT agent may have instructed their daughter to stop taking her medication, leading to her death. In 2024, a mother sued the Character.AI company, claiming that its chatbot’s interactions with her son contributed to his suicide. The state of Kentucky later filed suit, claiming that Character.AI’s software exposed minors to self-harm and psychological manipulation. Social media companies, powered by artificial intelligence, are also facing lawsuits about injuries they purportedly caused. Regulating AI was a hot issue during the 2026 midterms, too. Several candidates who won their races have a regulation agenda. I am a former litigator and a professor of business law, and all this action signals to me that people are looking to the law to protect them from AI harm. But what is the legal liability of AI software? An answer may be found in a principle known as strict liability. Applied properly, strict liability could restrain the risky parts of the AI industry and still allow it to provide the tools the public wants. The attorneys general’s suit takes this approach. Abnormally dangerous software Tort law protects people from negligence, such as who is responsible if you slip and fall in a store. Strict liability is part of tort law, but it is used to hold a person or company responsible for harm even if they were not at fault, not negligent or had no intent of creating trouble. A 2026 lawsuit claims ChatGPT encouraged a young woman to stop taking her medication, leading to her death. Two types of strict liability matter for AI. One addresses abnormally dangerous activity, such as blasting with dynamite or transporting radioactive material. The other addresses when a product hurts someone using it. AI programs likely fit the abnormally dangerous standard. The attorneys general’s suit makes this claim: that the companies’ “development and deployment of High-Risk AI models constitutes an abnormally dangerous activity that poses an imminent threat of grave harm.” The touchstone case was tried in the U.K. in 1868. In the decision, the court stated that if someone has “anything” under their power that is “likely to do mischief if it escapes, [he] must keep it in at his peril” and is “answerable for all the damage which is the natural consequence of its escape.” The defendant is liable even if they used “the utmost care to prevent the harm.” An attorney could pursue this avenue if a company builds AI software that is supposed to stay in a sandbox – a place isolated from the rest of a computer or network – but loses control of it. The AI industry’s recent admissions that the software creates all sorts of risks would make such cases stronger. When Anthropic filed for its initial public offering in October, numerous pages of the document detailed extraordinary risks that its frontier AI models could pose. One hitch in applying this type of strict liability is that an activity must not be in common usage. Lawyers could make a strong case against so-called rogue AI that runs wild and isn’t available to most people. The attorneys general’s suit claims that the AI models qualify because “there are only a small handful of companies in the world building High-Risk AI models.” Applying the danger standard could still fail to rein in AI companies or reward victims appropriately. In 1929, aviation was seen as abnormally dangerous. But damages were capped at US$8,300, which was not a large deterrent. Attitudes changed in 1999, when the Montreal Convention standardized strict liability rules for international flights worldwide. It raised statutory damages and eliminated caps for negligence claims. Perhaps the most powerful tool in aviation liability today is for an authority to ground a company’s aircraft, which happened to Boeing after two fatal crashes with its 737 MAX planes. Guilty products Strict product liability is the other strategy for holding AI companies responsible for harm. In years past, courts tended to not see software as a product because it is intangible. But that view is shifting. In recent lawsuits alleging that social media hurt people, courts did see social media as a product and concluded that strict liability was applicable. Cases against Facebook have fallen into this category. Character.AI’s recent bankruptcy filing came in part because of a lawsuit in which the court treated the software as a product. “Design defects” is the part of the doctrine gaining traction. To use this, a plaintiff shows that the product posed a foreseeable risk to someone using it. So far, the doctrine has worked when applied to the lack of guardrails in chatbots. Pursuing strict liability could still run into snags. A court might order that AI software be turned off, or “grounded,” until it is improved. But as AI software creeps closer to being an operating system and is evermore embedded in everyone’s daily activities, it becomes difficult to suspend its use. Moving target AI software by its nature is constantly “learning” and therefore changing. It is impossible for a company to promise that AI software will absolutely behave a certain way. In many cases, AI software is inherently incapable of supporting a guarantee about design safety. Still, strict liability is a way to hold the maker responsible, “even when those products evolve in ways not specifically desired or foreseeable by their manufacturers,” according to a Brookings Institution report. I believe that if people are going to accept AI software as a boon to society, tough rules and sharp deterrents are needed. A strict liability system would shift risk from society to the companies seeking vast revenues. The next steps will be sorting out whether to treat all or some AI software as a product, and whether the technology is ultrahazardous. If it is treated as that dangerous, AI can develop with incentives to reduce harms and ensure that people injured are compensated. This is an update of an article originally published on Nov. 17, 2026. Deven Desai owns shares in Google, Inc. He received unrestricted research gifts from Google, Inc. and Facebook, Inc. a decade ago. He has not been employed by Google since 2010.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://theconversation.com/us/technology/articles.atom&lt;/small&gt;</description>
+      <pubDate>Thu, 17 Dec 2026 01:56:11 +0000</pubDate>
+      <source url="https://theconversation.com">theconversation.com</source>
+    </item>
     <item>
       <title>Tesla kicks off regulatory push to bring robotaxi service to California</title>
       <link>https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/</link>
@@ -4290,72 +4362,6 @@
       <media:content url="https://substackcdn.com/image/fetch/$s_!-MYM!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4498fb7e-ff69-4b09-903a-f22ff7147e4b_2912x1632.png" medium="image" type="image/png" />
       <enclosure url="https://substackcdn.com/image/fetch/$s_!-MYM!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4498fb7e-ff69-4b09-903a-f22ff7147e4b_2912x1632.png" type="image/png" length="0" />
       <source url="https://www.oneusefulthing.org">www.oneusefulthing.org</source>
-    </item>
-    <item>
-      <title>Nvidia shares tumble over investigation into Huang's affair with alleged Chinese spy</title>
-      <link>https://www.bbc.co.uk/news/articles/c6zxjx01vyleo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="true">https://www.bbc.co.uk/news/articles/c6zxjx01vyleo?at_medium=RSS&amp;at_campaign=rss</guid>
-      <description>The share price dropped wiped hundreds of billions of dollars from the value of Nvidia.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://feeds.bbci.co.uk/news/technology/rss.xml&lt;/small&gt;</description>
-      <pubDate>Mon, 09 Nov 2026 18:11:11 +0000</pubDate>
-      <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7f5c/live/7cc0b9e0-dc6c-11f1-b441-2b33b063138f.jpg" medium="image" type="image/jpeg" />
-      <enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7f5c/live/7cc0b9e0-dc6c-11f1-b441-2b33b063138f.jpg" type="image/jpeg" length="0" />
-      <source url="https://www.bbc.co.uk">www.bbc.co.uk</source>
-    </item>
-    <item>
-      <title>For Access To Justice, The Perfect Lawyer Is The Enemy Of The Good Chatbot</title>
-      <link>https://abovethelaw.com/2026/11/for-access-to-justice-the-perfect-lawyer-is-the-enemy-of-the-good-chatbot/</link>
-      <guid isPermaLink="true">https://abovethelaw.com/2026/11/for-access-to-justice-the-perfect-lawyer-is-the-enemy-of-the-good-chatbot/</guid>
-      <description>AI has a role to play on both sides of the access to justice crisis. It&amp;#x27;s not perfect, but perfect isn&amp;#x27;t necessarily the goal. The post For Access To Justice, The Perfect Lawyer Is The Enemy Of The Good Chatbot appeared first on Above the Law.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://abovethelaw.com/feed/&lt;/small&gt;</description>
-      <pubDate>Mon, 09 Nov 2026 18:07:27 +0000</pubDate>
-      <source url="https://abovethelaw.com">abovethelaw.com</source>
-    </item>
-    <item>
-      <title>Google, Meta, And TikTok File Three Separate Lawsuits Against California’s Ridiculous ‘Addictive Feeds’ Law</title>
-      <link>https://www.techdirt.com/2026/11/09/google-meta-and-tiktok-file-three-separate-lawsuits-against-californias-ridiculous-addictive-feeds-law/</link>
-      <guid isPermaLink="true">https://www.techdirt.com/2026/11/09/google-meta-and-tiktok-file-three-separate-lawsuits-against-californias-ridiculous-addictive-feeds-law/</guid>
-      <description>California legislators, led mainly by two of the most anti-science, anti-kid legislators in the state — Josh Lowenthal and Buffy Wicks — make sure that every year they experiment on our children with unproven, untested, scientifically illiterate laws that seek to &amp;amp;#8220;protect the children.&amp;amp;#8221; And, every year Gavin Newsom eagerly signs them into law forcing [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.techdirt.com/feed/&lt;/small&gt;</description>
-      <pubDate>Mon, 09 Nov 2026 17:24:43 +0000</pubDate>
-      <source url="https://www.techdirt.com">www.techdirt.com</source>
-    </item>
-    <item>
-      <title>Blackletter Bags $6m for Transactional New Mod</title>
-      <link>https://www.artificiallawyer.com/2026/11/09/blackletter-bags-6m-for-transactional-new-mod/</link>
-      <guid isPermaLink="true">https://www.artificiallawyer.com/2026/11/09/blackletter-bags-6m-for-transactional-new-mod/</guid>
-      <description>Many new model, AI native, law firms are focused on more routine commercial contracts, with a notable group handling matters for startups. Blackletter is instead ...&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.artificiallawyer.com/feed/&lt;/small&gt;</description>
-      <pubDate>Mon, 09 Nov 2026 17:13:05 +0000</pubDate>
-      <source url="https://www.artificiallawyer.com">www.artificiallawyer.com</source>
-    </item>
-    <item>
-      <title>Nancy Pelosi’s replacement is ready to regulate AI</title>
-      <link>https://www.technologyreview.com/2026/11/09/1148182/nancy-pelosis-replacement-is-ready-to-regulate-ai/</link>
-      <guid isPermaLink="true">https://www.technologyreview.com/2026/11/09/1148182/nancy-pelosis-replacement-is-ready-to-regulate-ai/</guid>
-      <description>As a California state senator, Scott Wiener authored legislation aimed at curbing the risks of advanced AI. Now, after winning a tight congressional race for former Speaker of the House Nancy Pelosi’s open San Francisco seat, he could play a key role in setting federal AI policy.&amp;amp;#160; I spoke with Wiener on Friday, only a&amp;amp;#8230;&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.technologyreview.com/feed/&lt;/small&gt;</description>
-      <pubDate>Mon, 09 Nov 2026 17:05:43 +0000</pubDate>
-      <source url="https://www.technologyreview.com">www.technologyreview.com</source>
-    </item>
-    <item>
-      <title>Two cities just voted to get Flock cameras out. It’s only the beginning.</title>
-      <link>https://www.vox.com/future-perfect/509941/midterms-vote-flock-privacy-surveillance</link>
-      <guid isPermaLink="true">https://www.vox.com/future-perfect/509941/midterms-vote-flock-privacy-surveillance</guid>
-      <description>As Flock cameras have quietly multiplied across the country in recent years, public concern about privacy, surveillance, and abuse of the technology by law enforcement has sparked nationwide backlash. This led to a number of cities pausing, not renewing, or canceling their contracts with Flock Safety, the leading company behind the controversial AI-enabled automated license [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.vox.com/rss/index.xml&lt;/small&gt;</description>
-      <pubDate>Mon, 09 Nov 2026 16:00:00 +0000</pubDate>
-      <source url="https://www.vox.com">www.vox.com</source>
-    </item>
-    <item>
-      <title>Waymo robotaxis kept illegally passing school buses after software fix, feds say</title>
-      <link>https://techcrunch.com/2026/11/09/waymo-robotaxis-kept-illegally-passing-school-buses-after-software-fix-feds-say/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/11/09/waymo-robotaxis-kept-illegally-passing-school-buses-after-software-fix-feds-say/</guid>
-      <description>The update to Waymo&amp;#x27;s self-driving system was rolled out nearly a year ago.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://techcrunch.com/feed/&lt;/small&gt;</description>
-      <pubDate>Mon, 09 Nov 2026 15:24:59 +0000</pubDate>
-      <source url="https://techcrunch.com">techcrunch.com</source>
-    </item>
-    <item>
-      <title>Jonathan Kanter is using AI to take on Big Tech</title>
-      <link>https://www.theverge.com/policy/1029652/kanter-doj-biden-legal-tech</link>
-      <guid isPermaLink="true">https://www.theverge.com/policy/1029652/kanter-doj-biden-legal-tech</guid>
-      <description>When Jonathan Kanter stepped down as head of the Justice Department&amp;#x27;s Antitrust Division in 2024, he set out to keep fighting to dismantle illegal monopolies. But this time, he&amp;#x27;s continuing the fight in the private sector, and with a perhaps unexpected tool: AI. Alongside former acting Antitrust Division chief Doha Mekki, Kanter recently launched a [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.theverge.com/rss/index.xml&lt;/small&gt;</description>
-      <pubDate>Mon, 09 Nov 2026 14:30:00 +0000</pubDate>
-      <source url="https://www.theverge.com">www.theverge.com</source>
     </item>
   </channel>
 </rss>
