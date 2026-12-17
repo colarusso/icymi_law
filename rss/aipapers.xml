@@ -5,8 +5,36 @@
     <link>https://icymilaw.org/#aipapers</link>
     <description>Popular AI paper-like links shared recently on Bluesky.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 05:08:38 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 05:09:28 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/aipapers.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>math/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026/paper.pdf at main · kzoacn/math</title>
+      <link>https://github.com/kzoacn/math/blob/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026/paper.pdf</link>
+      <guid isPermaLink="true">https://github.com/kzoacn/math/blob/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026/paper.pdf</guid>
+      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:oogxmzmgauh5ug2tfe5vc7wm/bafkreihg2ovoku7y74hj3ayfoz4k43frmjvvb2sv2ogmjmdx372hqrn7zy" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;Mathematical preprints, Lean formalizations, and reproducible experiments. - kzoacn/math&lt;br&gt;&lt;br&gt;&lt;small&gt; 🔥🔥🔥🔥🔥🔥 · reposts: 35 · likes: 168&lt;/small&gt;</description>
+      <pubDate>Thu, 17 Dec 2026 05:09:28 -0500</pubDate>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:oogxmzmgauh5ug2tfe5vc7wm/bafkreihg2ovoku7y74hj3ayfoz4k43frmjvvb2sv2ogmjmdx372hqrn7zy" medium="image" type="image/jpeg" />
+      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:oogxmzmgauh5ug2tfe5vc7wm/bafkreihg2ovoku7y74hj3ayfoz4k43frmjvvb2sv2ogmjmdx372hqrn7zy" type="image/jpeg" length="0" />
+      <source url="https://github.com">github.com</source>
+    </item>
+    <item>
+      <title>Towards a Mechanistic Understanding of Delusional Belief Formation during Interactions with AI Chatbots: An Experimental Study</title>
+      <link>https://arxiv.org/abs/2612.25037v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.25037v1</guid>
+      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:i4m35ei4ee365yqpfdo7txi7/bafkreidqmqwy3yg4tl3phag6b33z4zqxmqu4b2m6eya4gutzr2weqdsdui" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;Extended use of AI chatbots is increasingly implicated in a phenomenon sometimes referred to as &amp;quot;AI psychosis&amp;quot; or &amp;quot;AI-associated delusions&amp;quot;: the development of delusion-like belief states in the conte...&lt;br&gt;&lt;br&gt;&lt;small&gt;reposts: 5 · likes: 17&lt;/small&gt;</description>
+      <pubDate>Thu, 17 Dec 2026 05:09:28 -0500</pubDate>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:i4m35ei4ee365yqpfdo7txi7/bafkreidqmqwy3yg4tl3phag6b33z4zqxmqu4b2m6eya4gutzr2weqdsdui" medium="image" type="image/jpeg" />
+      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:i4m35ei4ee365yqpfdo7txi7/bafkreidqmqwy3yg4tl3phag6b33z4zqxmqu4b2m6eya4gutzr2weqdsdui" type="image/jpeg" length="0" />
+      <source url="https://arxiv.org">arxiv.org</source>
+    </item>
+    <item>
+      <title>Insurance Gets Smart: AI, Coverage Denials, and Who Bears the Risk</title>
+      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7824159</link>
+      <guid isPermaLink="true">https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7824159</guid>
+      <description>Health insurers in the United States now use artificial intelligence (AI) at every stage of the coverage cycle: to approve or deny requests for care before it i&lt;br&gt;&lt;br&gt;&lt;small&gt;reposts: 7 · likes: 10&lt;/small&gt;</description>
+      <pubDate>Thu, 17 Dec 2026 05:09:28 -0500</pubDate>
+      <source url="https://papers.ssrn.com">papers.ssrn.com</source>
+    </item>
     <item>
       <title>The Chiral Ring and the Mass Gap in Four-Dimensional Super Yang-Mills Theory</title>
       <link>https://arxiv.org/abs/2612.20720</link>
@@ -469,32 +497,6 @@
       <pubDate>Mon, 30 Nov 2026 05:07:08 -0500</pubDate>
       <media:content url="/static/browse/0.3.4/images/arxiv-logo-fb.png" medium="image" type="image/png" />
       <enclosure url="/static/browse/0.3.4/images/arxiv-logo-fb.png" type="image/png" length="0" />
-      <source url="https://arxiv.org">arxiv.org</source>
-    </item>
-    <item>
-      <title>Why is AI-generated language so hard to understand?</title>
-      <link>https://arxiv.org/html/2610.29162v1</link>
-      <guid isPermaLink="true">https://arxiv.org/html/2610.29162v1</guid>
-      <description>&lt;br&gt;&lt;br&gt;&lt;small&gt; 🔥🔥🔥🔥 · reposts: 2 · likes: 19&lt;/small&gt;</description>
-      <pubDate>Sun, 29 Nov 2026 05:07:40 -0500</pubDate>
-      <source url="https://arxiv.org">arxiv.org</source>
-    </item>
-    <item>
-      <title>TWICE: Toward a digital twin of ICU patients with a generative event model for forecasting trajectories and simulating treatment response</title>
-      <link>https://arxiv.org/abs/2611.27028</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.27028</guid>
-      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreifjufb4zfjjk5y42wd3n5y7rltnzxp77q2svenkwj4znwc7yvv25m" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;ArXiv link for TWICE: Toward a digital twin of ICU patients with a generative event model for forecasting trajectories and simulating treatment response&lt;br&gt;&lt;br&gt;&lt;small&gt;reposts: 1 · likes: 2&lt;/small&gt;</description>
-      <pubDate>Sun, 29 Nov 2026 05:07:40 -0500</pubDate>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreifjufb4zfjjk5y42wd3n5y7rltnzxp77q2svenkwj4znwc7yvv25m" medium="image" type="image/jpeg" />
-      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreifjufb4zfjjk5y42wd3n5y7rltnzxp77q2svenkwj4znwc7yvv25m" type="image/jpeg" length="0" />
-      <source url="https://arxiv.org">arxiv.org</source>
-    </item>
-    <item>
-      <title>Familiar Words, Unfamiliar MindsConventionalization without Calibrationin the Vocabulary of Mind</title>
-      <link>https://arxiv.org/html/2611.34179v1</link>
-      <guid isPermaLink="true">https://arxiv.org/html/2611.34179v1</guid>
-      <description>&lt;br&gt;&lt;br&gt;&lt;small&gt;reposts: 1 · likes: 1&lt;/small&gt;</description>
-      <pubDate>Sun, 29 Nov 2026 05:07:40 -0500</pubDate>
       <source url="https://arxiv.org">arxiv.org</source>
     </item>
   </channel>
