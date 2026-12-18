@@ -5,8 +5,16 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 11:56:21 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 12:56:32 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>DHS Software Used To Find Noncitizen Voters Had A 22% False Positive Rate</title>
+      <link>https://www.techdirt.com/2026/12/18/dhs-software-used-to-find-noncitizen-voters-had-a-22-false-positive-rate/</link>
+      <guid isPermaLink="true">https://www.techdirt.com/2026/12/18/dhs-software-used-to-find-noncitizen-voters-had-a-22-false-positive-rate/</guid>
+      <description>This may be little more than a footnote now that the GOP has basically conceded that it got its collective ass handed to it during the mid-terms, but it should be noted, nonetheless. After all, there&amp;amp;#8217;s no indication the DHS isn&amp;amp;#8217;t still using this obviously flawed software to track down the millions of illegal voters [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.techdirt.com/feed/&lt;/small&gt;</description>
+      <pubDate>Fri, 18 Dec 2026 17:21:53 +0000</pubDate>
+      <source url="https://www.techdirt.com">www.techdirt.com</source>
+    </item>
     <item>
       <title>Meta loses legal challenge against Ofcom's Online Safety Act fines</title>
       <link>https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&amp;at_campaign=rss</link>
@@ -4350,14 +4358,6 @@
       <description>Simulations do not replace human judgment: they inform it, making transparent what would otherwise remain a ‘black box.’ EU law does not require them today; but a proportionate embrace, in the right legislative vehicle, with clear methodological standards, and without crushing noncommercial research, could make trials safer, faster, cheaper, and more reliable, without sacrificing rigor. The post Simulation-Guided Clinical Trials: Is EU Law Ready? appeared first on Above the Law.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://abovethelaw.com/feed/&lt;/small&gt;</description>
       <pubDate>Tue, 10 Nov 2026 15:02:00 +0000</pubDate>
       <source url="https://abovethelaw.com">abovethelaw.com</source>
-    </item>
-    <item>
-      <title>Tax Research Platform Blue J Raises $176M to Expand Its Agentic AI and Reach New Markets</title>
-      <link>https://www.lawnext.com/2026/11/tax-research-platform-blue-j-raises-176m-to-expand-its-agentic-ai-and-reach-new-markets.html</link>
-      <guid isPermaLink="true">https://www.lawnext.com/2026/11/tax-research-platform-blue-j-raises-176m-to-expand-its-agentic-ai-and-reach-new-markets.html</guid>
-      <description>Blue J, the Toronto-based tax research and advisory platform, said today that it has raised $176 million in Series E capital to scale its agentic AI and expand into new geographic markets. The round was led by JMI Equity, a leading growth equity investment firm. Existing investors Oak HC/FT and Sapphire Ventures also participated in [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.lawnext.com/feed&lt;/small&gt;</description>
-      <pubDate>Tue, 10 Nov 2026 14:18:47 +0000</pubDate>
-      <source url="https://www.lawnext.com">www.lawnext.com</source>
     </item>
   </channel>
 </rss>
