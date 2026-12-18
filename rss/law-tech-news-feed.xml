@@ -5,8 +5,16 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 18:55:54 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 19:55:54 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Howard Lutnick’s very bad day on the Hill</title>
+      <link>https://www.vox.com/the-logoff-newsletter-trump/514839/howard-lutnick-nvidia-testimony-senate</link>
+      <guid isPermaLink="true">https://www.vox.com/the-logoff-newsletter-trump/514839/howard-lutnick-nvidia-testimony-senate</guid>
+      <description>This story appeared in&amp;amp;#160;The Logoff, a daily newsletter that helps you stay informed about the Trump administration without letting political news take over your life.&amp;amp;#160;Subscribe here. Welcome to The Logoff: The Trump administration’s Nvidia scandal (still) isn’t going anywhere.&amp;amp;#160; What happened? Commerce Secretary Howard Lutnick testified before the Senate Banking Committee on Thursday, two weeks [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.vox.com/rss/index.xml&lt;/small&gt;</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <source url="https://www.vox.com">www.vox.com</source>
+    </item>
     <item>
       <title>An Illinois Judge Throws The AI Baby Out With The Bathwater</title>
       <link>https://abovethelaw.com/2026/12/an-illinois-judge-throws-the-ai-baby-out-with-the-bathwater/</link>
@@ -4347,14 +4355,6 @@
       <guid isPermaLink="true">https://www.artificiallawyer.com/2026/11/10/claude-on-anthropic-ipo-pressure-to-monetize-legal-vertical/</guid>
       <description>Anthropic has finally pressed ‘Go!’ on its IPO, even if its valuation is about half – at $1 trillion – compared to previous hopes. Artificial ...&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.artificiallawyer.com/feed/&lt;/small&gt;</description>
       <pubDate>Tue, 10 Nov 2026 13:43:10 +0000</pubDate>
-      <source url="https://www.artificiallawyer.com">www.artificiallawyer.com</source>
-    </item>
-    <item>
-      <title>Copilot for Legal Won’t Cannibalize Us – Litera</title>
-      <link>https://www.artificiallawyer.com/2026/11/10/copilot-for-legal-wont-cannibalize-us-litera/</link>
-      <guid isPermaLink="true">https://www.artificiallawyer.com/2026/11/10/copilot-for-legal-wont-cannibalize-us-litera/</guid>
-      <description>Litera has announced it will provide Litera Compare and Firm AI Search within Copilot for Legal. But, will this legal-specific Copilot with a mass of ...&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.artificiallawyer.com/feed/&lt;/small&gt;</description>
-      <pubDate>Tue, 10 Nov 2026 13:31:16 +0000</pubDate>
       <source url="https://www.artificiallawyer.com">www.artificiallawyer.com</source>
     </item>
   </channel>
