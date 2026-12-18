@@ -5,8 +5,34 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 20:55:50 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 08:56:33 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Meta loses legal challenge against Ofcom's Online Safety Act fines</title>
+      <link>https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="true">https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&amp;at_campaign=rss</guid>
+      <description>Meta claims the regulator&amp;#x27;s ability to fine companies based on global revenue is &amp;quot;disproportionate&amp;quot;.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://feeds.bbci.co.uk/news/technology/rss.xml&lt;/small&gt;</description>
+      <pubDate>Fri, 18 Dec 2026 12:26:05 +0000</pubDate>
+      <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/831a/live/8371e4d0-fada-11f1-9a3b-5d1eca5dc5f4.jpg" medium="image" type="image/jpeg" />
+      <enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/831a/live/8371e4d0-fada-11f1-9a3b-5d1eca5dc5f4.jpg" type="image/jpeg" length="0" />
+      <source url="https://www.bbc.co.uk">www.bbc.co.uk</source>
+    </item>
+    <item>
+      <title>In 2026, we asked what TVs were really doing with our data</title>
+      <link>https://www.theverge.com/tech/1057095/tv-privacy-2026-acr-spying</link>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1057095/tv-privacy-2026-acr-spying</guid>
+      <description>The past few months have seen the biggest conversation around TV privacy in a decade - at least since Vizio settled claims it was spying on TV viewing in 2017. That settlement was a warning to the industry and appeared to set clear boundaries around the collection of our data. But since then, it seems [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.theverge.com/rss/index.xml&lt;/small&gt;</description>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
+      <source url="https://www.theverge.com">www.theverge.com</source>
+    </item>
+    <item>
+      <title>Meta’s massive AI data center is putting Congress’ new permitting law to the test</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law</link>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law</guid>
+      <description>To power Meta&amp;#x27;s planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It&amp;#x27;s an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy&amp;#x27;s [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.theverge.com/rss/index.xml&lt;/small&gt;</description>
+      <pubDate>Fri, 18 Dec 2026 02:01:55 +0000</pubDate>
+      <source url="https://www.theverge.com">www.theverge.com</source>
+    </item>
     <item>
       <title>Howard Lutnick’s very bad day on the Hill</title>
       <link>https://www.vox.com/the-logoff-newsletter-trump/514839/howard-lutnick-nvidia-testimony-senate</link>
@@ -4332,30 +4358,6 @@
       <description>Blue J, the Toronto-based tax research and advisory platform, said today that it has raised $176 million in Series E capital to scale its agentic AI and expand into new geographic markets. The round was led by JMI Equity, a leading growth equity investment firm. Existing investors Oak HC/FT and Sapphire Ventures also participated in [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.lawnext.com/feed&lt;/small&gt;</description>
       <pubDate>Tue, 10 Nov 2026 14:18:47 +0000</pubDate>
       <source url="https://www.lawnext.com">www.lawnext.com</source>
-    </item>
-    <item>
-      <title>Blue J Follows Legora Alliance With $176m Raise</title>
-      <link>https://www.artificiallawyer.com/2026/11/10/blue-j-follows-legora-alliance-with-176m-raise/</link>
-      <guid isPermaLink="true">https://www.artificiallawyer.com/2026/11/10/blue-j-follows-legora-alliance-with-176m-raise/</guid>
-      <description>Blue J, the tax research platform, has announced a $176m Series E raise led by JMI Equity, which values the company at $700m. The announcement ...&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.artificiallawyer.com/feed/&lt;/small&gt;</description>
-      <pubDate>Tue, 10 Nov 2026 14:02:45 +0000</pubDate>
-      <source url="https://www.artificiallawyer.com">www.artificiallawyer.com</source>
-    </item>
-    <item>
-      <title>Morning Docket: 11.10.26</title>
-      <link>https://abovethelaw.com/2026/11/morning-docket-11-10-26/</link>
-      <guid isPermaLink="true">https://abovethelaw.com/2026/11/morning-docket-11-10-26/</guid>
-      <description>* The lateral market doomed the traditional law firm model. Weil is a sign of what&amp;#x27;s to come. [WSJ] * Democrats should use their investigative powers to chart the flow of ill-gotten gains around the administration because pardons may keep Trump&amp;#x27;s circle out of jail, but it can&amp;#x27;t stop unjust enrichment claims. [Slate] * Supreme Court disbars conservative activist Larry Klayman. [Bloomberg Law News] * Inference provider informs customers -- including Harvey -- that it&amp;#x27;s been hacked and exposed customer data. [The Information] * Ninth Circuit blocks California law requiring companies to disclose their carbon footprints, citing free speech. At this point tobacco companies should just start saying &amp;quot;America&amp;#x27;s doctors warn this product may cause extreme sexiness.&amp;quot; [ESG Today] * Three charged in SDNY for using AI-manipulated voices and images to impersonate corporate executives and lawyers at a major international law firm, netting over $129M from 2024–2026. [ABA Journal] * Nvidia investor sues over CEO&amp;#x27;s affair with suspected China spy. [Law360] * By the way, remember how the NY Times reported this all months ago? [NY Times] * Lawyer for man convicted of killing Tupac found dead. [CNN] The post Morning Docket: 11.10.26 appeared first on Above the Law.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://abovethelaw.com/feed/&lt;/small&gt;</description>
-      <pubDate>Tue, 10 Nov 2026 13:52:02 +0000</pubDate>
-      <source url="https://abovethelaw.com">abovethelaw.com</source>
-    </item>
-    <item>
-      <title>Claude on Anthropic IPO – ‘Pressure to Monetize Legal Vertical’</title>
-      <link>https://www.artificiallawyer.com/2026/11/10/claude-on-anthropic-ipo-pressure-to-monetize-legal-vertical/</link>
-      <guid isPermaLink="true">https://www.artificiallawyer.com/2026/11/10/claude-on-anthropic-ipo-pressure-to-monetize-legal-vertical/</guid>
-      <description>Anthropic has finally pressed ‘Go!’ on its IPO, even if its valuation is about half – at $1 trillion – compared to previous hopes. Artificial ...&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.artificiallawyer.com/feed/&lt;/small&gt;</description>
-      <pubDate>Tue, 10 Nov 2026 13:43:10 +0000</pubDate>
-      <source url="https://www.artificiallawyer.com">www.artificiallawyer.com</source>
     </item>
   </channel>
 </rss>
