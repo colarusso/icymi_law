@@ -5,8 +5,16 @@
     <link>https://icymilaw.org/#aipapers</link>
     <description>Popular AI paper-like links shared recently on Bluesky.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 05:09:28 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 05:11:42 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/aipapers.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>AI and the Extended Workday: Productivity, Contracting Efficiency, and Distribution of Rents</title>
+      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5119118</link>
+      <guid isPermaLink="true">https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5119118</guid>
+      <description>This study examines how occupational AI exposure affects employment at the intensive margin, i.e., workday length. Using individual diary data from 2004–2024, w&lt;br&gt;&lt;br&gt;&lt;small&gt; 🔥🔥🔥🔥 · reposts: 43 · likes: 107&lt;/small&gt;</description>
+      <pubDate>Fri, 18 Dec 2026 05:11:42 -0500</pubDate>
+      <source url="https://papers.ssrn.com">papers.ssrn.com</source>
+    </item>
     <item>
       <title>math/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026/paper.pdf at main · kzoacn/math</title>
       <link>https://github.com/kzoacn/math/blob/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026/paper.pdf</link>
@@ -487,16 +495,6 @@
       <pubDate>Mon, 30 Nov 2026 05:07:08 -0500</pubDate>
       <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:fzdxacqjkqcx225rav7565xc/bafkreidqmqwy3yg4tl3phag6b33z4zqxmqu4b2m6eya4gutzr2weqdsdui" medium="image" type="image/jpeg" />
       <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:fzdxacqjkqcx225rav7565xc/bafkreidqmqwy3yg4tl3phag6b33z4zqxmqu4b2m6eya4gutzr2weqdsdui" type="image/jpeg" length="0" />
-      <source url="https://arxiv.org">arxiv.org</source>
-    </item>
-    <item>
-      <title>Verifying Declared AI Workloads from GPU Supply Current</title>
-      <link>https://arxiv.org/abs/2611.29982</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.29982</guid>
-      <description>&lt;p&gt;&lt;img src="/static/browse/0.3.4/images/arxiv-logo-fb.png" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;arXiv:2611.29982 · cs.CR&lt;br&gt;&lt;br&gt;&lt;small&gt;reposts: 0 · likes: 2&lt;/small&gt;</description>
-      <pubDate>Mon, 30 Nov 2026 05:07:08 -0500</pubDate>
-      <media:content url="/static/browse/0.3.4/images/arxiv-logo-fb.png" medium="image" type="image/png" />
-      <enclosure url="/static/browse/0.3.4/images/arxiv-logo-fb.png" type="image/png" length="0" />
       <source url="https://arxiv.org">arxiv.org</source>
     </item>
   </channel>
