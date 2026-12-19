@@ -5,8 +5,48 @@
     <link>https://icymilaw.org/#aipapers</link>
     <description>Popular AI paper-like links shared recently on Bluesky.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 05:11:42 -0500</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 05:08:56 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/aipapers.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Sentence Filtering for Adaptive Retrieval-Augmented Generation in Multi-Hop Question Answering</title>
+      <link>https://arxiv.org/abs/2612.25581</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.25581</guid>
+      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreiekuv2ae7tti3ss6co5sptarwqf5o4t4bdeikwp2w2q4hxunwje5i" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;ArXiv link for Sentence Filtering for Adaptive Retrieval-Augmented Generation in Multi-Hop Question Answering&lt;br&gt;&lt;br&gt;&lt;small&gt;reposts: 3 · likes: 7&lt;/small&gt;</description>
+      <pubDate>Sat, 19 Dec 2026 05:08:56 -0500</pubDate>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreiekuv2ae7tti3ss6co5sptarwqf5o4t4bdeikwp2w2q4hxunwje5i" medium="image" type="image/jpeg" />
+      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreiekuv2ae7tti3ss6co5sptarwqf5o4t4bdeikwp2w2q4hxunwje5i" type="image/jpeg" length="0" />
+      <source url="https://arxiv.org">arxiv.org</source>
+    </item>
+    <item>
+      <title>"I Know Better Than You" : Evaluating Silent Instruction Overrides Across 15 Frontier and Open-Source Language Models in Enterprise Workflows</title>
+      <link>https://arxiv.org/abs/2612.03914</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.03914</guid>
+      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:haekwbhk7lxoqlbiiw6fcqqw/bafkreid5ef6vsscqwei75f6d6ixwxru7unutp2iqw6zabq2c7k3hykpboq" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;When a business user gives a language model a lawful, clear work order -- drafting negotiated payment terms, writing an HR policy, or updating an internal API -- the model should either write what was...&lt;br&gt;&lt;br&gt;&lt;small&gt;reposts: 2 · likes: 7&lt;/small&gt;</description>
+      <pubDate>Sat, 19 Dec 2026 05:08:56 -0500</pubDate>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:haekwbhk7lxoqlbiiw6fcqqw/bafkreid5ef6vsscqwei75f6d6ixwxru7unutp2iqw6zabq2c7k3hykpboq" medium="image" type="image/jpeg" />
+      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:haekwbhk7lxoqlbiiw6fcqqw/bafkreid5ef6vsscqwei75f6d6ixwxru7unutp2iqw6zabq2c7k3hykpboq" type="image/jpeg" length="0" />
+      <source url="https://arxiv.org">arxiv.org</source>
+    </item>
+    <item>
+      <title>Bienenelfe-Mini: A Small Open-Weight Mixture-of-Experts Model</title>
+      <link>https://arxiv.org/abs/2612.24263</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.24263</guid>
+      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreifbdkjfva5dvevuigmdszy37dqphbjvq33hbew6xo7ae5ff5cxsbe" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;ArXiv link for Bienenelfe-Mini: A Small Open-Weight Mixture-of-Experts Model&lt;br&gt;&lt;br&gt;&lt;small&gt;reposts: 1 · likes: 9&lt;/small&gt;</description>
+      <pubDate>Sat, 19 Dec 2026 05:08:56 -0500</pubDate>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreifbdkjfva5dvevuigmdszy37dqphbjvq33hbew6xo7ae5ff5cxsbe" medium="image" type="image/jpeg" />
+      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreifbdkjfva5dvevuigmdszy37dqphbjvq33hbew6xo7ae5ff5cxsbe" type="image/jpeg" length="0" />
+      <source url="https://arxiv.org">arxiv.org</source>
+    </item>
+    <item>
+      <title>Fast Weight External Memory</title>
+      <link>https://arxiv.org/abs/2612.27029</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.27029</guid>
+      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreifswrwah5r4i4ocqtcdgdgatje5gm25jmhw4hkbt6s2ky6mhmkcjq" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;ArXiv link for Fast Weight External Memory&lt;br&gt;&lt;br&gt;&lt;small&gt;reposts: 2 · likes: 6&lt;/small&gt;</description>
+      <pubDate>Sat, 19 Dec 2026 05:08:56 -0500</pubDate>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreifswrwah5r4i4ocqtcdgdgatje5gm25jmhw4hkbt6s2ky6mhmkcjq" medium="image" type="image/jpeg" />
+      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreifswrwah5r4i4ocqtcdgdgatje5gm25jmhw4hkbt6s2ky6mhmkcjq" type="image/jpeg" length="0" />
+      <source url="https://arxiv.org">arxiv.org</source>
+    </item>
     <item>
       <title>AI and the Extended Workday: Productivity, Contracting Efficiency, and Distribution of Rents</title>
       <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5119118</link>
@@ -458,44 +498,6 @@
       <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:v2w57pj5l6awjnpmsl7wvn35/bafkreidlezjnt4voyn3odfrjlgbg3sjrcbvlp27ahnhc67myh5fo7pajgm" medium="image" type="image/jpeg" />
       <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:v2w57pj5l6awjnpmsl7wvn35/bafkreidlezjnt4voyn3odfrjlgbg3sjrcbvlp27ahnhc67myh5fo7pajgm" type="image/jpeg" length="0" />
       <source url="https://doi.org">doi.org</source>
-    </item>
-    <item>
-      <title>KEEP: Dynamic Expert Sparsification for Mixture-of-Experts Models</title>
-      <link>https://arxiv.org/abs/2611.36547</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.36547</guid>
-      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreiemkrep5uuqnmyej5hpuks7xpp3pbir2ztxcai3nbcespntb5aa4a" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;ArXiv link for KEEP: Dynamic Expert Sparsification for Mixture-of-Experts Models&lt;br&gt;&lt;br&gt;&lt;small&gt;reposts: 1 · likes: 2&lt;/small&gt;</description>
-      <pubDate>Tue, 01 Dec 2026 05:08:15 -0500</pubDate>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreiemkrep5uuqnmyej5hpuks7xpp3pbir2ztxcai3nbcespntb5aa4a" medium="image" type="image/jpeg" />
-      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreiemkrep5uuqnmyej5hpuks7xpp3pbir2ztxcai3nbcespntb5aa4a" type="image/jpeg" length="0" />
-      <source url="https://arxiv.org">arxiv.org</source>
-    </item>
-    <item>
-      <title>Letting Models Manage Their Own Context: Where We Stand</title>
-      <link>https://arxiv.org/abs/2611.34147</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.34147</guid>
-      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zwzdlsvtvlxnpuacwhmqmd22/bafkreidqmqwy3yg4tl3phag6b33z4zqxmqu4b2m6eya4gutzr2weqdsdui" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;Agent harnesses today manage context on the model&amp;#x27;s behalf: when the window fills, the harness triggers a compaction that summarizes the history. We study the alternative, \emph{model-driven} context ...&lt;br&gt;&lt;br&gt;&lt;small&gt; 🔥🔥 · reposts: 1 · likes: 21&lt;/small&gt;</description>
-      <pubDate>Mon, 30 Nov 2026 05:07:08 -0500</pubDate>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zwzdlsvtvlxnpuacwhmqmd22/bafkreidqmqwy3yg4tl3phag6b33z4zqxmqu4b2m6eya4gutzr2weqdsdui" medium="image" type="image/jpeg" />
-      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zwzdlsvtvlxnpuacwhmqmd22/bafkreidqmqwy3yg4tl3phag6b33z4zqxmqu4b2m6eya4gutzr2weqdsdui" type="image/jpeg" length="0" />
-      <source url="https://arxiv.org">arxiv.org</source>
-    </item>
-    <item>
-      <title>Agentic AI and Autonomous Cybersecurity: A Survey of Architectures, Threats, Privacy-Preserving Learning, and Governance</title>
-      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7706038</link>
-      <guid isPermaLink="true">https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7706038</guid>
-      <description>&lt;br&gt;&lt;br&gt;&lt;small&gt;reposts: 1 · likes: 1&lt;/small&gt;</description>
-      <pubDate>Mon, 30 Nov 2026 05:07:08 -0500</pubDate>
-      <source url="https://papers.ssrn.com">papers.ssrn.com</source>
-    </item>
-    <item>
-      <title>Adversarially Attacking Symbolic Vocabulary Vulnerabilities In LLM Planners</title>
-      <link>https://arxiv.org/abs/2611.17910</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.17910</guid>
-      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:fzdxacqjkqcx225rav7565xc/bafkreidqmqwy3yg4tl3phag6b33z4zqxmqu4b2m6eya4gutzr2weqdsdui" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;As large language models (LLMs) are increasingly deployed as autonomous agents, their abilities in navigating automated planning tasks have become essential. However, despite their strengths, LLMs&amp;#x27; pl...&lt;br&gt;&lt;br&gt;&lt;small&gt;reposts: 0 · likes: 2&lt;/small&gt;</description>
-      <pubDate>Mon, 30 Nov 2026 05:07:08 -0500</pubDate>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:fzdxacqjkqcx225rav7565xc/bafkreidqmqwy3yg4tl3phag6b33z4zqxmqu4b2m6eya4gutzr2weqdsdui" medium="image" type="image/jpeg" />
-      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:fzdxacqjkqcx225rav7565xc/bafkreidqmqwy3yg4tl3phag6b33z4zqxmqu4b2m6eya4gutzr2weqdsdui" type="image/jpeg" length="0" />
-      <source url="https://arxiv.org">arxiv.org</source>
     </item>
   </channel>
 </rss>
