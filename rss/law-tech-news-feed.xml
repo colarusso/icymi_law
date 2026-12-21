@@ -5,8 +5,18 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 13:57:08 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 14:56:58 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Machines I Built in My Sleep</title>
+      <link>https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep</link>
+      <guid isPermaLink="true">https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep</guid>
+      <description>Led by Opus 5.6, things are changing fast&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.oneusefulthing.org/feed&lt;/small&gt;</description>
+      <pubDate>Mon, 21 Dec 2026 19:38:51 +0000</pubDate>
+      <media:content url="https://substackcdn.com/image/fetch/$s_!5I6v!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa19248e0-9a4b-4bd6-929f-27671e2596e8_2400x1350.jpeg" medium="image" type="image/jpeg" />
+      <enclosure url="https://substackcdn.com/image/fetch/$s_!5I6v!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa19248e0-9a4b-4bd6-929f-27671e2596e8_2400x1350.jpeg" type="image/jpeg" length="0" />
+      <source url="https://www.oneusefulthing.org">www.oneusefulthing.org</source>
+    </item>
     <item>
       <title>Victory! New York Governor Vetoes Threat to the Open Web</title>
       <link>https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web</link>
@@ -4354,14 +4364,6 @@
       <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/09/GettyImages-2296993009-1024x648.jpg" medium="image" type="image/jpeg" />
       <enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/09/GettyImages-2296993009-1024x648.jpg" type="image/jpeg" length="0" />
       <source url="https://arstechnica.com">arstechnica.com</source>
-    </item>
-    <item>
-      <title>United won’t let your AI agent book your flight</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1031623/united-unauthorized-ai-agents</link>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1031623/united-unauthorized-ai-agents</guid>
-      <description>United says it won&amp;#x27;t let personal AI assistants book tickets on the airline, citing both privacy and regulatory concerns. The company says it hasn&amp;#x27;t yet seen many people try to use AI agents to book their flights, The Wall Street Journal reports, in line with observations from other businesses like Doordash. But United is concerned [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.theverge.com/rss/index.xml&lt;/small&gt;</description>
-      <pubDate>Wed, 11 Nov 2026 21:54:21 +0000</pubDate>
-      <source url="https://www.theverge.com">www.theverge.com</source>
     </item>
   </channel>
 </rss>
