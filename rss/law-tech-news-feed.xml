@@ -5,8 +5,16 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 16:57:17 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 17:57:13 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The AI Fee Proposal Should Explain What The Client Gets To Keep</title>
+      <link>https://abovethelaw.com/2026/12/the-ai-fee-proposal-should-explain-what-the-client-gets-to-keep/</link>
+      <guid isPermaLink="true">https://abovethelaw.com/2026/12/the-ai-fee-proposal-should-explain-what-the-client-gets-to-keep/</guid>
+      <description>Someone has to specify what the client is buying and what remains usable afterward. The post The AI Fee Proposal Should Explain What The Client Gets To Keep appeared first on Above the Law.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://abovethelaw.com/feed/&lt;/small&gt;</description>
+      <pubDate>Mon, 21 Dec 2026 22:35:00 +0000</pubDate>
+      <source url="https://abovethelaw.com">abovethelaw.com</source>
+    </item>
     <item>
       <title>Machines I Built in My Sleep</title>
       <link>https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep</link>
@@ -4354,16 +4362,6 @@
       <media:content url="https://i.guim.co.uk/img/media/eb252798031db61ecc0c7999fd67d3e7c47bc726/464_0_4640_3712/master/4640.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=50f89db90c1c54ae8c66ffabbebd17ea" medium="image" type="image/jpeg" />
       <enclosure url="https://i.guim.co.uk/img/media/eb252798031db61ecc0c7999fd67d3e7c47bc726/464_0_4640_3712/master/4640.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=50f89db90c1c54ae8c66ffabbebd17ea" type="image/jpeg" length="0" />
       <source url="https://www.theguardian.com">www.theguardian.com</source>
-    </item>
-    <item>
-      <title>CEO Jensen Huang's job is suddenly on the line at Nvidia</title>
-      <link>https://arstechnica.com/gadgets/2026/11/ceo-jensen-huangs-job-is-suddenly-on-the-line-at-nvidia/</link>
-      <guid isPermaLink="true">https://arstechnica.com/gadgets/2026/11/ceo-jensen-huangs-job-is-suddenly-on-the-line-at-nvidia/</guid>
-      <description>The FBI is investigating as Nvidia’s board holds urgent talks over Huang’s future.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: http://feeds.arstechnica.com/arstechnica/index&lt;/small&gt;</description>
-      <pubDate>Wed, 11 Nov 2026 23:10:17 +0000</pubDate>
-      <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/09/GettyImages-2296993009-1024x648.jpg" medium="image" type="image/jpeg" />
-      <enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/09/GettyImages-2296993009-1024x648.jpg" type="image/jpeg" length="0" />
-      <source url="https://arstechnica.com">arstechnica.com</source>
     </item>
   </channel>
 </rss>
