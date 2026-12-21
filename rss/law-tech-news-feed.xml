@@ -5,8 +5,16 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 20 Dec 2026 20:56:12 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 08:57:37 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>How a Politically Connected Alaska Company Shaped a Law Boosting Telecom Subsidies by 65%</title>
+      <link>https://www.propublica.org/article/alaska-telecom-gci-lawmakers-schools</link>
+      <guid isPermaLink="true">https://www.propublica.org/article/alaska-telecom-gci-lawmakers-schools</guid>
+      <description>The post How a Politically Connected Alaska Company Shaped a Law Boosting Telecom Subsidies by 65% appeared first on ProPublica.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.propublica.org/feeds/propublica/main&lt;/small&gt;</description>
+      <pubDate>Mon, 21 Dec 2026 10:00:00 +0000</pubDate>
+      <source url="https://www.propublica.org">www.propublica.org</source>
+    </item>
     <item>
       <title>Justin Sun takes his World Liberty fight to state court</title>
       <link>https://www.citationneeded.news/justin-sun-world-liberty-state-court/</link>
@@ -4354,14 +4362,6 @@
       <description>Gaming, social media, and e-commerce platforms are facing a fresh wave of sweeping European Union rules that aim to make &amp;quot;your online experience fairer.&amp;quot; The newly proposed Digital Fairness Act (DFA) published by the EU Commission on Wednesday is designed to tackle practices that exploit consumers into spending more of their time and money online, [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.theverge.com/rss/index.xml&lt;/small&gt;</description>
       <pubDate>Wed, 11 Nov 2026 18:13:52 +0000</pubDate>
       <source url="https://www.theverge.com">www.theverge.com</source>
-    </item>
-    <item>
-      <title>Three People Arrested for AI-Enhanced Impersonation Fraud</title>
-      <link>https://www.schneier.com/blog/archives/2026/11/three-people-arrested-for-ai-enhanced-impersonation-fraud.html</link>
-      <guid isPermaLink="true">https://www.schneier.com/blog/archives/2026/11/three-people-arrested-for-ai-enhanced-impersonation-fraud.html</guid>
-      <description>It&amp;amp;#8217;s hard to believe how lucrative this crime can be: According to a press release from the United States attorney’s office for the southern district of New York, three men ­ Jacob Soall, Sharon Hazan, and Guy Sheetrit ­ were arrested for using AI to alter and impersonate the voices and images of executives and attorneys at various companies in order to convince employees to send over large payments. Soall and Hazan were arrested in Spain over the summer, while Sheetrit was arrested in the United Kingdom in September. The alleged fraud took place between 2024 and 2026...&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.schneier.com/feed/&lt;/small&gt;</description>
-      <pubDate>Wed, 11 Nov 2026 12:05:34 +0000</pubDate>
-      <source url="https://www.schneier.com">www.schneier.com</source>
     </item>
   </channel>
 </rss>
