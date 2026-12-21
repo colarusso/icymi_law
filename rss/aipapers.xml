@@ -5,8 +5,38 @@
     <link>https://icymilaw.org/#aipapers</link>
     <description>Popular AI paper-like links shared recently on Bluesky.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:08:20 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 05:08:08 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/aipapers.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Recurva: Explicit Recursive Self-Improvement via Nested Loops</title>
+      <link>https://arxiv.org/abs/2612.29132</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.29132</guid>
+      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:jl5s7l7e4b4ycdkwig3cas75/bafkreibmwume2q2jvfyf5jvz62lbuyuyxmwh2ewnlggfcjyro263dps63m" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;Recursive self-improvement (RSI) promises AI systems that strengthen not only their task performance, but also the mechanism that produces subsequent improvements. In practice, however, this recursive...&lt;br&gt;&lt;br&gt;&lt;small&gt;reposts: 0 · likes: 5&lt;/small&gt;</description>
+      <pubDate>Mon, 21 Dec 2026 05:08:08 -0500</pubDate>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:jl5s7l7e4b4ycdkwig3cas75/bafkreibmwume2q2jvfyf5jvz62lbuyuyxmwh2ewnlggfcjyro263dps63m" medium="image" type="image/jpeg" />
+      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:jl5s7l7e4b4ycdkwig3cas75/bafkreibmwume2q2jvfyf5jvz62lbuyuyxmwh2ewnlggfcjyro263dps63m" type="image/jpeg" length="0" />
+      <source url="https://arxiv.org">arxiv.org</source>
+    </item>
+    <item>
+      <title>AI and The Enclosure of the Scientific Commons</title>
+      <link>https://arxiv.org/abs/2610.27251</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2610.27251</guid>
+      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:md3nvg2sckpkcvzuf2lmt5fu/bafkreifa2wylk6yt7yvshmvvwedptaubw7glvquzoen5u5xnqmu7isayhm" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;The scientific literature can be viewed as an &amp;quot;information commons:&amp;quot; an intangible resource that &amp;quot;no one owns and is shared by everyone.&amp;quot; There are well-established economic and political frameworks f...&lt;br&gt;&lt;br&gt;&lt;small&gt;reposts: 0 · likes: 4&lt;/small&gt;</description>
+      <pubDate>Mon, 21 Dec 2026 05:08:08 -0500</pubDate>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:md3nvg2sckpkcvzuf2lmt5fu/bafkreifa2wylk6yt7yvshmvvwedptaubw7glvquzoen5u5xnqmu7isayhm" medium="image" type="image/jpeg" />
+      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:md3nvg2sckpkcvzuf2lmt5fu/bafkreifa2wylk6yt7yvshmvvwedptaubw7glvquzoen5u5xnqmu7isayhm" type="image/jpeg" length="0" />
+      <source url="https://arxiv.org">arxiv.org</source>
+    </item>
+    <item>
+      <title>The critical connectivity of Kuramoto networks is 0.6929077...</title>
+      <link>https://arxiv.org/abs/2612.25900</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.25900</guid>
+      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:c4xaehhi32ffwm6rhbf5yb7d/bafkreigc4ofbn4qhcdzeaiy7q2h4qsynlyzvuzqcxetqfipq4bamvd2n2i" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;Networks of identical Kuramoto oscillators synchronize when they are densely wired: once every oscillator is coupled to more than a critical fraction $μ_c$ of the others, synchrony is the only stable ...&lt;br&gt;&lt;br&gt;&lt;small&gt;reposts: 0 · likes: 4&lt;/small&gt;</description>
+      <pubDate>Mon, 21 Dec 2026 05:08:08 -0500</pubDate>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:c4xaehhi32ffwm6rhbf5yb7d/bafkreigc4ofbn4qhcdzeaiy7q2h4qsynlyzvuzqcxetqfipq4bamvd2n2i" medium="image" type="image/jpeg" />
+      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:c4xaehhi32ffwm6rhbf5yb7d/bafkreigc4ofbn4qhcdzeaiy7q2h4qsynlyzvuzqcxetqfipq4bamvd2n2i" type="image/jpeg" length="0" />
+      <source url="https://arxiv.org">arxiv.org</source>
+    </item>
     <item>
       <title>math/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026/paper.pdf at 82134501e62799757b9ca899d24403885c3dd1bf · openai/math</title>
       <link>https://github.com/openai/math/blob/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026/paper.pdf</link>
@@ -469,34 +499,6 @@
       <pubDate>Fri, 04 Dec 2026 05:08:56 -0500</pubDate>
       <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreianutakuf6gvdslrzjuvvqn3ay4f7x3anmizkgdzk7ybay54kzmdq" medium="image" type="image/jpeg" />
       <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreianutakuf6gvdslrzjuvvqn3ay4f7x3anmizkgdzk7ybay54kzmdq" type="image/jpeg" length="0" />
-      <source url="https://arxiv.org">arxiv.org</source>
-    </item>
-    <item>
-      <title>Multi-LLM Systems Exhibit Robust Semantic Collapse</title>
-      <link>https://arxiv.org/abs/2605.17193</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2605.17193</guid>
-      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:mvzxcopxl7477vdjw6fqutgh/bafkreidqmqwy3yg4tl3phag6b33z4zqxmqu4b2m6eya4gutzr2weqdsdui" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;Whether machines can originate novel content has been debated for nearly two centuries, from Lovelace&amp;#x27;s assertion that no engine can &amp;quot;originate anything&amp;quot; to Turing&amp;#x27;s question of whether a machine can ...&lt;br&gt;&lt;br&gt;&lt;small&gt; 🔥🔥🔥🔥🔥🔥 · reposts: 12 · likes: 25&lt;/small&gt;</description>
-      <pubDate>Thu, 03 Dec 2026 05:09:10 -0500</pubDate>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:mvzxcopxl7477vdjw6fqutgh/bafkreidqmqwy3yg4tl3phag6b33z4zqxmqu4b2m6eya4gutzr2weqdsdui" medium="image" type="image/jpeg" />
-      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:mvzxcopxl7477vdjw6fqutgh/bafkreidqmqwy3yg4tl3phag6b33z4zqxmqu4b2m6eya4gutzr2weqdsdui" type="image/jpeg" length="0" />
-      <source url="https://arxiv.org">arxiv.org</source>
-    </item>
-    <item>
-      <title>A Snapshot in Time: ARL Libraries, Artificial Intelligence, and E-Resource Licensing</title>
-      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7643461</link>
-      <guid isPermaLink="true">https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7643461</guid>
-      <description>This study examines how Association of Research Libraries (ARL) members are providing public-facing guidance on copyright, artificial intelligence (AI), and&lt;br&gt;&lt;br&gt;&lt;small&gt; 🔥 · reposts: 1 · likes: 8&lt;/small&gt;</description>
-      <pubDate>Thu, 03 Dec 2026 05:09:10 -0500</pubDate>
-      <source url="https://papers.ssrn.com">papers.ssrn.com</source>
-    </item>
-    <item>
-      <title>Exponential lower bounds on exact stabilizer rank of magic states</title>
-      <link>https://arxiv.org/abs/2612.02236</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.02236</guid>
-      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:tepknacn7qtpcddry35b3g2x/bafkreidqmqwy3yg4tl3phag6b33z4zqxmqu4b2m6eya4gutzr2weqdsdui" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;For the single-qubit magic state $|T\rangle = (|0\rangle + e^{iπ/4}|1\rangle)/\sqrt{2}$, we prove that the minimum number of stabilizer states in an exact linear decomposition of $|T\rangle^{\otimes n...&lt;br&gt;&lt;br&gt;&lt;small&gt;reposts: 0 · likes: 8&lt;/small&gt;</description>
-      <pubDate>Thu, 03 Dec 2026 05:09:10 -0500</pubDate>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:tepknacn7qtpcddry35b3g2x/bafkreidqmqwy3yg4tl3phag6b33z4zqxmqu4b2m6eya4gutzr2weqdsdui" medium="image" type="image/jpeg" />
-      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:tepknacn7qtpcddry35b3g2x/bafkreidqmqwy3yg4tl3phag6b33z4zqxmqu4b2m6eya4gutzr2weqdsdui" type="image/jpeg" length="0" />
       <source url="https://arxiv.org">arxiv.org</source>
     </item>
   </channel>
