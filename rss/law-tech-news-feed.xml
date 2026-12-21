@@ -5,8 +5,24 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 17:57:13 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 18:56:53 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Law Firm AI Procurement Strategy: No Easy Button</title>
+      <link>https://abovethelaw.com/2026/12/law-firm-ai-procurement-strategy-no-easy-button/</link>
+      <guid isPermaLink="true">https://abovethelaw.com/2026/12/law-firm-ai-procurement-strategy-no-easy-button/</guid>
+      <description>Know what the exit costs before you sign, not after. Don’t let any one tool become so embedded that switching means starting over. The post Law Firm AI Procurement Strategy: No Easy Button appeared first on Above the Law.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://abovethelaw.com/feed/&lt;/small&gt;</description>
+      <pubDate>Mon, 21 Dec 2026 23:15:00 +0000</pubDate>
+      <source url="https://abovethelaw.com">abovethelaw.com</source>
+    </item>
+    <item>
+      <title>Nvidia scandal propels Congress to crack down on chip exports</title>
+      <link>https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia</link>
+      <guid isPermaLink="true">https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia</guid>
+      <description>Congress has sent three chip export control bills to President Donald Trump&amp;#x27;s desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.theverge.com/rss/index.xml&lt;/small&gt;</description>
+      <pubDate>Mon, 21 Dec 2026 23:05:26 +0000</pubDate>
+      <source url="https://www.theverge.com">www.theverge.com</source>
+    </item>
     <item>
       <title>The AI Fee Proposal Should Explain What The Client Gets To Keep</title>
       <link>https://abovethelaw.com/2026/12/the-ai-fee-proposal-should-explain-what-the-client-gets-to-keep/</link>
@@ -4344,24 +4360,6 @@
       <description>Is the recent spate of grand gestures by some Big Law firms, sometimes involving 100s of millions of dollars or more, just &amp;amp;#8216;AI gaslighting&amp;amp;#8217;? And ...&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.artificiallawyer.com/feed/&lt;/small&gt;</description>
       <pubDate>Thu, 12 Nov 2026 08:46:39 +0000</pubDate>
       <source url="https://www.artificiallawyer.com">www.artificiallawyer.com</source>
-    </item>
-    <item>
-      <title>Keeping Legal AI Connected: Why Your Data and Case Should Work Together</title>
-      <link>https://www.artificiallawyer.com/2026/11/12/keeping-legal-ai-connected-why-your-data-and-case-should-work-together/</link>
-      <guid isPermaLink="true">https://www.artificiallawyer.com/2026/11/12/keeping-legal-ai-connected-why-your-data-and-case-should-work-together/</guid>
-      <description>By Marla Crawford, General Counsel, Cimplifi. There has never been a more exciting time to work in legal technology. There has also never been an ...&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.artificiallawyer.com/feed/&lt;/small&gt;</description>
-      <pubDate>Thu, 12 Nov 2026 07:47:31 +0000</pubDate>
-      <source url="https://www.artificiallawyer.com">www.artificiallawyer.com</source>
-    </item>
-    <item>
-      <title>Facial recognition errors put ethnic minorities at risk of wrongful arrest, police watchdog warns</title>
-      <link>https://www.theguardian.com/technology/2026/nov/12/facial-recognition-errors-put-ethnic-minorities-at-risk-of-wrongful-arrest-police-watchdog-warns</link>
-      <guid isPermaLink="true">https://www.theguardian.com/technology/2026/nov/12/facial-recognition-errors-put-ethnic-minorities-at-risk-of-wrongful-arrest-police-watchdog-warns</guid>
-      <description>Inspectors find some officers acted on potential matches from retrospective searches without making enough checksPolice officers risk arresting innocent people, especially from ethnic minorities, if they treat inaccurate facial recognition data as evidence, an official report has found.Although the technology can help fight crime, the report found it is beset by errors and biases, and operators do not always realise they must make further inquiries to verify the data. Continue reading...&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.theguardian.com/us/technology/rss&lt;/small&gt;</description>
-      <pubDate>Thu, 12 Nov 2026 00:01:03 +0000</pubDate>
-      <media:content url="https://i.guim.co.uk/img/media/eb252798031db61ecc0c7999fd67d3e7c47bc726/464_0_4640_3712/master/4640.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=50f89db90c1c54ae8c66ffabbebd17ea" medium="image" type="image/jpeg" />
-      <enclosure url="https://i.guim.co.uk/img/media/eb252798031db61ecc0c7999fd67d3e7c47bc726/464_0_4640_3712/master/4640.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=50f89db90c1c54ae8c66ffabbebd17ea" type="image/jpeg" length="0" />
-      <source url="https://www.theguardian.com">www.theguardian.com</source>
     </item>
   </channel>
 </rss>
