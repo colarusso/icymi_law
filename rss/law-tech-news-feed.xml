@@ -5,8 +5,18 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 10:57:16 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 11:56:59 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Accused ShinyHunters Hacker Allegedly Tried to Have a Google Researcher Killed</title>
+      <link>https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/</link>
+      <guid isPermaLink="true">https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/</guid>
+      <description>Dutch prosecutors filed court documents Monday alleging that a member of the cybercrime group paid someone to murder Austin Larsen, a prolific researcher who had been investigating the hackers.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.wired.com/feed/category/security/latest/rss&lt;/small&gt;</description>
+      <pubDate>Mon, 21 Dec 2026 16:23:31 +0000</pubDate>
+      <media:content url="https://media.wired.com/photos/6b2951c335de1bf6a27a2c11/master/pass/Security_Suspected%20ShinyHunters%20Hacker%20Accused%20of%20Hiring%20a%20Hitman%20to%20Kill%20a%20Top%20Security%20Researcher_v1.png.jpg" medium="image" type="image/jpeg" />
+      <enclosure url="https://media.wired.com/photos/6b2951c335de1bf6a27a2c11/master/pass/Security_Suspected%20ShinyHunters%20Hacker%20Accused%20of%20Hiring%20a%20Hitman%20to%20Kill%20a%20Top%20Security%20Researcher_v1.png.jpg" type="image/jpeg" length="0" />
+      <source url="https://www.wired.com">www.wired.com</source>
+    </item>
     <item>
       <title>US states secure $59M from AT&amp;T after dual breaches exposed millions of customers’ data</title>
       <link>https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/</link>
@@ -4352,16 +4362,6 @@
       <description>Nvidia CEO Jensen Huang has until the end of the day Wednesday to answer a call from House Republicans for a closed-door briefing on his affair with alleged Chinese spy.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://techcrunch.com/feed/&lt;/small&gt;</description>
       <pubDate>Wed, 11 Nov 2026 19:22:22 +0000</pubDate>
       <source url="https://techcrunch.com">techcrunch.com</source>
-    </item>
-    <item>
-      <title>🤕 Medicare's AI Experiment | EFFector 38.20</title>
-      <link>https://www.eff.org/deeplinks/2026/11/medicares-ai-experiment-effector-3820</link>
-      <guid isPermaLink="true">https://www.eff.org/deeplinks/2026/11/medicares-ai-experiment-effector-3820</guid>
-      <description>When we need medical care, we expect decisions about our treatment to be made by our doctors, not a tech company&amp;#x27;s algorithm. But in January, the federal government launched a program that uses AI to to evaluate Medicare beneficiaries&amp;#x27; requests for certain procedures. EFF sued for records on WISeR, seeking badly needed transparency about Medicare&amp;#x27;s AI experiment. In our latest EFFector newsletter, we&amp;#x27;re talking about what happens when the government outsources treatment approval to private AI companies—without sufficient transparency, testing, or legal limits. JOIN OUR NEWSLETTER For over 35 years, EFFector has been your guide to understanding the intersection of technology, civil liberties, and the law. This issue covers unconstitutional digital dragnets, a post office surveillance scheme, and what EFF uncovered about Medicare&amp;#x27;s AI experiment. Prefer to listen in? EFFector is now available on all major podcast platforms. This time we&amp;#x27;re talking to EFF&amp;#x27;s Lena Cohen about WISeR records documenting improper denials, operational chaos, and lengthy delays that have left patients waiting in pain. You can find the episode and subscribe on your podcast platform of choice: %3Ciframe%20height%3D%22200px%22%20width%3D%22100%25%22%20frameborder%3D%22no%22%20scrolling%3D%22no%22%20seamless%3D%22%22%20src%3D%22https%3A%2F%2Fplayer.simplecast.com%2Fdd676393-5a53-4517-b42b-6fef4f0f0052%3Fdark%3Dfalse%22%20allow%3D%22autoplay%22%3E%3C%2Fiframe%3E Privacy info. This embed will serve content from simplecast.com Want to protect your right to digital privacy? Sign up for EFF&amp;#x27;s EFFector newsletter for updates, ways to take action, and new merch drops. You can also fuel the fight for privacy and free speech online when you support EFF today!&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.eff.org/rss/updates.xml&lt;/small&gt;</description>
-      <pubDate>Wed, 11 Nov 2026 18:32:37 +0000</pubDate>
-      <media:content url="https://www.eff.org/files/banner_library/effector-green-web.png" medium="image" type="image/png" />
-      <enclosure url="https://www.eff.org/files/banner_library/effector-green-web.png" type="image/png" length="0" />
-      <source url="https://www.eff.org">www.eff.org</source>
     </item>
   </channel>
 </rss>
