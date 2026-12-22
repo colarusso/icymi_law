@@ -5,8 +5,16 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 13:56:56 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 14:57:11 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Can AI Skills Save Law Students From Biglaw’s AI Hiring Squeeze?</title>
+      <link>https://abovethelaw.com/2026/12/can-ai-skills-save-law-students-from-biglaws-ai-hiring-squeeze/</link>
+      <guid isPermaLink="true">https://abovethelaw.com/2026/12/can-ai-skills-save-law-students-from-biglaws-ai-hiring-squeeze/</guid>
+      <description>The very technology threatening traditional associate work could help graduates land coveted jobs. The post Can AI Skills Save Law Students From Biglaw’s AI Hiring Squeeze? appeared first on Above the Law.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://abovethelaw.com/feed/&lt;/small&gt;</description>
+      <pubDate>Tue, 22 Dec 2026 19:32:00 +0000</pubDate>
+      <source url="https://abovethelaw.com">abovethelaw.com</source>
+    </item>
     <item>
       <title>The NDAA Collapsed, And Took The Encryption-Damaging STOP CSAM Act With It</title>
       <link>https://www.techdirt.com/2026/12/22/the-ndaa-collapsed-and-took-the-encryption-damaging-stop-csam-act-with-it/</link>
@@ -4350,16 +4358,6 @@
       <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/Win-win-1152x648.jpeg" medium="image" type="image/jpeg" />
       <enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/Win-win-1152x648.jpeg" type="image/jpeg" length="0" />
       <source url="https://arstechnica.com">arstechnica.com</source>
-    </item>
-    <item>
-      <title>United Airlines Blocks A.I. Agents From Booking Flights</title>
-      <link>https://www.nytimes.com/2026/11/11/business/united-airlines-ai-agents-booking-flights.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/11/11/business/united-airlines-ai-agents-booking-flights.html</guid>
-      <description>The carrier said that to protect customers’ information and comply with regulations, it was barring the digital assistants from logging into accounts and managing reservations.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml&lt;/small&gt;</description>
-      <pubDate>Wed, 11 Nov 2026 23:15:31 +0000</pubDate>
-      <media:content url="https://static01.nyt.com/images/2026/11/11/multimedia/11xp-ai-united-mpzg/11xp-ai-united-mpzg-mediumSquareAt3X.jpg" medium="image" type="image/jpeg" />
-      <enclosure url="https://static01.nyt.com/images/2026/11/11/multimedia/11xp-ai-united-mpzg/11xp-ai-united-mpzg-mediumSquareAt3X.jpg" type="image/jpeg" length="0" />
-      <source url="https://www.nytimes.com">www.nytimes.com</source>
     </item>
   </channel>
 </rss>
