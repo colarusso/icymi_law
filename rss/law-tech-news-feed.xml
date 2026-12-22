@@ -5,8 +5,28 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 14:57:11 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 15:56:57 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>US unseals indictment unmasking two allegedly key ShinyHunters hackers</title>
+      <link>https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/</link>
+      <guid isPermaLink="true">https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/</guid>
+      <description>Accused ShinyHunters hackers face decades in prison if convicted.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: http://feeds.arstechnica.com/arstechnica/index&lt;/small&gt;</description>
+      <pubDate>Tue, 22 Dec 2026 19:55:05 +0000</pubDate>
+      <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1608428927-1152x648.jpg" medium="image" type="image/jpeg" />
+      <enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1608428927-1152x648.jpg" type="image/jpeg" length="0" />
+      <source url="https://arstechnica.com">arstechnica.com</source>
+    </item>
+    <item>
+      <title>U.S. Restrictions on A.I. Chips Draws Backlash From China, Europe and Japan</title>
+      <link>https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html</guid>
+      <description>Legislation awaiting President Trump’s approval would make it harder for countries to buy advanced American technology.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml&lt;/small&gt;</description>
+      <pubDate>Tue, 22 Dec 2026 15:54:21 +0000</pubDate>
+      <media:content url="https://static01.nyt.com/images/2026/12/22/multimedia/22biz-chip-response-qtzg/22biz-chip-response-qtzg-mediumSquareAt3X.jpg" medium="image" type="image/jpeg" />
+      <enclosure url="https://static01.nyt.com/images/2026/12/22/multimedia/22biz-chip-response-qtzg/22biz-chip-response-qtzg-mediumSquareAt3X.jpg" type="image/jpeg" length="0" />
+      <source url="https://www.nytimes.com">www.nytimes.com</source>
+    </item>
     <item>
       <title>Can AI Skills Save Law Students From Biglaw’s AI Hiring Squeeze?</title>
       <link>https://abovethelaw.com/2026/12/can-ai-skills-save-law-students-from-biglaws-ai-hiring-squeeze/</link>
@@ -4340,24 +4360,6 @@
       <description>Representatives from Nvidia told Illinois representative Bill Foster that the tracking requirements of his Chip Security Act meant to combat smuggling were technically possible, Foster told MIT Technology Review in an interview on Thursday, even while its industry group claimed they were “potentially infeasible.”&amp;amp;#160; Representative Foster, a Democrat who serves on the Committee on Science,&amp;amp;#8230;&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.technologyreview.com/feed/&lt;/small&gt;</description>
       <pubDate>Thu, 12 Nov 2026 20:16:24 +0000</pubDate>
       <source url="https://www.technologyreview.com">www.technologyreview.com</source>
-    </item>
-    <item>
-      <title>Biglaw’s Latest AI Incentive For Associates Comes With A $1 Million Prize Pot</title>
-      <link>https://abovethelaw.com/2026/11/biglaws-latest-ai-incentive-for-associates-comes-with-a-1-million-prize-pot/</link>
-      <guid isPermaLink="true">https://abovethelaw.com/2026/11/biglaws-latest-ai-incentive-for-associates-comes-with-a-1-million-prize-pot/</guid>
-      <description>Latham is inviting associates worldwide to pitch ideas for new tools and better ways to use AI. The post Biglaw’s Latest AI Incentive For Associates Comes With A $1 Million Prize Pot appeared first on Above the Law.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://abovethelaw.com/feed/&lt;/small&gt;</description>
-      <pubDate>Thu, 12 Nov 2026 20:12:00 +0000</pubDate>
-      <source url="https://abovethelaw.com">abovethelaw.com</source>
-    </item>
-    <item>
-      <title>Google faces calls for AI moratoriums in schools after Gemini pilot backlash</title>
-      <link>https://arstechnica.com/tech-policy/2026/11/families-fight-to-keep-googles-disturbing-ai-off-school-issued-chromebooks/</link>
-      <guid isPermaLink="true">https://arstechnica.com/tech-policy/2026/11/families-fight-to-keep-googles-disturbing-ai-off-school-issued-chromebooks/</guid>
-      <description>Families confront Google after teen’s lawsuit labels Gemini a “suicide coach.”&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: http://feeds.arstechnica.com/arstechnica/index&lt;/small&gt;</description>
-      <pubDate>Thu, 12 Nov 2026 18:57:45 +0000</pubDate>
-      <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/Win-win-1152x648.jpeg" medium="image" type="image/jpeg" />
-      <enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/Win-win-1152x648.jpeg" type="image/jpeg" length="0" />
-      <source url="https://arstechnica.com">arstechnica.com</source>
     </item>
   </channel>
 </rss>
