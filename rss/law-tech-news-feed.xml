@@ -5,8 +5,36 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 20:56:46 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 08:57:24 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed</title>
+      <link>https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/</guid>
+      <description>Meta’s Muse faces an antitrust challenge in India just days after its debut.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://techcrunch.com/feed/&lt;/small&gt;</description>
+      <pubDate>Tue, 22 Dec 2026 13:33:18 +0000</pubDate>
+      <source url="https://techcrunch.com">techcrunch.com</source>
+    </item>
+    <item>
+      <title>FTC sues Roblox and its CEO for 'empty promises' over child safety claims</title>
+      <link>https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="true">https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&amp;at_campaign=rss</guid>
+      <description>The US federal agency is accusing the gaming platform of prioritising revenue over child safety.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://feeds.bbci.co.uk/news/technology/rss.xml&lt;/small&gt;</description>
+      <pubDate>Tue, 22 Dec 2026 11:56:42 +0000</pubDate>
+      <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ceb1/live/a9362ce0-fdf9-11f1-9c21-952c94c219bc.jpg" medium="image" type="image/jpeg" />
+      <enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ceb1/live/a9362ce0-fdf9-11f1-9c21-952c94c219bc.jpg" type="image/jpeg" length="0" />
+      <source url="https://www.bbc.co.uk">www.bbc.co.uk</source>
+    </item>
+    <item>
+      <title>In This Challenge, We All Win</title>
+      <link>https://www.eff.org/deeplinks/2026/12/challenge-we-all-win</link>
+      <guid isPermaLink="true">https://www.eff.org/deeplinks/2026/12/challenge-we-all-win</guid>
+      <description>We are at an inflection point of extraordinary technological possibility and peril—exactly what EFF was purpose-built to tackle. All we need is you on our side. Donate TODAY Join THE MOVEMENT FOR PRIVACY &amp;amp;amp; FREE EXPRESSION Donate to EFF by December 31 and you’ll help unlock Year-End Challenge grants from EFF’s Board of Directors. As the number of members grows, EFF gets a series of challenge grants that grow larger after each milestone. Your participation brings us closer to the final goal of 4,000 year-end supporters and a potential grant of $20,000! Stand up and be counted when you join EFF. Supporters like you allow EFF to intervene with singular expertise and deliver major wins where they matter most for your privacy and free expression. This year alone, the EFF team: Filed lawsuits and backed communities across the country to turn concerns about Flock surveillance into organized political power Asked the Ninth Circuit to rule that reverse location warrants are unconstitutional. Secured a major privacy victory by holding the government to account for illegal data sharing with DOGE. Protected the right to speak, report, and record, whether you&amp;#x27;re a journalist writing truthfully about a surveillance tech CEO or a bystander filming immigration agents. EFF members refuse to stand idle while governments and companies try to dictate our future. And now, EFF is putting you in control of how you interact with AI with our new AI summary-blocking tool Just the Links, a Surveillance Self-Defense guide on protecting your privacy and security when using AI tools, pushing for laws against AI-based surveillance pricing, and much more. It’s all possible thanks to supporters like you. EFF’s Senior Translations Manager Carlos Wertheman shows off his Privacy Badger Crewneck with a friend in Peru. Have you seen the new member shirts and swag? Spark curiosity about privacy and free expression when you get yours. Not only do members keep EFF&amp;#x27;s lights on, they are some of the world’s best advocates for digital rights. Every person makes a difference in the online rights movement, and every person counts in EFF&amp;#x27;s Year-End Challenge. Donate ANY amount by December 31 to unlock our Boss-level grant of $20,000 at 4,000 supporters! Join EFF Unlock the Future of Digital Rights&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.eff.org/rss/updates.xml&lt;/small&gt;</description>
+      <pubDate>Tue, 22 Dec 2026 08:06:07 +0000</pubDate>
+      <media:content url="https://www.eff.org/files/banner_library/year-end-v1.gif" medium="image" type="image/gif" />
+      <enclosure url="https://www.eff.org/files/banner_library/year-end-v1.gif" type="image/gif" length="0" />
+      <source url="https://www.eff.org">www.eff.org</source>
+    </item>
     <item>
       <title>Law Firm AI Procurement Strategy: No Easy Button</title>
       <link>https://abovethelaw.com/2026/12/law-firm-ai-procurement-strategy-no-easy-button/</link>
@@ -4334,32 +4362,6 @@
       <media:content url="https://i.guim.co.uk/img/media/56480260b7bf656d9742122815f5137a16b1a1e8/329_0_1706_1365/master/1706.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=6401e5d5f746e4fc1b52f2c35cea0338" medium="image" type="image/jpeg" />
       <enclosure url="https://i.guim.co.uk/img/media/56480260b7bf656d9742122815f5137a16b1a1e8/329_0_1706_1365/master/1706.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=6401e5d5f746e4fc1b52f2c35cea0338" type="image/jpeg" length="0" />
       <source url="https://www.theguardian.com">www.theguardian.com</source>
-    </item>
-    <item>
-      <title>‘To them, we’re just NPCs’: the artists and activists challenging Trump’s video game propaganda</title>
-      <link>https://www.theguardian.com/games/2026/nov/12/trump-video-game-propaganda</link>
-      <guid isPermaLink="true">https://www.theguardian.com/games/2026/nov/12/trump-video-game-propaganda</guid>
-      <description>Order a Diet Coke or invade Iran – that’s the choice facing the US president in one of several satirical games, as designers turn the gamification of politics back on the White HouseIn early September, the Trump White House announced a surprising new addition to its official website. Named simply Arcade, it is a collection of browser games based on classic titles such as Flappy Bird, Snake, and Tetris, but re-tuned as flagrant works of political propaganda. Designed to court reactionary gamers, they push the administration’s policies on immigration and other hot-button issues, while dehumanising their targets. There have recently been some new additions: a Temple Run clone named Red Scare about crossing the “ration market” and escaping the Democratic Socialists of America, and another simple item-matching game about the threat of socialism. In the midst of increasing fuel, utility and grocery prices thanks to the Iran war, these were naked attempts to distract voters by appealing to their video game nostalgia.After an explosion of news coverage, Arcade caught the attention of the games industry. The Tetris Company warned on social media that it “took copyright infringement very seriously.” Days later, the game was removed from the White House site. However, aside from a March 2026 statement from the Pokémon Company condemning the White House for using its characters in Immigration and Customs Enforcement (ICE) propaganda, major video game companies have been relatively silent in the face of the administration’s widespread usage of their IP. Continue reading...&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.theguardian.com/us/technology/rss&lt;/small&gt;</description>
-      <pubDate>Thu, 12 Nov 2026 14:00:43 +0000</pubDate>
-      <media:content url="https://i.guim.co.uk/img/media/b09085c7a1adecb3cce5e7177390560ee5b0951f/481_329_1024_819/master/1024.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=b70cb5a1fb4d4215ea4bfc914078a7a6" medium="image" type="image/jpeg" />
-      <enclosure url="https://i.guim.co.uk/img/media/b09085c7a1adecb3cce5e7177390560ee5b0951f/481_329_1024_819/master/1024.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=b70cb5a1fb4d4215ea4bfc914078a7a6" type="image/jpeg" length="0" />
-      <source url="https://www.theguardian.com">www.theguardian.com</source>
-    </item>
-    <item>
-      <title>Morning Docket: 11.12.26</title>
-      <link>https://abovethelaw.com/2026/11/morning-docket-11-12-26/</link>
-      <guid isPermaLink="true">https://abovethelaw.com/2026/11/morning-docket-11-12-26/</guid>
-      <description>* With the passing of Judge Richard Posner, we&amp;#x27;ve lost one of the most influential legal scholars and jurists in American history. [NY Times] * Simpson Thacher will withhold its financial information too. [Financial Times] * Assessing the legal implications of Nvidia&amp;#x27;s mess. [Reuters] * Skadden picks up private equity, sports, and IP dealmakers from Weil. [Bloomberg Law News] * Rex Ryan for running over pedestrians&amp;#x27; feet. Honestly... brilliant SEO move for him. [TMZ] * States contemplate legal checks on ICE messing with schoolchildren. [NPR] * How a Democratic judiciary do to change the system in Texas. [KUT] The post Morning Docket: 11.12.26 appeared first on Above the Law.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://abovethelaw.com/feed/&lt;/small&gt;</description>
-      <pubDate>Thu, 12 Nov 2026 13:44:47 +0000</pubDate>
-      <source url="https://abovethelaw.com">abovethelaw.com</source>
-    </item>
-    <item>
-      <title>Is Big Law ‘AI Gaslighting’ Us?</title>
-      <link>https://www.artificiallawyer.com/2026/11/12/is-big-law-ai-gaslighting-us/</link>
-      <guid isPermaLink="true">https://www.artificiallawyer.com/2026/11/12/is-big-law-ai-gaslighting-us/</guid>
-      <description>Is the recent spate of grand gestures by some Big Law firms, sometimes involving 100s of millions of dollars or more, just &amp;amp;#8216;AI gaslighting&amp;amp;#8217;? And ...&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.artificiallawyer.com/feed/&lt;/small&gt;</description>
-      <pubDate>Thu, 12 Nov 2026 08:46:39 +0000</pubDate>
-      <source url="https://www.artificiallawyer.com">www.artificiallawyer.com</source>
     </item>
   </channel>
 </rss>
