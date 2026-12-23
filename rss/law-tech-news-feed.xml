@@ -5,8 +5,16 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 11:56:57 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 12:57:00 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Meta’s Legal Exposure for Spammy Ads Isn’t Going Away Quickly</title>
+      <link>https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm</link>
+      <guid isPermaLink="true">https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm</guid>
+      <description>Meta recently has had a string of tough rulings in lawsuits over &amp;amp;#8220;scammy ads,&amp;amp;#8221; including the Forrest and Calise cases. A damaging 2025 Reuters report has inspired further litigation. This blog post covers two rulings from the past week where... The post Meta&amp;amp;#8217;s Legal Exposure for Spammy Ads Isn&amp;amp;#8217;t Going Away Quickly appeared first on Technology &amp;amp;amp; Marketing Law Blog.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://blog.ericgoldman.org/feed&lt;/small&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 16:31:21 +0000</pubDate>
+      <source url="https://blog.ericgoldman.org">blog.ericgoldman.org</source>
+    </item>
     <item>
       <title>🐱 No AI Overview, Just the Links, Please | EFFector 38.23</title>
       <link>https://www.eff.org/deeplinks/2026/12/no-ai-overview-just-links-please-effector-3823</link>
@@ -4356,16 +4364,6 @@
       <description>* Former Cravath staffer accused of insider trading. [Law360] * Senate wants to know why the administration learned that the CEO of the company holding up the entire stock market was having an affair with a Chinese spy and didn&amp;#x27;t do anything. [Reuters] * Judge ordered all four prosecutors, including U.S. Attorney Andrew Boutros, to testify Monday despite DOJ&amp;#x27;s request for clarification of her authority. Criminal contempt is on the table. [Daily Herald] * White &amp;amp;#38; Case partner warns that AI has turned student resumes into slop. [Roll on Friday] * Morgan &amp;amp;#38; Morgan suit alleges the plaintiff-side giant allowed tech companies to &amp;quot;intercept perspective client communications.&amp;quot; [Court Listener] * Trump administration nominates Ohio&amp;#x27;s solicitor general for a Texas judgeship, but it makes sense since his in-laws are from Dallas, argue conservatives. [Volokh Conspiracy] * Elvis estate sues AI music generator. [ABA Journal] The post Morning Docket: 11.13.26 appeared first on Above the Law.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://abovethelaw.com/feed/&lt;/small&gt;</description>
       <pubDate>Fri, 13 Nov 2026 13:54:35 +0000</pubDate>
       <source url="https://abovethelaw.com">abovethelaw.com</source>
-    </item>
-    <item>
-      <title>US university students tell surveillance cameras to Flock off</title>
-      <link>https://www.theguardian.com/technology/ng-interactive/2026/nov/13/universities-drop-flock-camera-contracts</link>
-      <guid isPermaLink="true">https://www.theguardian.com/technology/ng-interactive/2026/nov/13/universities-drop-flock-camera-contracts</guid>
-      <description>The privacy issues over the company’s surveillance cameras have caused protests in schools all over the countryAngela Nguyen, a senior at Stanford University, has been on a mission to make sure her school doesn’t use automated license plate readers, like those made by Flock Safety, for mass surveillance. The 21-year-old computer science major helped collect hundreds of signatures earlier this year from students, faculty, alumni and residents to demand that Stanford drop its current Flock contract and codify safeguards for similar tech tools the school may use in the future. The fear, Nguyen says, is that these cameras, which show where a vehicle was at a certain point in time, can be exploited to victimize vulnerable people.Stanford cut ties with Flock this summer, and it’s not alone. The privacy reckoning over the company’s surveillance cameras is gaining momentum at schools nationwide. Since April, at least ten university campuses across seven states, have scrapped contracts with Flock. That includes Cornell University, Penn State University, Elgin Community College, Emory University, Binghamton University, Kent State University and the University of Wisconsin’s Madison, Milwaukee and Oshkosh branches. Last week, the University of Buffalo announced an indefinite pause on its plans for a 60-day pilot program. Continue reading...&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.theguardian.com/us/technology/rss&lt;/small&gt;</description>
-      <pubDate>Fri, 13 Nov 2026 12:00:18 +0000</pubDate>
-      <media:content url="https://i.guim.co.uk/img/media/07a6c4559866de14de7f2016c808aef3574e0c2c/23_622_4031_3223/master/4031.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=3108c631271e4819ec15046c6ff21f15" medium="image" type="image/jpeg" />
-      <enclosure url="https://i.guim.co.uk/img/media/07a6c4559866de14de7f2016c808aef3574e0c2c/23_622_4031_3223/master/4031.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=3108c631271e4819ec15046c6ff21f15" type="image/jpeg" length="0" />
-      <source url="https://www.theguardian.com">www.theguardian.com</source>
     </item>
   </channel>
 </rss>
