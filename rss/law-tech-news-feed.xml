@@ -5,8 +5,36 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 12:57:00 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 13:57:00 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Law Firm Leverage: We Hardly Know You</title>
+      <link>https://abovethelaw.com/2026/12/law-firm-leverage-we-hardly-know-you/</link>
+      <guid isPermaLink="true">https://abovethelaw.com/2026/12/law-firm-leverage-we-hardly-know-you/</guid>
+      <description>With the advent and increasing sophistication of AI, that model is challenged. The post Law Firm Leverage: We Hardly Know You appeared first on Above the Law.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://abovethelaw.com/feed/&lt;/small&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 18:44:54 +0000</pubDate>
+      <source url="https://abovethelaw.com">abovethelaw.com</source>
+    </item>
+    <item>
+      <title>"Avoid Americanisms": Drowning in AI complaints, UK judge suggests better prompts</title>
+      <link>https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/</link>
+      <guid isPermaLink="true">https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/</guid>
+      <description>Without good prompts, AI writes too many words too quickly.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: http://feeds.arstechnica.com/arstechnica/index&lt;/small&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 18:30:32 +0000</pubDate>
+      <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2307262680-1152x648-1798048705.jpg" medium="image" type="image/jpeg" />
+      <enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2307262680-1152x648-1798048705.jpg" type="image/jpeg" length="0" />
+      <source url="https://arstechnica.com">arstechnica.com</source>
+    </item>
+    <item>
+      <title>Meeting the Moment: A Secure Internet Is a Free Internet</title>
+      <link>https://www.eff.org/deeplinks/2026/12/meeting-moment-secure-internet-free-internet</link>
+      <guid isPermaLink="true">https://www.eff.org/deeplinks/2026/12/meeting-moment-secure-internet-free-internet</guid>
+      <description>Even if you’ve only been half-paying attention, you know this has been a landmark year in computer security. We’ve seen days-long outages, the discovery of more critical security bugs than anyone knows what to do with, another round of compromised Android devices available for purchase at major retailers like Amazon, and zero-click spyware delivered through behavioral ads. These issues are only going to get more prevalent in the coming year, but EFF is here to explain what is going on, build tools to help you protect yourself, and cut through the hyperbole to deliver sensible advice. Computer security is the linchpin of so much of how we interact with the internet. It protects our personal privacy, allows us to shop online without fear of identity theft, safeguards our ability to speak anonymously, speak privately, speak without censorship, and so much more. If these issues are important to you, join the fight and donate today. EFF is building a world where strong security is the default for everyone. Much of our security work functions quietly, in the background, like a software update that doesn’t require a restart. For example, Certbot, our tool to help website owners simplify and automate HTTPS certificate set-up and renewal on over 50 million domains, had its ten-year anniversary. When government and industry warned of issues of foundational cryptographic ciphers and called for an immediate upgrade to post-quantum cryptography late this year, the team jumped into action to explain what that means to real people and service providers, and ship the necessary changes for Certbot as well. We will continue this work into the new year to ensure Certbot remains rock-solid as the web transitions to post-quantum encryption. Computer security is the linchpin of so much of how we interact with the internet. Certbot isn’t the only free security and privacy tool EFF makes available. Privacy Badger, our tracker blocker web extension, which has over 4 million users, finally launched on the Safari web browser this fall. And Surveillance Self-Defense, our multilingual repository of personal security guidance, launched three new guides (Privacy Considerations with AI Tools, Online Privacy for Parents and Youth, and Creating and Managing Signal Groups) and nine updates to existing guides. When it comes to research and investigations, we released a blog series on doxxing safety and a deep dive into the effectiveness of hidden camera finding apps (spoiler: they’re not super effective). We’ve continued our efforts in our long-running Coders’ Rights Project, assisting dozens of security researchers as they navigate the legal challenges of disclosure, and providing legal defense when needed. We also filed amicus briefs in court cases, especially those related to the overreach of the Computer Fraud and Abuse Act (CFAA). For example, this year we weighed in in a case this year in an anti-scraping lawsuit filed by Amazon against Perplexity AI. As we explained in our brief, “the CFAA requires unauthorized ‘access,’ and tools like Perplexity’s Comet browser do not access Amazon’s servers—users do.” The court agreed, noting that EFF’s explanation “articulates the nature of the system most clearly.” We can look back at the last few months to get a view into the year ahead. As we learned in October, software vulnerabilities are being discovered at a shockingly fast clip, and one of the best things we can do is fund open source to help strengthen the backbone of the internet. As we learned with PHP, the often unsung projects of the internet are the ones that need the most support in the future. The accelerated rollout of artificial intelligence (AI) tools has made it all the more critical to invest in people and systems to keep our software, networks, governments, and interconnected world stable. Speaking of AI, this past year we’ve been laser-focused on two elements of AI and security that will continue to be major conversations for 2027: regulatory policy and how AI tools interact with secure communication apps. In coming years, there are going to be many conversations around AI regulation, and given the past year’s worth of data breaches and hacks, cybersecurity will be a big part of that conversation. We created a framework as a starting point for what this sort of policy should look like, providing both a means to better protect the public and a means to hold companies accountable. We also testified in Congress this year, pushing against the proliferation of AI-powered mass surveillance tools. We have also seen an increased threat of AI tools and agents accessing secure messaging apps. In January, we launched our Encrypt It Already campaign pushing companies to implement strong digital safeguards. We’ve seen wins giving users stronger controls over what an AI tool can access, and we&amp;#x27;ve seen app developers themselves fight back. This will continue to be a hot topic in the coming year, and the companies that make operating systems and AI agents need to seriously consider strengthening the options and documentation available to both users and developers. It’s not just AI and encryption, of course. States and countries continue to try to ban various encryption tools or create backdoors. We’ve fought against bills trying to ban VPNs in Utah and won. We have a lot of work in front of us. Effective security gives you the freedom and confidence to exercise all of your other rights, and EFF is committed to realizing that promise for everyone. We can’t do it without your help.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.eff.org/rss/updates.xml&lt;/small&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 17:50:27 +0000</pubDate>
+      <media:content url="https://www.eff.org/files/banner_library/2027-year-review-banners-meetingthemoment1_security.jpg" medium="image" type="image/jpeg" />
+      <enclosure url="https://www.eff.org/files/banner_library/2027-year-review-banners-meetingthemoment1_security.jpg" type="image/jpeg" length="0" />
+      <source url="https://www.eff.org">www.eff.org</source>
+    </item>
     <item>
       <title>Meta’s Legal Exposure for Spammy Ads Isn’t Going Away Quickly</title>
       <link>https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm</link>
@@ -4338,32 +4366,6 @@
       <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2191081646-1024x648.jpg" medium="image" type="image/jpeg" />
       <enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2191081646-1024x648.jpg" type="image/jpeg" length="0" />
       <source url="https://arstechnica.com">arstechnica.com</source>
-    </item>
-    <item>
-      <title>How crypto and AI lost the midterms, and why they say they didn’t</title>
-      <link>https://www.citationneeded.news/crypto-ai-lost-the-midterms/</link>
-      <guid isPermaLink="true">https://www.citationneeded.news/crypto-ai-lost-the-midterms/</guid>
-      <description>Crypto and AI super PACs went undefeated in races they were always going to win. In competitive ones, most of their money backed losers.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.citationneeded.news/rss/&lt;/small&gt;</description>
-      <pubDate>Fri, 13 Nov 2026 14:51:39 +0000</pubDate>
-      <media:content url="https://www.citationneeded.news/content/images/2026/11/election-issue.jpg" medium="image" type="image/jpeg" />
-      <enclosure url="https://www.citationneeded.news/content/images/2026/11/election-issue.jpg" type="image/jpeg" length="0" />
-      <source url="https://www.citationneeded.news">www.citationneeded.news</source>
-    </item>
-    <item>
-      <title>Meta discussed attacking Jonathan Haidt — now even his haters are annoyed</title>
-      <link>https://www.theverge.com/policy/1032645/jonathan-haidt-critics-response-meta</link>
-      <guid isPermaLink="true">https://www.theverge.com/policy/1032645/jonathan-haidt-critics-response-meta</guid>
-      <description>Three years ago, Meta apparently considered a plan to turn public opinion against one of its most influential opponents, Jonathan Haidt. But since the proposal was revealed in court filings last month, it&amp;#x27;s backfired. In fact, if there&amp;#x27;s one thing Anxious Generation author Haidt and his critics can agree on, it&amp;#x27;s being mad at Meta. [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.theverge.com/rss/index.xml&lt;/small&gt;</description>
-      <pubDate>Fri, 13 Nov 2026 14:30:00 +0000</pubDate>
-      <source url="https://www.theverge.com">www.theverge.com</source>
-    </item>
-    <item>
-      <title>Morning Docket: 11.13.26</title>
-      <link>https://abovethelaw.com/2026/11/morning-docket-11-13-26/</link>
-      <guid isPermaLink="true">https://abovethelaw.com/2026/11/morning-docket-11-13-26/</guid>
-      <description>* Former Cravath staffer accused of insider trading. [Law360] * Senate wants to know why the administration learned that the CEO of the company holding up the entire stock market was having an affair with a Chinese spy and didn&amp;#x27;t do anything. [Reuters] * Judge ordered all four prosecutors, including U.S. Attorney Andrew Boutros, to testify Monday despite DOJ&amp;#x27;s request for clarification of her authority. Criminal contempt is on the table. [Daily Herald] * White &amp;amp;#38; Case partner warns that AI has turned student resumes into slop. [Roll on Friday] * Morgan &amp;amp;#38; Morgan suit alleges the plaintiff-side giant allowed tech companies to &amp;quot;intercept perspective client communications.&amp;quot; [Court Listener] * Trump administration nominates Ohio&amp;#x27;s solicitor general for a Texas judgeship, but it makes sense since his in-laws are from Dallas, argue conservatives. [Volokh Conspiracy] * Elvis estate sues AI music generator. [ABA Journal] The post Morning Docket: 11.13.26 appeared first on Above the Law.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://abovethelaw.com/feed/&lt;/small&gt;</description>
-      <pubDate>Fri, 13 Nov 2026 13:54:35 +0000</pubDate>
-      <source url="https://abovethelaw.com">abovethelaw.com</source>
     </item>
   </channel>
 </rss>
