@@ -5,8 +5,28 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 10:57:57 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 11:56:57 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>🐱 No AI Overview, Just the Links, Please | EFFector 38.23</title>
+      <link>https://www.eff.org/deeplinks/2026/12/no-ai-overview-just-links-please-effector-3823</link>
+      <guid isPermaLink="true">https://www.eff.org/deeplinks/2026/12/no-ai-overview-just-links-please-effector-3823</guid>
+      <description>Do you ever feel like you&amp;#x27;re no longer in control of your search bar? These days, when you submit a web search using Google or Bing, you&amp;#x27;re first shown an AI summary, whether you want one or not. It would be great if these services included a setting to opt out of these overviews. Because they haven&amp;#x27;t, we built a tool to do it ourselves: Just the Links. Learn all about it, and the latest happenings in the realm of privacy and free speech in our latest EFFector newsletter. JOIN OUR NEWSLETTER For over 35 years, EFFector has been your guide to understanding the intersection of technology, civil liberties, and the law. This issue covers Flock searches cops ran just &amp;quot;just because,&amp;quot; the false promise of hidden camera &amp;quot;detection&amp;quot; apps, and a new tool to take more control of online searches. Prefer to listen in? EFFector is available on all major podcast platforms. This time, EFF&amp;#x27;s Lena Cohen gives us all the info on Just the Links, our latest free and open-source tool. We&amp;#x27;re also chatting with EFF&amp;#x27;s Dave Maass, Director of Investigations, about what we found when we looked at how cops search the Flock ALPR database. You can find the episode and subscribe on your podcast platform of choice: %3Ciframe%20height%3D%22200px%22%20width%3D%22100%25%22%20frameborder%3D%22no%22%20scrolling%3D%22no%22%20seamless%3D%22%22%20src%3D%22https%3A%2F%2Fplayer.simplecast.com%2F78e9805a-3b26-4118-9c1f-098e76bb6cd7%3Fdark%3Dfalse%22%20allow%3D%22autoplay%22%3E%3C%2Fiframe%3E Privacy info. This embed will serve content from simplecast.com Want to support our free and open-source tools? Support EFF today to fuel the fight for privacy and free speech online. And for updates, ways to take action, and new merch drops, sign up for the EFFector newsletter.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.eff.org/rss/updates.xml&lt;/small&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 16:12:15 +0000</pubDate>
+      <media:content url="https://www.eff.org/files/banner_library/effector-green-web.png" medium="image" type="image/png" />
+      <enclosure url="https://www.eff.org/files/banner_library/effector-green-web.png" type="image/png" length="0" />
+      <source url="https://www.eff.org">www.eff.org</source>
+    </item>
+    <item>
+      <title>US AI regulations, from principles to (a lack of) actions</title>
+      <link>https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/</link>
+      <guid isPermaLink="true">https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/</guid>
+      <description>Dr. Alondra Nelson talks about how the US might handle AI regulation.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: http://feeds.arstechnica.com/arstechnica/index&lt;/small&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 16:01:07 +0000</pubDate>
+      <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg" medium="image" type="image/jpeg" />
+      <enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg" type="image/jpeg" length="0" />
+      <source url="https://arstechnica.com">arstechnica.com</source>
+    </item>
     <item>
       <title>Machines versus humans in forecasting the Supreme Court</title>
       <link>https://www.scotusblog.com/2026/12/machines-versus-humans-in-forecasting-the-supreme-court/</link>
@@ -4346,24 +4366,6 @@
       <media:content url="https://i.guim.co.uk/img/media/07a6c4559866de14de7f2016c808aef3574e0c2c/23_622_4031_3223/master/4031.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=3108c631271e4819ec15046c6ff21f15" medium="image" type="image/jpeg" />
       <enclosure url="https://i.guim.co.uk/img/media/07a6c4559866de14de7f2016c808aef3574e0c2c/23_622_4031_3223/master/4031.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=3108c631271e4819ec15046c6ff21f15" type="image/jpeg" length="0" />
       <source url="https://www.theguardian.com">www.theguardian.com</source>
-    </item>
-    <item>
-      <title>Legal Innovators NY Starts Tuesday +</title>
-      <link>https://www.artificiallawyer.com/2026/11/13/legal-innovators-ny-starts-tuesday/</link>
-      <guid isPermaLink="true">https://www.artificiallawyer.com/2026/11/13/legal-innovators-ny-starts-tuesday/</guid>
-      <description>We begin this week’s Wrap with a quick reminder that Legal Innovators New York starts on Tuesday, Nov 17 and continues with inhouse day on ...&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.artificiallawyer.com/feed/&lt;/small&gt;</description>
-      <pubDate>Fri, 13 Nov 2026 10:31:33 +0000</pubDate>
-      <source url="https://www.artificiallawyer.com">www.artificiallawyer.com</source>
-    </item>
-    <item>
-      <title>Scandal-hit Nvidia CEO Jensen Huang quits, plunging AI chipmaking giant into turmoil</title>
-      <link>https://www.bbc.co.uk/news/articles/cmq5vd1wdgz6o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="true">https://www.bbc.co.uk/news/articles/cmq5vd1wdgz6o?at_medium=RSS&amp;at_campaign=rss</guid>
-      <description>US lawmakers now want to question Huang over whether one of his alleged relationships was with a Chinese spy.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://feeds.bbci.co.uk/news/technology/rss.xml&lt;/small&gt;</description>
-      <pubDate>Thu, 12 Nov 2026 23:34:05 +0000</pubDate>
-      <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f66c/live/4f0358a0-def1-11f1-bb80-c5cef03337ce.jpg" medium="image" type="image/jpeg" />
-      <enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f66c/live/4f0358a0-def1-11f1-bb80-c5cef03337ce.jpg" type="image/jpeg" length="0" />
-      <source url="https://www.bbc.co.uk">www.bbc.co.uk</source>
     </item>
   </channel>
 </rss>
