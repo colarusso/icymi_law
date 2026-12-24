@@ -5,8 +5,16 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 15:55:45 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 16:55:53 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The One About Prompt Portability When Lawyers Depart A Firm</title>
+      <link>https://www.myshingle.com/2026/12/the-one-about-prompt-portability-when-lawyers-depart-a-firm/</link>
+      <guid isPermaLink="true">https://www.myshingle.com/2026/12/the-one-about-prompt-portability-when-lawyers-depart-a-firm/</guid>
+      <description>Lawyers should take appropriate measures to preserve their rights to use AI-related resources and methodologies following departure. The post The One About Prompt Portability When Lawyers Depart A Firm appeared first on Above the Law.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://abovethelaw.com/feed/&lt;/small&gt;</description>
+      <pubDate>Thu, 24 Dec 2026 21:04:00 +0000</pubDate>
+      <source url="https://www.myshingle.com">www.myshingle.com</source>
+    </item>
     <item>
       <title>Law Firms And AI Hallucinations: We’re Insured, Right?</title>
       <link>https://abovethelaw.com/2026/12/law-firms-and-ai-hallucinations-were-insured-right/</link>
@@ -4352,14 +4360,6 @@
       <media:content url="https://i.guim.co.uk/img/media/290c54f9326fd6704518afe33633827e4920b4e8/255_0_1269_1015/master/1269.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=f5ee8eea520d92549e7558481c7ad85a" medium="image" type="image/jpeg" />
       <enclosure url="https://i.guim.co.uk/img/media/290c54f9326fd6704518afe33633827e4920b4e8/255_0_1269_1015/master/1269.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=f5ee8eea520d92549e7558481c7ad85a" type="image/jpeg" length="0" />
       <source url="https://www.theguardian.com">www.theguardian.com</source>
-    </item>
-    <item>
-      <title>Congress wants to tighten export rules on AI chips after Nvidia spy scandal</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1033984/congress-export-rules-ai-chips-china</link>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1033984/congress-export-rules-ai-chips-china</guid>
-      <description>Unsurprisingly, following the scandal involving now-former Nvidia CEO Jensen Huang and a suspected Chinese spy, Congress is looking to further restrict exports of AI chips. Both Democrats and Republicans have voiced support for various measures and bills that would tighten rules and have demanded that Huang and other Nvidia leaders testify before Congress. Senate Minority [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.theverge.com/rss/index.xml&lt;/small&gt;</description>
-      <pubDate>Sun, 15 Nov 2026 19:15:43 +0000</pubDate>
-      <source url="https://www.theverge.com">www.theverge.com</source>
     </item>
   </channel>
 </rss>
