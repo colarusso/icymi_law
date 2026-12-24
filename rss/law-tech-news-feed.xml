@@ -5,8 +5,16 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 14:55:46 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 15:55:45 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Law Firms And AI Hallucinations: We’re Insured, Right?</title>
+      <link>https://abovethelaw.com/2026/12/law-firms-and-ai-hallucinations-were-insured-right/</link>
+      <guid isPermaLink="true">https://abovethelaw.com/2026/12/law-firms-and-ai-hallucinations-were-insured-right/</guid>
+      <description>If the application representations turn out to be incorrect, the carriers could then deny coverage once a claim is made. The post Law Firms And AI Hallucinations: We’re Insured, Right? appeared first on Above the Law.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://abovethelaw.com/feed/&lt;/small&gt;</description>
+      <pubDate>Thu, 24 Dec 2026 20:18:00 +0000</pubDate>
+      <source url="https://abovethelaw.com">abovethelaw.com</source>
+    </item>
     <item>
       <title>Meeting the Moment: Standing Up to Online Intimidation</title>
       <link>https://www.eff.org/deeplinks/2026/12/meeting-moment-standing-online-intimidation</link>
@@ -4352,16 +4360,6 @@
       <description>Unsurprisingly, following the scandal involving now-former Nvidia CEO Jensen Huang and a suspected Chinese spy, Congress is looking to further restrict exports of AI chips. Both Democrats and Republicans have voiced support for various measures and bills that would tighten rules and have demanded that Huang and other Nvidia leaders testify before Congress. Senate Minority [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.theverge.com/rss/index.xml&lt;/small&gt;</description>
       <pubDate>Sun, 15 Nov 2026 19:15:43 +0000</pubDate>
       <source url="https://www.theverge.com">www.theverge.com</source>
-    </item>
-    <item>
-      <title>South Korea's top scorer in tax accountancy exam admits cheating</title>
-      <link>https://www.bbc.co.uk/news/articles/ckvg2ezvpe08o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="true">https://www.bbc.co.uk/news/articles/ckvg2ezvpe08o?at_medium=RSS&amp;at_campaign=rss</guid>
-      <description>Han Won-seok, 34, confessed to using a hidden camera and AI to get a near-perfect mark on the significant test.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://feeds.bbci.co.uk/news/technology/rss.xml&lt;/small&gt;</description>
-      <pubDate>Sun, 15 Nov 2026 13:37:45 +0000</pubDate>
-      <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/32ab/live/d67148b0-e0ef-11f1-97b9-9110abfffc70.png" medium="image" type="image/png" />
-      <enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/32ab/live/d67148b0-e0ef-11f1-97b9-9110abfffc70.png" type="image/png" length="0" />
-      <source url="https://www.bbc.co.uk">www.bbc.co.uk</source>
     </item>
   </channel>
 </rss>
