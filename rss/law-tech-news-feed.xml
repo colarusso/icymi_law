@@ -5,8 +5,16 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 09:55:48 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 10:55:55 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>SpaceX Admits To Slowing Ukrainian Starshield Speeds, Citing Contract Violations</title>
+      <link>https://breakingdefense.com/2026/12/spacex-admits-to-slowing-ukrainian-starshield-speeds-citing-contract-violations/</link>
+      <guid isPermaLink="true">https://breakingdefense.com/2026/12/spacex-admits-to-slowing-ukrainian-starshield-speeds-citing-contract-violations/</guid>
+      <description>For the first time, SpaceX addressed issues surrounding alleged slowing of satellite capabilities in Ukraine in October. The post SpaceX Admits To Slowing Ukrainian Starshield Speeds, Citing Contract Violations appeared first on Above the Law.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://abovethelaw.com/feed/&lt;/small&gt;</description>
+      <pubDate>Thu, 24 Dec 2026 15:03:00 +0000</pubDate>
+      <source url="https://breakingdefense.com">breakingdefense.com</source>
+    </item>
     <item>
       <title>Meta employees knew AI answers might ‘drive traffic away from publishers’</title>
       <link>https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes</link>
@@ -4356,16 +4364,6 @@
       <media:content url="https://i.guim.co.uk/img/media/425a7ddc9027cb19ae403783368047bbd261c48a/314_0_2872_2299/master/2872.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=a21d148cf4521bdbbe4b16afaee635cc" medium="image" type="image/jpeg" />
       <enclosure url="https://i.guim.co.uk/img/media/425a7ddc9027cb19ae403783368047bbd261c48a/314_0_2872_2299/master/2872.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=a21d148cf4521bdbbe4b16afaee635cc" type="image/jpeg" length="0" />
       <source url="https://www.theguardian.com">www.theguardian.com</source>
-    </item>
-    <item>
-      <title>Italy fines Meta €805m over accessing users' photos</title>
-      <link>https://www.bbc.co.uk/news/articles/cwn83gxemk35o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="true">https://www.bbc.co.uk/news/articles/cwn83gxemk35o?at_medium=RSS&amp;at_campaign=rss</guid>
-      <description>The social media giant is accused of not informing about 20 million users it had access to their photos.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://feeds.bbci.co.uk/news/technology/rss.xml&lt;/small&gt;</description>
-      <pubDate>Sat, 14 Nov 2026 16:29:48 +0000</pubDate>
-      <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d6be/live/f51842e0-e041-11f1-88e1-eb4e155225b3.jpg" medium="image" type="image/jpeg" />
-      <enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d6be/live/f51842e0-e041-11f1-88e1-eb4e155225b3.jpg" type="image/jpeg" length="0" />
-      <source url="https://www.bbc.co.uk">www.bbc.co.uk</source>
     </item>
   </channel>
 </rss>
