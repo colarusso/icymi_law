@@ -5,8 +5,18 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 20:55:45 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 08:56:11 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>China threatens reprisals as Trump says he'll sign chip controls law</title>
+      <link>https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="true">https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&amp;at_campaign=rss</guid>
+      <description>Trump has acknowledged that the legislation would &amp;quot;likely cause a large-scale trade war, and worse&amp;quot;.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://feeds.bbci.co.uk/news/technology/rss.xml&lt;/small&gt;</description>
+      <pubDate>Fri, 25 Dec 2026 12:50:42 +0000</pubDate>
+      <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f4a8/live/74032840-0059-11f2-a018-bd4753dcd909.jpg" medium="image" type="image/jpeg" />
+      <enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f4a8/live/74032840-0059-11f2-a018-bd4753dcd909.jpg" type="image/jpeg" length="0" />
+      <source url="https://www.bbc.co.uk">www.bbc.co.uk</source>
+    </item>
     <item>
       <title>The One About Prompt Portability When Lawyers Depart A Firm</title>
       <link>https://www.myshingle.com/2026/12/the-one-about-prompt-portability-when-lawyers-depart-a-firm/</link>
@@ -4349,16 +4359,6 @@
       <pubDate>Sun, 15 Nov 2026 21:06:03 +0000</pubDate>
       <media:content url="https://i.guim.co.uk/img/media/7ca1181a4138e0412b2c6313ada9da4dd8a1edde/0_0_5000_4000/master/5000.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=becab6b376ee3eed7f61fa71160c247c" medium="image" type="image/jpeg" />
       <enclosure url="https://i.guim.co.uk/img/media/7ca1181a4138e0412b2c6313ada9da4dd8a1edde/0_0_5000_4000/master/5000.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=becab6b376ee3eed7f61fa71160c247c" type="image/jpeg" length="0" />
-      <source url="https://www.theguardian.com">www.theguardian.com</source>
-    </item>
-    <item>
-      <title>Reports of AI-related child sexual abuse material rise 8,400% in two years, data shows</title>
-      <link>https://www.theguardian.com/technology/2026/nov/16/ai-related-child-sexual-abuse-material-rise-exploitation-deepfakes</link>
-      <guid isPermaLink="true">https://www.theguardian.com/technology/2026/nov/16/ai-related-child-sexual-abuse-material-rise-exploitation-deepfakes</guid>
-      <description>Calls for governments to recognise sexual exploitation of children as preventable public health emergencyReports of artificial intelligence being used to sexually exploit children have risen by more than 8,400% in two years, research has found.A report by the Edinburgh-based Childlight – Global Child Safety Institute says AI-related child abuse material, including deepfakes using “nudify apps”, had risen from about 4,700 in 2023 to more than 400,000 in 2025. Continue reading...&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.theguardian.com/us/technology/rss&lt;/small&gt;</description>
-      <pubDate>Mon, 16 Nov 2026 00:01:27 +0000</pubDate>
-      <media:content url="https://i.guim.co.uk/img/media/290c54f9326fd6704518afe33633827e4920b4e8/255_0_1269_1015/master/1269.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=f5ee8eea520d92549e7558481c7ad85a" medium="image" type="image/jpeg" />
-      <enclosure url="https://i.guim.co.uk/img/media/290c54f9326fd6704518afe33633827e4920b4e8/255_0_1269_1015/master/1269.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=f5ee8eea520d92549e7558481c7ad85a" type="image/jpeg" length="0" />
       <source url="https://www.theguardian.com">www.theguardian.com</source>
     </item>
   </channel>
