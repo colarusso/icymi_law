@@ -5,8 +5,28 @@
     <link>https://icymilaw.org/#ailaw</link>
     <description>Popular links about AI and the law shared recently on Bluesky.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 05:07:51 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 05:05:07 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/ailaw.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Grammarly and Authors Settle Lawsuit Over A.I. Tool</title>
+      <link>https://www.nytimes.com/2026/12/22/business/grammarly-authors-ai-lawsuit-settled.html?smid=nytcore-ios-share</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/22/business/grammarly-authors-ai-lawsuit-settled.html?smid=nytcore-ios-share</guid>
+      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:ot5gqq53r4ugdelynhr3a2dq/bafkreie76e6wl5jp37qysr3bsodrzx5fzrdotrql6pwxuq6jw37nwef63y" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;A group of prominent writers had accused the company of appropriating their identities through an artificial intelligence editing service for users.&lt;br&gt;&lt;br&gt;&lt;small&gt; 🔥 · reposts: 16 · likes: 202&lt;/small&gt;</description>
+      <pubDate>Fri, 25 Dec 2026 05:05:07 -0500</pubDate>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:ot5gqq53r4ugdelynhr3a2dq/bafkreie76e6wl5jp37qysr3bsodrzx5fzrdotrql6pwxuq6jw37nwef63y" medium="image" type="image/jpeg" />
+      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:ot5gqq53r4ugdelynhr3a2dq/bafkreie76e6wl5jp37qysr3bsodrzx5fzrdotrql6pwxuq6jw37nwef63y" type="image/jpeg" length="0" />
+      <source url="https://www.nytimes.com">www.nytimes.com</source>
+    </item>
+    <item>
+      <title>Anthropic’s call for biological ‘conjecture’ collaborations comes under scrutiny</title>
+      <link>https://go.nature.com/4ll9qGL</link>
+      <guid isPermaLink="true">https://go.nature.com/4ll9qGL</guid>
+      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vrsppvjc5fysqnm2zshiirey/bafkreigz6yr3f6xh74dcnfpb7wnrjh6astcjibrjy2a5ek4lj3jjjskuhm" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;The company has already filed patent applications related to some of its early findings from the initiative.&lt;br&gt;&lt;br&gt;&lt;small&gt;reposts: 22 · likes: 35&lt;/small&gt;</description>
+      <pubDate>Fri, 25 Dec 2026 05:05:07 -0500</pubDate>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vrsppvjc5fysqnm2zshiirey/bafkreigz6yr3f6xh74dcnfpb7wnrjh6astcjibrjy2a5ek4lj3jjjskuhm" medium="image" type="image/jpeg" />
+      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vrsppvjc5fysqnm2zshiirey/bafkreigz6yr3f6xh74dcnfpb7wnrjh6astcjibrjy2a5ek4lj3jjjskuhm" type="image/jpeg" length="0" />
+      <source url="https://go.nature.com">go.nature.com</source>
+    </item>
     <item>
       <title>CEO Asks ChatGPT How to Void $250 Million Contract, Ignores His Lawyers, Loses Terribly in Court</title>
       <link>https://www.404media.co/ceo-ignores-lawyers-asks-chatgpt-how-to-void-250-million-contract-loses-terribly-in-court/</link>
@@ -482,26 +502,6 @@
       <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:fjg5hbamm6swypdttxqyv3ne/bafkreifuqnfxewektbi4fxh53i5ekk2kt4zfdtzrxakqlrg2k4cbt4apgi" medium="image" type="image/jpeg" />
       <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:fjg5hbamm6swypdttxqyv3ne/bafkreifuqnfxewektbi4fxh53i5ekk2kt4zfdtzrxakqlrg2k4cbt4apgi" type="image/jpeg" length="0" />
       <source url="https://www.nytimes.com">www.nytimes.com</source>
-    </item>
-    <item>
-      <title>Updates to our Usage Policy and cyber safeguards for cryptanalysis</title>
-      <link>https://claude.com/changelog/cyber-safeguards-cryptanalysis</link>
-      <guid isPermaLink="true">https://claude.com/changelog/cyber-safeguards-cryptanalysis</guid>
-      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:ddvus7otnqtlh7fdooxm6qat/bafkreiad2qi6q3vgl4gvyznryzenuekndioigwgc7rjqksldwwtri54k7i" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;We&amp;#x27;re expanding our cyber safeguards and updating our Usage Policy to prevent new or improved ways to break widely used cryptography.&lt;br&gt;&lt;br&gt;&lt;small&gt; 🔥 · reposts: 67 · likes: 249&lt;/small&gt;</description>
-      <pubDate>Wed, 09 Dec 2026 05:07:48 -0500</pubDate>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:ddvus7otnqtlh7fdooxm6qat/bafkreiad2qi6q3vgl4gvyznryzenuekndioigwgc7rjqksldwwtri54k7i" medium="image" type="image/jpeg" />
-      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:ddvus7otnqtlh7fdooxm6qat/bafkreiad2qi6q3vgl4gvyznryzenuekndioigwgc7rjqksldwwtri54k7i" type="image/jpeg" length="0" />
-      <source url="https://claude.com">claude.com</source>
-    </item>
-    <item>
-      <title>State Attorneys General Are Looking Into Apple Watch’s Always Listening AI Features</title>
-      <link>https://www.404media.co/state-attorneys-general-are-looking-into-apple-watchs-always-listening-ai-features/</link>
-      <guid isPermaLink="true">https://www.404media.co/state-attorneys-general-are-looking-into-apple-watchs-always-listening-ai-features/</guid>
-      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vcepp6trx4vpe5ourxso4tjl/bafkreiem3bqpv2ytg7cilapc5qsd6ltn3oumwfxiuv4p53j5jn43zkp6tm" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;The comments come after 404 Media tested the new Apple Watch features Live Rewind and Siri Recap, which can constantly listen to people around the wearer. In our tests, it captured conversations in a...&lt;br&gt;&lt;br&gt;&lt;small&gt; 🔥🔥🔥🔥 · reposts: 255 · likes: 720&lt;/small&gt;</description>
-      <pubDate>Tue, 08 Dec 2026 05:07:00 -0500</pubDate>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vcepp6trx4vpe5ourxso4tjl/bafkreiem3bqpv2ytg7cilapc5qsd6ltn3oumwfxiuv4p53j5jn43zkp6tm" medium="image" type="image/jpeg" />
-      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vcepp6trx4vpe5ourxso4tjl/bafkreiem3bqpv2ytg7cilapc5qsd6ltn3oumwfxiuv4p53j5jn43zkp6tm" type="image/jpeg" length="0" />
-      <source url="https://www.404media.co">www.404media.co</source>
     </item>
   </channel>
 </rss>
