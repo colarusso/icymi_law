@@ -5,8 +5,48 @@
     <link>https://icymilaw.org/#aipapers</link>
     <description>Popular AI paper-like links shared recently on Bluesky.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 05:06:32 -0500</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 05:06:44 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/aipapers.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Contrastive Reinforced Policy Optimization via Privileged Self-Distillation</title>
+      <link>https://arxiv.org/abs/2607.28026</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2607.28026</guid>
+      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreihtwnoujz5rxy5aswu3lh3yft264rwszdu23hjgu5vcvfuci7m3py" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;ArXiv link for Contrastive Reinforced Policy Optimization via Privileged Self-Distillation&lt;br&gt;&lt;br&gt;&lt;small&gt;reposts: 0 · likes: 3&lt;/small&gt;</description>
+      <pubDate>Sat, 26 Dec 2026 05:06:44 -0500</pubDate>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreihtwnoujz5rxy5aswu3lh3yft264rwszdu23hjgu5vcvfuci7m3py" medium="image" type="image/jpeg" />
+      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreihtwnoujz5rxy5aswu3lh3yft264rwszdu23hjgu5vcvfuci7m3py" type="image/jpeg" length="0" />
+      <source url="https://arxiv.org">arxiv.org</source>
+    </item>
+    <item>
+      <title>Matching Subsequence Counts Does Not Determine Whether a Network Learns</title>
+      <link>https://arxiv.org/abs/2612.36159</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.36159</guid>
+      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreidbqieznisggg3i5tg3tbmi5lv5vwtvbugmwhlrzygc4fggxnx3oe" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;ArXiv link for Matching Subsequence Counts Does Not Determine Whether a Network Learns&lt;br&gt;&lt;br&gt;&lt;small&gt;reposts: 0 · likes: 3&lt;/small&gt;</description>
+      <pubDate>Sat, 26 Dec 2026 05:06:44 -0500</pubDate>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreidbqieznisggg3i5tg3tbmi5lv5vwtvbugmwhlrzygc4fggxnx3oe" medium="image" type="image/jpeg" />
+      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreidbqieznisggg3i5tg3tbmi5lv5vwtvbugmwhlrzygc4fggxnx3oe" type="image/jpeg" length="0" />
+      <source url="https://arxiv.org">arxiv.org</source>
+    </item>
+    <item>
+      <title>Plato's Key: The Shared Geometry of Language Models</title>
+      <link>https://arxiv.org/abs/2612.33762</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.33762</guid>
+      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreifpsixbyixwkruhisa7nft2ciokowwyfegi6xwfmveocz3ppe42ze" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;ArXiv link for Plato&amp;#x27;s Key: The Shared Geometry of Language Models&lt;br&gt;&lt;br&gt;&lt;small&gt;reposts: 0 · likes: 2&lt;/small&gt;</description>
+      <pubDate>Sat, 26 Dec 2026 05:06:44 -0500</pubDate>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreifpsixbyixwkruhisa7nft2ciokowwyfegi6xwfmveocz3ppe42ze" medium="image" type="image/jpeg" />
+      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreifpsixbyixwkruhisa7nft2ciokowwyfegi6xwfmveocz3ppe42ze" type="image/jpeg" length="0" />
+      <source url="https://arxiv.org">arxiv.org</source>
+    </item>
+    <item>
+      <title>The Last AI Built by Humans: Toward Genuine Recursive Self-Improvement</title>
+      <link>https://arxiv.org/abs/2609.11873</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2609.11873</guid>
+      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:fqdnadxlqehrw4ynhh4hbsea/bafkreidqmqwy3yg4tl3phag6b33z4zqxmqu4b2m6eya4gutzr2weqdsdui" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;Recursive self-improvement (RSI) enables AI systems to turn experience and feedback into persistent changes that improve both their capabilities and the process of future improvement. We first use the...&lt;br&gt;&lt;br&gt;&lt;small&gt;reposts: 0 · likes: 2&lt;/small&gt;</description>
+      <pubDate>Sat, 26 Dec 2026 05:06:44 -0500</pubDate>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:fqdnadxlqehrw4ynhh4hbsea/bafkreidqmqwy3yg4tl3phag6b33z4zqxmqu4b2m6eya4gutzr2weqdsdui" medium="image" type="image/jpeg" />
+      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:fqdnadxlqehrw4ynhh4hbsea/bafkreidqmqwy3yg4tl3phag6b33z4zqxmqu4b2m6eya4gutzr2weqdsdui" type="image/jpeg" length="0" />
+      <source url="https://arxiv.org">arxiv.org</source>
+    </item>
     <item>
       <title>Zero-shot World Models Are Developmentally Efficient Learners</title>
       <link>https://arxiv.org/abs/2604.10333</link>
@@ -448,46 +488,6 @@
       <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:5talrvwomnljxgdvcmpddyu7/bafkreidm7c4y6rxwvkpxg6ajygrn24h42e6zbztovv7f25jfnc3un5yh4y" medium="image" type="image/jpeg" />
       <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:5talrvwomnljxgdvcmpddyu7/bafkreidm7c4y6rxwvkpxg6ajygrn24h42e6zbztovv7f25jfnc3un5yh4y" type="image/jpeg" length="0" />
       <source url="https://www.science.org">www.science.org</source>
-    </item>
-    <item>
-      <title>How OpenAI Proved Parity $\notin$ QAC$^0$ and the State of Quantum Circuit Complexity</title>
-      <link>https://arxiv.org/abs/2612.13040</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.13040</guid>
-      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:shkeegqk3b25cvv2x7byunyt/bafkreidqmqwy3yg4tl3phag6b33z4zqxmqu4b2m6eya4gutzr2weqdsdui" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;We present an accessible exposition of OpenAI&amp;#x27;s recent proof of the long-standing conjecture Parity $\notin QAC^0$. We begin by motivating the problem, reviewing prior progress, and explaining the sig...&lt;br&gt;&lt;br&gt;&lt;small&gt; 🔥🔥🔥🔥 · reposts: 2 · likes: 10&lt;/small&gt;</description>
-      <pubDate>Wed, 09 Dec 2026 05:09:08 -0500</pubDate>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:shkeegqk3b25cvv2x7byunyt/bafkreidqmqwy3yg4tl3phag6b33z4zqxmqu4b2m6eya4gutzr2weqdsdui" medium="image" type="image/jpeg" />
-      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:shkeegqk3b25cvv2x7byunyt/bafkreidqmqwy3yg4tl3phag6b33z4zqxmqu4b2m6eya4gutzr2weqdsdui" type="image/jpeg" length="0" />
-      <source url="https://arxiv.org">arxiv.org</source>
-    </item>
-    <item>
-      <title>From Searchable to Non-Searchable: Generative AI and Information Diversity in Online Information Seeking</title>
-      <link>https://arxiv.org/abs/2604.10258</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2604.10258</guid>
-      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:snbm6etjtqnajjmp3sgu4575/bafkreifa2wylk6yt7yvshmvvwedptaubw7glvquzoen5u5xnqmu7isayhm" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;Conversational generative AI systems such as ChatGPT are transforming how people seek and engage with information online. Unlike traditional search engines, these systems support open-ended, conversat...&lt;br&gt;&lt;br&gt;&lt;small&gt; 🔥🔥 · reposts: 3 · likes: 4&lt;/small&gt;</description>
-      <pubDate>Wed, 09 Dec 2026 05:09:08 -0500</pubDate>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:snbm6etjtqnajjmp3sgu4575/bafkreifa2wylk6yt7yvshmvvwedptaubw7glvquzoen5u5xnqmu7isayhm" medium="image" type="image/jpeg" />
-      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:snbm6etjtqnajjmp3sgu4575/bafkreifa2wylk6yt7yvshmvvwedptaubw7glvquzoen5u5xnqmu7isayhm" type="image/jpeg" length="0" />
-      <source url="https://arxiv.org">arxiv.org</source>
-    </item>
-    <item>
-      <title>Why Personalized LLM Agents Fail at Implicit Preference Updates</title>
-      <link>https://arxiv.org/abs/2612.06323</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.06323</guid>
-      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zwzdlsvtvlxnpuacwhmqmd22/bafkreidqmqwy3yg4tl3phag6b33z4zqxmqu4b2m6eya4gutzr2weqdsdui" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;Alignment between a user and a personalized assistant is not a static achievement. Circumstances evolve, and users typically communicate these shifts through life events rather than explicit declarati...&lt;br&gt;&lt;br&gt;&lt;small&gt; 🔥 · reposts: 1 · likes: 4&lt;/small&gt;</description>
-      <pubDate>Wed, 09 Dec 2026 05:09:08 -0500</pubDate>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zwzdlsvtvlxnpuacwhmqmd22/bafkreidqmqwy3yg4tl3phag6b33z4zqxmqu4b2m6eya4gutzr2weqdsdui" medium="image" type="image/jpeg" />
-      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zwzdlsvtvlxnpuacwhmqmd22/bafkreidqmqwy3yg4tl3phag6b33z4zqxmqu4b2m6eya4gutzr2weqdsdui" type="image/jpeg" length="0" />
-      <source url="https://arxiv.org">arxiv.org</source>
-    </item>
-    <item>
-      <title>EdgeVDB: A 324 KB Vector Database for Sub-Millisecond On-Device RAG</title>
-      <link>https://arxiv.org/abs/2612.07423</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.07423</guid>
-      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:iakjx7d3ypfa5ycegrylvt2m/bafkreidqmqwy3yg4tl3phag6b33z4zqxmqu4b2m6eya4gutzr2weqdsdui" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;Retrieval-augmented generation is moving onto phones and other edge devices, where the retrieval layer must fit in a small binary, run without a server, and perform well on mobile processors. We prese...&lt;br&gt;&lt;br&gt;&lt;small&gt; 🔥 · reposts: 1 · likes: 6&lt;/small&gt;</description>
-      <pubDate>Tue, 08 Dec 2026 05:08:00 -0500</pubDate>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:iakjx7d3ypfa5ycegrylvt2m/bafkreidqmqwy3yg4tl3phag6b33z4zqxmqu4b2m6eya4gutzr2weqdsdui" medium="image" type="image/jpeg" />
-      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:iakjx7d3ypfa5ycegrylvt2m/bafkreidqmqwy3yg4tl3phag6b33z4zqxmqu4b2m6eya4gutzr2weqdsdui" type="image/jpeg" length="0" />
-      <source url="https://arxiv.org">arxiv.org</source>
     </item>
   </channel>
 </rss>
