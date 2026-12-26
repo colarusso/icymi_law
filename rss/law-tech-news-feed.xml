@@ -5,8 +5,16 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 16:55:53 -0500</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 17:55:51 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Start Brainstorming, It’s Almost Time For The Public Domain Game Jam</title>
+      <link>https://www.techdirt.com/2026/12/26/start-brainstorming-its-almost-time-for-the-public-domain-game-jam/</link>
+      <guid isPermaLink="true">https://www.techdirt.com/2026/12/26/start-brainstorming-its-almost-time-for-the-public-domain-game-jam/</guid>
+      <description>A couple weeks ago we announced the ninth annual public domain game jam, Gaming Like It’s 1931! The start of the jam has almost arrived, so it&amp;amp;#8217;s time to start brainstorming your ideas for games (analog and digital) based on material from 1931 that&amp;amp;#8217;s entering the public domain in the US in 2027. The jam [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.techdirt.com/feed/&lt;/small&gt;</description>
+      <pubDate>Sat, 26 Dec 2026 20:00:00 +0000</pubDate>
+      <source url="https://www.techdirt.com">www.techdirt.com</source>
+    </item>
     <item>
       <title>Meeting the Moment: Reclaiming Control of Your Data</title>
       <link>https://www.eff.org/deeplinks/2026/12/meeting-moment-consumer-privacy</link>
@@ -4350,14 +4358,6 @@
       <description>Clio founder and CEO Jack Newton describes the past year as nothing less than a &amp;amp;#8220;refounding&amp;amp;#8221; of the company he started 18 years ago. In this episode of LawNext, recorded live on the floor of ClioCon 2026 in Boston the day after his opening keynote, Newton explains what he means by that. He also discusses [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.lawnext.com/feed&lt;/small&gt;</description>
       <pubDate>Mon, 16 Nov 2026 15:03:01 +0000</pubDate>
       <source url="https://www.lawnext.com">www.lawnext.com</source>
-    </item>
-    <item>
-      <title>US tightens AI chip export controls to deter Chinese companies from accessing compute remotely</title>
-      <link>https://techcrunch.com/2026/11/16/us-tightens-ai-chip-export-controls-to-deter-chinese-companies-from-accessing-compute-remotely/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/11/16/us-tightens-ai-chip-export-controls-to-deter-chinese-companies-from-accessing-compute-remotely/</guid>
-      <description>Under the interim rule, US will require firms to get licenses to export AI chips if they may provide compute to China or other restricted countries.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://techcrunch.com/feed/&lt;/small&gt;</description>
-      <pubDate>Mon, 16 Nov 2026 15:02:34 +0000</pubDate>
-      <source url="https://techcrunch.com">techcrunch.com</source>
     </item>
   </channel>
 </rss>
