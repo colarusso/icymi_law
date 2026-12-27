@@ -5,8 +5,58 @@
     <link>https://icymilaw.org/#aipapers</link>
     <description>Popular AI paper-like links shared recently on Bluesky.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 05:06:44 -0500</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 05:07:42 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/aipapers.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>AI-Mediated Scholarly Production and Epistemic Collapse in Political Science</title>
+      <link>https://osf.io/preprints/socarxiv/u5mz9_v1</link>
+      <guid isPermaLink="true">https://osf.io/preprints/socarxiv/u5mz9_v1</guid>
+      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:hivo5gejs42bpuc2bk4he2ui/bafkreia2fd7sqsla2g4wc2g6rmelxpy3hhlhcoadiinxtbjtlrik5y54yy" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;What happens to a research agenda when the choice of what to study is handed to AI? Across 15 models, 16 personas, 5 prompts, 3 harnesses, and 3 political science literatures, we show that AI-generate...&lt;br&gt;&lt;br&gt;&lt;small&gt; 🔥🔥🔥🔥🔥 · reposts: 5 · likes: 15&lt;/small&gt;</description>
+      <pubDate>Sun, 27 Dec 2026 05:07:42 -0500</pubDate>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:hivo5gejs42bpuc2bk4he2ui/bafkreia2fd7sqsla2g4wc2g6rmelxpy3hhlhcoadiinxtbjtlrik5y54yy" medium="image" type="image/jpeg" />
+      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:hivo5gejs42bpuc2bk4he2ui/bafkreia2fd7sqsla2g4wc2g6rmelxpy3hhlhcoadiinxtbjtlrik5y54yy" type="image/jpeg" length="0" />
+      <source url="https://osf.io">osf.io</source>
+    </item>
+    <item>
+      <title>Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites</title>
+      <link>https://arxiv.org/abs/2612.41229v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.41229v1</guid>
+      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:wzkfjpctahmnezi65ossd665/bafkreidqmqwy3yg4tl3phag6b33z4zqxmqu4b2m6eya4gutzr2weqdsdui" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;LLMs increasingly help both write and review scientific papers. This overlap raises a fairness question: do LLM reviewers favor LLM-rewritten manuscripts over human-written versions of the same work? ...&lt;br&gt;&lt;br&gt;&lt;small&gt; 🔥🔥🔥 · reposts: 5 · likes: 6&lt;/small&gt;</description>
+      <pubDate>Sun, 27 Dec 2026 05:07:42 -0500</pubDate>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:wzkfjpctahmnezi65ossd665/bafkreidqmqwy3yg4tl3phag6b33z4zqxmqu4b2m6eya4gutzr2weqdsdui" medium="image" type="image/jpeg" />
+      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:wzkfjpctahmnezi65ossd665/bafkreidqmqwy3yg4tl3phag6b33z4zqxmqu4b2m6eya4gutzr2weqdsdui" type="image/jpeg" length="0" />
+      <source url="https://arxiv.org">arxiv.org</source>
+    </item>
+    <item>
+      <title>TRIDENT: Enhancing Large Language Model Safety with Tri-Dimensional Diversified Red-Teaming Data Synthesis</title>
+      <link>https://arxiv.org/abs/2505.24672</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2505.24672</guid>
+      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreie3a7olt6bufd4f4qmxmngakojwmjbckl6z7owfktvgx6zhcu36ey" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;ArXiv link for TRIDENT: Enhancing Large Language Model Safety with Tri-Dimensional Diversified Red-Teaming Data Synthesis&lt;br&gt;&lt;br&gt;&lt;small&gt;reposts: 1 · likes: 1&lt;/small&gt;</description>
+      <pubDate>Sun, 27 Dec 2026 05:07:42 -0500</pubDate>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreie3a7olt6bufd4f4qmxmngakojwmjbckl6z7owfktvgx6zhcu36ey" medium="image" type="image/jpeg" />
+      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreie3a7olt6bufd4f4qmxmngakojwmjbckl6z7owfktvgx6zhcu36ey" type="image/jpeg" length="0" />
+      <source url="https://arxiv.org">arxiv.org</source>
+    </item>
+    <item>
+      <title>ReflectRL: Learning from Golden Negative Trajectories via Reflective-to-Direct Reasoning</title>
+      <link>https://arxiv.org/abs/2608.03972</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2608.03972</guid>
+      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreigb7nqzgmmcphrwv5sydzsmxevu7psmtvm6ywwy3qrctxzu2rlima" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;ArXiv link for ReflectRL: Learning from Golden Negative Trajectories via Reflective-to-Direct Reasoning&lt;br&gt;&lt;br&gt;&lt;small&gt;reposts: 0 · likes: 2&lt;/small&gt;</description>
+      <pubDate>Sun, 27 Dec 2026 05:07:42 -0500</pubDate>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreigb7nqzgmmcphrwv5sydzsmxevu7psmtvm6ywwy3qrctxzu2rlima" medium="image" type="image/jpeg" />
+      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreigb7nqzgmmcphrwv5sydzsmxevu7psmtvm6ywwy3qrctxzu2rlima" type="image/jpeg" length="0" />
+      <source url="https://arxiv.org">arxiv.org</source>
+    </item>
+    <item>
+      <title>Resource Cloaking: Injecting Content to Trigger Safeguards and Deny Agentic Auditing</title>
+      <link>https://arxiv.org/abs/2612.39062</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.39062</guid>
+      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:fhk652owg3lzy5dbi42jw4pl/bafkreif4hu6l2i5xcghrwsvomo2f7t67hrvdpwqhtutkuhzqpzbicyaiiu" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;Recently, inference-time safeguards for frontier large language models have become more limiting, with providers noting that they can sometimes even interrupt otherwise benign work. This comes at the…&lt;br&gt;&lt;br&gt;&lt;small&gt;reposts: 0 · likes: 2&lt;/small&gt;</description>
+      <pubDate>Sun, 27 Dec 2026 05:07:42 -0500</pubDate>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:fhk652owg3lzy5dbi42jw4pl/bafkreif4hu6l2i5xcghrwsvomo2f7t67hrvdpwqhtutkuhzqpzbicyaiiu" medium="image" type="image/jpeg" />
+      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:fhk652owg3lzy5dbi42jw4pl/bafkreif4hu6l2i5xcghrwsvomo2f7t67hrvdpwqhtutkuhzqpzbicyaiiu" type="image/jpeg" length="0" />
+      <source url="https://arxiv.org">arxiv.org</source>
+    </item>
     <item>
       <title>Contrastive Reinforced Policy Optimization via Privileged Self-Distillation</title>
       <link>https://arxiv.org/abs/2607.28026</link>
@@ -438,56 +488,6 @@
       <description>&lt;br&gt;&lt;br&gt;&lt;small&gt; 🔥 · reposts: 1 · likes: 11&lt;/small&gt;</description>
       <pubDate>Sat, 12 Dec 2026 05:08:18 -0500</pubDate>
       <source url="https://arxiv.org">arxiv.org</source>
-    </item>
-    <item>
-      <title>Accelerating research through human-AI collaboration: A case study in quantum foundations</title>
-      <link>https://arxiv.org/abs/2612.13799</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.13799</guid>
-      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:e7dlj67e6il3j35yu3lmneyh/bafkreidqmqwy3yg4tl3phag6b33z4zqxmqu4b2m6eya4gutzr2weqdsdui" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;Science is entering a new era, shaped by the interaction between researchers and artificial intelligence (AI) agents acting as assistants. This interaction opens new possibilities for scientific inqui...&lt;br&gt;&lt;br&gt;&lt;small&gt; 🔥 · reposts: 2 · likes: 7&lt;/small&gt;</description>
-      <pubDate>Sat, 12 Dec 2026 05:08:18 -0500</pubDate>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:e7dlj67e6il3j35yu3lmneyh/bafkreidqmqwy3yg4tl3phag6b33z4zqxmqu4b2m6eya4gutzr2weqdsdui" medium="image" type="image/jpeg" />
-      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:e7dlj67e6il3j35yu3lmneyh/bafkreidqmqwy3yg4tl3phag6b33z4zqxmqu4b2m6eya4gutzr2weqdsdui" type="image/jpeg" length="0" />
-      <source url="https://arxiv.org">arxiv.org</source>
-    </item>
-    <item>
-      <title>Acting Without Knowing: Multimodal Models Do Not Yet Understand the Consequences of Their Actions</title>
-      <link>https://arxiv.org/abs/2612.10187</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.10187</guid>
-      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:tc3myhltwiszas5a73vfhbfc/bafkreidqmqwy3yg4tl3phag6b33z4zqxmqu4b2m6eya4gutzr2weqdsdui" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;Evaluations of large multimodal models (LMMs) often conflate behavioral task success with true physical understanding. However, classical accounts of &amp;quot;world models&amp;quot; motivate evaluating three interconn...&lt;br&gt;&lt;br&gt;&lt;small&gt; 🔥🔥 · reposts: 7 · likes: 26&lt;/small&gt;</description>
-      <pubDate>Fri, 11 Dec 2026 05:08:17 -0500</pubDate>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:tc3myhltwiszas5a73vfhbfc/bafkreidqmqwy3yg4tl3phag6b33z4zqxmqu4b2m6eya4gutzr2weqdsdui" medium="image" type="image/jpeg" />
-      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:tc3myhltwiszas5a73vfhbfc/bafkreidqmqwy3yg4tl3phag6b33z4zqxmqu4b2m6eya4gutzr2weqdsdui" type="image/jpeg" length="0" />
-      <source url="https://arxiv.org">arxiv.org</source>
-    </item>
-    <item>
-      <title>Unlocking Agentic AI for Autonomous Accelerator Tuning and Complex Task Orchestration: Experimental Demonstration of New Capabilities Across Three Facilities</title>
-      <link>https://arxiv.org/abs/2612.12438</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.12438</guid>
-      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreiaduqb2keeyvz5oyihm4wu4uylswuctchegurqrb5pndzg6iiyyx4" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;ArXiv link for Unlocking Agentic AI for Autonomous Accelerator Tuning and Complex Task Orchestration: Experimental Demonstration of New Capabilities Across Three Facilities&lt;br&gt;&lt;br&gt;&lt;small&gt; 🔥 · reposts: 4 · likes: 21&lt;/small&gt;</description>
-      <pubDate>Fri, 11 Dec 2026 05:08:17 -0500</pubDate>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreiaduqb2keeyvz5oyihm4wu4uylswuctchegurqrb5pndzg6iiyyx4" medium="image" type="image/jpeg" />
-      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreiaduqb2keeyvz5oyihm4wu4uylswuctchegurqrb5pndzg6iiyyx4" type="image/jpeg" length="0" />
-      <source url="https://arxiv.org">arxiv.org</source>
-    </item>
-    <item>
-      <title>The NIH wants to mandate preprints. Will the policy erode trust in federally funded research?</title>
-      <link>https://www.statnews.com/2026/12/09/nih-preprint-policy-change-experts-see-proposed-mandate-as-speed-vs-trust/</link>
-      <guid isPermaLink="true">https://www.statnews.com/2026/12/09/nih-preprint-policy-change-experts-see-proposed-mandate-as-speed-vs-trust/</guid>
-      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:f5j66gguacu2rqrqxdqzozpa/bafkreigfxgaxdyuwzwevh4ou3esjujll4eiop63sre32r5eo3uzoc3wdai" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;NIH Director Jay Bhattacharya wants agency-funded researchers to publish their work on preprint servers. Some experts worry about the impact on trust in science.&lt;br&gt;&lt;br&gt;&lt;small&gt; 🔥🔥🔥🔥 · reposts: 14 · likes: 29&lt;/small&gt;</description>
-      <pubDate>Thu, 10 Dec 2026 05:08:38 -0500</pubDate>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:f5j66gguacu2rqrqxdqzozpa/bafkreigfxgaxdyuwzwevh4ou3esjujll4eiop63sre32r5eo3uzoc3wdai" medium="image" type="image/jpeg" />
-      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:f5j66gguacu2rqrqxdqzozpa/bafkreigfxgaxdyuwzwevh4ou3esjujll4eiop63sre32r5eo3uzoc3wdai" type="image/jpeg" length="0" />
-      <source url="https://www.statnews.com">www.statnews.com</source>
-    </item>
-    <item>
-      <title>NIH wants to require grantees to post their papers as preprints</title>
-      <link>https://www.science.org/content/article/nih-wants-require-grantees-post-their-papers-preprints</link>
-      <guid isPermaLink="true">https://www.science.org/content/article/nih-wants-require-grantees-post-their-papers-preprints</guid>
-      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:5talrvwomnljxgdvcmpddyu7/bafkreidm7c4y6rxwvkpxg6ajygrn24h42e6zbztovv7f25jfnc3un5yh4y" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;Proposed policy would speed dissemination of findings before they are peer reviewed&lt;br&gt;&lt;br&gt;&lt;small&gt;reposts: 2 · likes: 2&lt;/small&gt;</description>
-      <pubDate>Thu, 10 Dec 2026 05:08:38 -0500</pubDate>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:5talrvwomnljxgdvcmpddyu7/bafkreidm7c4y6rxwvkpxg6ajygrn24h42e6zbztovv7f25jfnc3un5yh4y" medium="image" type="image/jpeg" />
-      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:5talrvwomnljxgdvcmpddyu7/bafkreidm7c4y6rxwvkpxg6ajygrn24h42e6zbztovv7f25jfnc3un5yh4y" type="image/jpeg" length="0" />
-      <source url="https://www.science.org">www.science.org</source>
     </item>
   </channel>
 </rss>
