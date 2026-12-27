@@ -5,8 +5,16 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 11:55:50 -0500</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 12:55:51 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Surprisingly, a Plaintiff’s Third Reconsideration Request Doesn’t Revive the Case–Fyk v. Facebook</title>
+      <link>https://blog.ericgoldman.org/archives/2026/12/surprisingly-a-plaintiffs-third-reconsideration-request-doesnt-revive-the-case-fyk-v-facebook.htm</link>
+      <guid isPermaLink="true">https://blog.ericgoldman.org/archives/2026/12/surprisingly-a-plaintiffs-third-reconsideration-request-doesnt-revive-the-case-fyk-v-facebook.htm</guid>
+      <description>I previously summarized this case: In his complaint, Fyk says he published WTF (“Where’s The Fun”) Magazine that achieved success on Facebook, including 25M followers and hundreds of thousands of dollars of revenue each month. However, Facebook allegedly reduced his... The post Surprisingly, a Plaintiff&amp;amp;#8217;s Third Reconsideration Request Doesn&amp;amp;#8217;t Revive the Case&amp;amp;#8211;Fyk v. Facebook appeared first on Technology &amp;amp;amp; Marketing Law Blog.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://blog.ericgoldman.org/feed&lt;/small&gt;</description>
+      <pubDate>Sun, 27 Dec 2026 15:03:10 +0000</pubDate>
+      <source url="https://blog.ericgoldman.org">blog.ericgoldman.org</source>
+    </item>
     <item>
       <title>Meeting the Moment: Building a Future Without Mass Surveillance</title>
       <link>https://www.eff.org/deeplinks/2026/12/meeting-moment-building-future-without-mass-surveillance</link>
@@ -4351,14 +4359,6 @@
       <guid isPermaLink="true">https://www.lawnext.com/2026/11/exclusive-minutebox-launches-ai-agent-to-turn-its-entity-management-database-into-a-system-of-work.html</guid>
       <description>In what its CEO says is a complete reshaping of the company and its product, entity-management company MinuteBox today launched a new AI agent that turns its corporate records database into a platform for performing legal work. The new MinuteBox AI Agent lets legal professionals use plain-language requests to retrieve information about corporate entities, order [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.lawnext.com/feed&lt;/small&gt;</description>
       <pubDate>Mon, 16 Nov 2026 16:59:10 +0000</pubDate>
-      <source url="https://www.lawnext.com">www.lawnext.com</source>
-    </item>
-    <item>
-      <title>Aderant Says It Milana Docketing Product, Launched In 2022, Is Now In Nearly 40% of Am Law 200 Firms</title>
-      <link>https://www.lawnext.com/2026/11/aderant-says-it-milana-docketing-product-launched-in-2022-is-now-in-nearly-40-of-am-law-200-firms.html</link>
-      <guid isPermaLink="true">https://www.lawnext.com/2026/11/aderant-says-it-milana-docketing-product-launched-in-2022-is-now-in-nearly-40-of-am-law-200-firms.html</guid>
-      <description>Aderant, a company that provides business management software for law firms, said today that Milana, its cloud-based docketing product, has now been deployed at more than 170 law firms, including nearly 40% of Am Law 200 firms. Aderant launched Milana in October 2022, 10 months after it acquired American LegalNet (ALN), the docketing technology and rules-based [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.lawnext.com/feed&lt;/small&gt;</description>
-      <pubDate>Mon, 16 Nov 2026 15:44:07 +0000</pubDate>
       <source url="https://www.lawnext.com">www.lawnext.com</source>
     </item>
   </channel>
