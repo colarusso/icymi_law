@@ -5,8 +5,18 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 18:55:51 -0500</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 19:55:54 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Indian courts have more than 50 million pending cases - can AI help?</title>
+      <link>https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="true">https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&amp;at_campaign=rss</guid>
+      <description>Adalat AI, Nyaay AI: Can AI help unclog India&amp;#x27;s courts and deliver quicker justice?&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://feeds.bbci.co.uk/news/technology/rss.xml&lt;/small&gt;</description>
+      <pubDate>Mon, 28 Dec 2026 00:20:31 +0000</pubDate>
+      <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5028/live/08dc2880-ec79-11f1-b727-2d378a913087.jpg" medium="image" type="image/jpeg" />
+      <enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5028/live/08dc2880-ec79-11f1-b727-2d378a913087.jpg" type="image/jpeg" length="0" />
+      <source url="https://www.bbc.co.uk">www.bbc.co.uk</source>
+    </item>
     <item>
       <title>Surprisingly, a Plaintiff’s Third Reconsideration Request Doesn’t Revive the Case–Fyk v. Facebook</title>
       <link>https://blog.ericgoldman.org/archives/2026/12/surprisingly-a-plaintiffs-third-reconsideration-request-doesnt-revive-the-case-fyk-v-facebook.htm</link>
@@ -4352,14 +4362,6 @@
       <description>[Sponsored] 750 legal leaders at $1B+ companies weigh in on law firm rates, AI adoption, and the growth of insourcing. The post The 2027 Law Firm Pulse Report: An In-House View appeared first on Above the Law.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://abovethelaw.com/feed/&lt;/small&gt;</description>
       <pubDate>Mon, 16 Nov 2026 17:15:00 +0000</pubDate>
       <source url="https://abovethelaw.com">abovethelaw.com</source>
-    </item>
-    <item>
-      <title>Exclusive: MinuteBox Launches AI Agent to Turn Its Entity Management Database Into a ‘System of Work’</title>
-      <link>https://www.lawnext.com/2026/11/exclusive-minutebox-launches-ai-agent-to-turn-its-entity-management-database-into-a-system-of-work.html</link>
-      <guid isPermaLink="true">https://www.lawnext.com/2026/11/exclusive-minutebox-launches-ai-agent-to-turn-its-entity-management-database-into-a-system-of-work.html</guid>
-      <description>In what its CEO says is a complete reshaping of the company and its product, entity-management company MinuteBox today launched a new AI agent that turns its corporate records database into a platform for performing legal work. The new MinuteBox AI Agent lets legal professionals use plain-language requests to retrieve information about corporate entities, order [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.lawnext.com/feed&lt;/small&gt;</description>
-      <pubDate>Mon, 16 Nov 2026 16:59:10 +0000</pubDate>
-      <source url="https://www.lawnext.com">www.lawnext.com</source>
     </item>
   </channel>
 </rss>
