@@ -5,8 +5,16 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 10:56:22 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 11:56:02 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Facebook Defeats Lawsuit Over Fact-Checking–Lenhardt v. Zuckerberg</title>
+      <link>https://blog.ericgoldman.org/archives/2026/12/facebook-defeats-lawsuit-over-fact-checking-lenhardt-v-zuckerberg.htm</link>
+      <guid isPermaLink="true">https://blog.ericgoldman.org/archives/2026/12/facebook-defeats-lawsuit-over-fact-checking-lenhardt-v-zuckerberg.htm</guid>
+      <description>The plaintiff alleges that the: Defendants defamed her because, after she shared certain third-party information related to COVID on her Facebook account, Defendants labeled that information “misinformation.” In addition, Defendants repeatedly took down the third-party information she shared. Ms. Lenhardt... The post Facebook Defeats Lawsuit Over Fact-Checking&amp;amp;#8211;Lenhardt v. Zuckerberg appeared first on Technology &amp;amp;amp; Marketing Law Blog.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://blog.ericgoldman.org/feed&lt;/small&gt;</description>
+      <pubDate>Mon, 28 Dec 2026 16:09:36 +0000</pubDate>
+      <source url="https://blog.ericgoldman.org">blog.ericgoldman.org</source>
+    </item>
     <item>
       <title>New Legislation Aims To Get Breakthrough Medtech To Patients Faster</title>
       <link>https://medcitynews.com/2026/12/new-legislation-aims-to-get-breakthrough-medtech-to-patients-faster/</link>
@@ -4352,14 +4360,6 @@
       <description>AI companies and law firms are competing for lawyers who can bridge legal work and technology. The post Legal Engineering: The Hot New Job At The Intersection Of Law And AI appeared first on Above the Law.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://abovethelaw.com/feed/&lt;/small&gt;</description>
       <pubDate>Mon, 16 Nov 2026 20:15:00 +0000</pubDate>
       <source url="https://abovethelaw.com">abovethelaw.com</source>
-    </item>
-    <item>
-      <title>California state AG sues OpenAI over rogue agent incidents</title>
-      <link>https://techcrunch.com/2026/11/16/california-state-ag-sues-openai-over-rogue-agent-incidents/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/11/16/california-state-ag-sues-openai-over-rogue-agent-incidents/</guid>
-      <description>The California lawsuit represents one of the first attempts to hold an AI lab legally accountable for a rogue agent incident&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://techcrunch.com/feed/&lt;/small&gt;</description>
-      <pubDate>Mon, 16 Nov 2026 20:07:13 +0000</pubDate>
-      <source url="https://techcrunch.com">techcrunch.com</source>
     </item>
   </channel>
 </rss>
