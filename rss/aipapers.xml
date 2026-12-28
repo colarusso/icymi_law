@@ -5,8 +5,48 @@
     <link>https://icymilaw.org/#aipapers</link>
     <description>Popular AI paper-like links shared recently on Bluesky.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 05:07:42 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 05:08:01 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/aipapers.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites</title>
+      <link>https://arxiv.org/abs/2612.41229</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.41229</guid>
+      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:kvz7yh4s5emycbsz2y7rm4dd/bafkreibmwume2q2jvfyf5jvz62lbuyuyxmwh2ewnlggfcjyro263dps63m" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;LLMs increasingly help both write and review scientific papers. This overlap raises a fairness question: do LLM reviewers favor LLM-rewritten manuscripts over human-written versions of the same work? ...&lt;br&gt;&lt;br&gt;&lt;small&gt; 🔥🔥🔥 · reposts: 7 · likes: 11&lt;/small&gt;</description>
+      <pubDate>Mon, 28 Dec 2026 05:08:01 -0500</pubDate>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:kvz7yh4s5emycbsz2y7rm4dd/bafkreibmwume2q2jvfyf5jvz62lbuyuyxmwh2ewnlggfcjyro263dps63m" medium="image" type="image/jpeg" />
+      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:kvz7yh4s5emycbsz2y7rm4dd/bafkreibmwume2q2jvfyf5jvz62lbuyuyxmwh2ewnlggfcjyro263dps63m" type="image/jpeg" length="0" />
+      <source url="https://arxiv.org">arxiv.org</source>
+    </item>
+    <item>
+      <title>Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait</title>
+      <link>https://arxiv.org/abs/2612.40074</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.40074</guid>
+      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:xusfanviwkj62a5if3ui6u7h/bafkreidqmqwy3yg4tl3phag6b33z4zqxmqu4b2m6eya4gutzr2weqdsdui" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;Language models leave hidden traces of their traits in data that never mention them. These traces are usually described as statistical patterns with no semantic relation to the trait. Here we show tha...&lt;br&gt;&lt;br&gt;&lt;small&gt; 🔥 · reposts: 2 · likes: 10&lt;/small&gt;</description>
+      <pubDate>Mon, 28 Dec 2026 05:08:01 -0500</pubDate>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:xusfanviwkj62a5if3ui6u7h/bafkreidqmqwy3yg4tl3phag6b33z4zqxmqu4b2m6eya4gutzr2weqdsdui" medium="image" type="image/jpeg" />
+      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:xusfanviwkj62a5if3ui6u7h/bafkreidqmqwy3yg4tl3phag6b33z4zqxmqu4b2m6eya4gutzr2weqdsdui" type="image/jpeg" length="0" />
+      <source url="https://arxiv.org">arxiv.org</source>
+    </item>
+    <item>
+      <title>eCREAM-medCorpus-v1.1, a freely accessible dataset of 9.3 million clinical notes from emergency departments of five Italian hospitals</title>
+      <link>https://arxiv.org/abs/2612.41323v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.41323v1</guid>
+      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:sgzwcbgta3lha4gmnwvkgvbb/bafkreidqmqwy3yg4tl3phag6b33z4zqxmqu4b2m6eya4gutzr2weqdsdui" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;While clinical notes serve as a backbone for several research fields, access to large-scale real-world clinical text remains limited by privacy, governance, and data-quality challenges. We present eCR...&lt;br&gt;&lt;br&gt;&lt;small&gt;reposts: 0 · likes: 4&lt;/small&gt;</description>
+      <pubDate>Mon, 28 Dec 2026 05:08:01 -0500</pubDate>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:sgzwcbgta3lha4gmnwvkgvbb/bafkreidqmqwy3yg4tl3phag6b33z4zqxmqu4b2m6eya4gutzr2weqdsdui" medium="image" type="image/jpeg" />
+      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:sgzwcbgta3lha4gmnwvkgvbb/bafkreidqmqwy3yg4tl3phag6b33z4zqxmqu4b2m6eya4gutzr2weqdsdui" type="image/jpeg" length="0" />
+      <source url="https://arxiv.org">arxiv.org</source>
+    </item>
+    <item>
+      <title>Blind Spots Travel, Knowledge Stays Home: How LLM Judges Teach Different Models to Withhold the Same Facts</title>
+      <link>https://arxiv.org/abs/2611.25191</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.25191</guid>
+      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreid6edec2rn3eiaidhv2slzdnii7fedupxadytlqi24faepxacnmvq" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;ArXiv link for Blind Spots Travel, Knowledge Stays Home: How LLM Judges Teach Different Models to Withhold the Same Facts&lt;br&gt;&lt;br&gt;&lt;small&gt;reposts: 1 · likes: 1&lt;/small&gt;</description>
+      <pubDate>Mon, 28 Dec 2026 05:08:01 -0500</pubDate>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreid6edec2rn3eiaidhv2slzdnii7fedupxadytlqi24faepxacnmvq" medium="image" type="image/jpeg" />
+      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreid6edec2rn3eiaidhv2slzdnii7fedupxadytlqi24faepxacnmvq" type="image/jpeg" length="0" />
+      <source url="https://arxiv.org">arxiv.org</source>
+    </item>
     <item>
       <title>AI-Mediated Scholarly Production and Epistemic Collapse in Political Science</title>
       <link>https://osf.io/preprints/socarxiv/u5mz9_v1</link>
@@ -450,44 +490,6 @@
       <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:v5mnhg4um4stba2yhsjdw7sw/bafkreihvydbj672iivdpyt73c7vs2kebd322huqcyl7khstt3h3l5lygwy" medium="image" type="image/jpeg" />
       <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:v5mnhg4um4stba2yhsjdw7sw/bafkreihvydbj672iivdpyt73c7vs2kebd322huqcyl7khstt3h3l5lygwy" type="image/jpeg" length="0" />
       <source url="https://github.com">github.com</source>
-    </item>
-    <item>
-      <title>Language Models are Injective and Hence Invertible</title>
-      <link>https://arxiv.org/abs/2510.15511?utm_source=chatgpt.com</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2510.15511?utm_source=chatgpt.com</guid>
-      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:ptwfknk5mn2c7mwpvjrfnoay/bafkreidqmqwy3yg4tl3phag6b33z4zqxmqu4b2m6eya4gutzr2weqdsdui" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;Transformer components such as non-linear activations and normalization are inherently non-injective, suggesting that different inputs could map to the same output and prevent exact recovery of the in...&lt;br&gt;&lt;br&gt;&lt;small&gt; 🔥🔥🔥 · reposts: 1 · likes: 36&lt;/small&gt;</description>
-      <pubDate>Sun, 13 Dec 2026 05:08:18 -0500</pubDate>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:ptwfknk5mn2c7mwpvjrfnoay/bafkreidqmqwy3yg4tl3phag6b33z4zqxmqu4b2m6eya4gutzr2weqdsdui" medium="image" type="image/jpeg" />
-      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:ptwfknk5mn2c7mwpvjrfnoay/bafkreidqmqwy3yg4tl3phag6b33z4zqxmqu4b2m6eya4gutzr2weqdsdui" type="image/jpeg" length="0" />
-      <source url="https://arxiv.org">arxiv.org</source>
-    </item>
-    <item>
-      <title>math/preprints/The-abc-conjecture-December-11-2026/paper.pdf at main · openai/math</title>
-      <link>https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf</link>
-      <guid isPermaLink="true">https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf</guid>
-      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:ls5433sf4bxpw53d47y7f2of/bafkreigrxhvschd3m7yvz5e5ioonpevfm5qintxbkr7lr4svylfxnk3wxu" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;Contribute to openai/math development by creating an account on GitHub.&lt;br&gt;&lt;br&gt;&lt;small&gt; 🔥🔥 · reposts: 1 · likes: 26&lt;/small&gt;</description>
-      <pubDate>Sun, 13 Dec 2026 05:08:18 -0500</pubDate>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:ls5433sf4bxpw53d47y7f2of/bafkreigrxhvschd3m7yvz5e5ioonpevfm5qintxbkr7lr4svylfxnk3wxu" medium="image" type="image/jpeg" />
-      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:ls5433sf4bxpw53d47y7f2of/bafkreigrxhvschd3m7yvz5e5ioonpevfm5qintxbkr7lr4svylfxnk3wxu" type="image/jpeg" length="0" />
-      <source url="https://github.com">github.com</source>
-    </item>
-    <item>
-      <title>Evolution Strategies at Scale: LLM Fine-Tuning Beyond Reinforcement Learning</title>
-      <link>https://arxiv.org/abs/2509.24372</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2509.24372</guid>
-      <description>&lt;p&gt;&lt;img src="/static/browse/0.3.4/images/arxiv-logo-fb.png" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;Fine-tuning large language models (LLMs) for downstream tasks is an essential stage of modern AI deployment. Reinforcement learning (RL) has emerged as the dominant fine-tuning paradigm, underpinning many state-of-the-art LLMs. In contrast, evolution strategies (ES) has largely been overlooked due to the widespread belief that it does not scale to modern model sizes. This paper overturns this assumption by demonstrating the first successful application of ES to full-parameter fine-tuning of LLMs at the billion-parameter scale, without dimensionality reduction. ES can indeed search over extremely high-dimensional parameter spaces and outperform established RL implementations across multiple axes, including improved tolerance to long-horizon and delayed rewards, robustness across diverse base LLMs, reduced susceptibility to reward hacking, and improved training stability. These findings suggest that ES is not merely a viable alternative to RL, but a fundamentally different and powerful backpropagation-free post-training paradigm that opens a new direction for LLM fine-tuning beyond current RL-based approaches.&lt;br&gt;&lt;br&gt;&lt;small&gt; 🔥 · reposts: 2 · likes: 13&lt;/small&gt;</description>
-      <pubDate>Sat, 12 Dec 2026 05:08:18 -0500</pubDate>
-      <media:content url="/static/browse/0.3.4/images/arxiv-logo-fb.png" medium="image" type="image/png" />
-      <enclosure url="/static/browse/0.3.4/images/arxiv-logo-fb.png" type="image/png" length="0" />
-      <source url="https://arxiv.org">arxiv.org</source>
-    </item>
-    <item>
-      <title>AI Alignment Is Neither Solvablenor Sufficient</title>
-      <link>https://arxiv.org/html/2611.13167v1</link>
-      <guid isPermaLink="true">https://arxiv.org/html/2611.13167v1</guid>
-      <description>&lt;br&gt;&lt;br&gt;&lt;small&gt; 🔥 · reposts: 1 · likes: 11&lt;/small&gt;</description>
-      <pubDate>Sat, 12 Dec 2026 05:08:18 -0500</pubDate>
-      <source url="https://arxiv.org">arxiv.org</source>
     </item>
   </channel>
 </rss>
