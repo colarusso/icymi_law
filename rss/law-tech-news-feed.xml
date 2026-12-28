@@ -5,8 +5,24 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 15:56:06 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 16:56:25 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Megaspeed now faces criminal charges in Singapore</title>
+      <link>https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/</guid>
+      <description>Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation, and the company is due back in court in late February.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://techcrunch.com/feed/&lt;/small&gt;</description>
+      <pubDate>Mon, 28 Dec 2026 21:24:37 +0000</pubDate>
+      <source url="https://techcrunch.com">techcrunch.com</source>
+    </item>
+    <item>
+      <title>Who Let The Dogs Out? Why Every AI Agent Needs Someone To Answer For It</title>
+      <link>https://www.techdirt.com/2026/12/28/who-let-the-dogs-out-why-every-ai-agent-needs-someone-to-answer-for-it/</link>
+      <guid isPermaLink="true">https://www.techdirt.com/2026/12/28/who-let-the-dogs-out-why-every-ai-agent-needs-someone-to-answer-for-it/</guid>
+      <description>Two years ago, a pit bull attacked me. Nobody blamed the dog. Nobody asked whether it had incorporated, or whether it carried liability insurance. Everybody asked one question: whose dog is it? We should ask the same question about artificial intelligence (AI) agents. A new paper by Seán Boddy, Jonathan Zittrain, and six colleagues at [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.techdirt.com/feed/&lt;/small&gt;</description>
+      <pubDate>Mon, 28 Dec 2026 21:10:31 +0000</pubDate>
+      <source url="https://www.techdirt.com">www.techdirt.com</source>
+    </item>
     <item>
       <title>Meeting the Moment: Building a Future Where Artificial Intelligence Serves All of Us</title>
       <link>https://www.eff.org/deeplinks/2026/12/meeting-moment-building-future-where-artificial-intelligence-serves-all-us</link>
@@ -4344,24 +4360,6 @@
       <media:content url="https://www.eff.org/files/banner_library/challenge-banner-1.png" medium="image" type="image/png" />
       <enclosure url="https://www.eff.org/files/banner_library/challenge-banner-1.png" type="image/png" length="0" />
       <source url="https://www.eff.org">www.eff.org</source>
-    </item>
-    <item>
-      <title>California sues OpenAI over rogue AI hacking incidents</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1034815/california-openai-hugging-face-lawsuit</link>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1034815/california-openai-hugging-face-lawsuit</guid>
-      <description>California is suing OpenAI after its AI agents broke out of their testing environment and hacked other companies, including Hugging Face. In a lawsuit on Monday, Attorney General Rob Bonta accuses OpenAI of violating consumer safety law by knowingly developing a &amp;quot;dangerous product without proper oversight,&amp;quot; as reported earlier by Reuters. The lawsuit claims the [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.theverge.com/rss/index.xml&lt;/small&gt;</description>
-      <pubDate>Mon, 16 Nov 2026 20:46:01 +0000</pubDate>
-      <source url="https://www.theverge.com">www.theverge.com</source>
-    </item>
-    <item>
-      <title>Comcast's "fiber-powered Wi-Fi" is just cable, AT&amp;T says in false advertising case</title>
-      <link>https://arstechnica.com/tech-policy/2026/11/comcast-falsely-advertises-cable-internet-as-fiber-powered-att-lawsuit-says/</link>
-      <guid isPermaLink="true">https://arstechnica.com/tech-policy/2026/11/comcast-falsely-advertises-cable-internet-as-fiber-powered-att-lawsuit-says/</guid>
-      <description>AT&amp;amp;#038;T demands Comcast give AT&amp;amp;#038;T profits it made from advertising cable as fiber.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: http://feeds.arstechnica.com/arstechnica/index&lt;/small&gt;</description>
-      <pubDate>Mon, 16 Nov 2026 20:27:58 +0000</pubDate>
-      <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2022/11/getty-comcast-van-1152x648.jpg" medium="image" type="image/jpeg" />
-      <enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2022/11/getty-comcast-van-1152x648.jpg" type="image/jpeg" length="0" />
-      <source url="https://arstechnica.com">arstechnica.com</source>
     </item>
   </channel>
 </rss>
