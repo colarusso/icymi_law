@@ -5,8 +5,24 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 13:55:50 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 14:56:17 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Time’s a-Wastin’: Deadline is Jan. 3 for ABA TECHSHOW Startup Alley Applications</title>
+      <link>https://www.lawnext.com/2026/12/times-a-wastin-deadline-is-jan-3-for-aba-techshow-startup-alley-applications.html</link>
+      <guid isPermaLink="true">https://www.lawnext.com/2026/12/times-a-wastin-deadline-is-jan-3-for-aba-techshow-startup-alley-applications.html</guid>
+      <description>Less than a week remains to submit your application for the Startup Alley competition at ABA TECHSHOW. The deadline for applications is Sunday, Jan. 3, 2027. Over its 10 years of competitions, Startup Alley has helped catapult the success of a long list of legal technology startups. As in past years, out of all the [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.lawnext.com/feed&lt;/small&gt;</description>
+      <pubDate>Tue, 29 Dec 2026 19:28:35 +0000</pubDate>
+      <source url="https://www.lawnext.com">www.lawnext.com</source>
+    </item>
+    <item>
+      <title>UK Prime Minister Frets Over Exposed Passport Data While Preparing To Make Teens Hand Over Their IDs</title>
+      <link>https://www.techdirt.com/2026/12/29/uk-prime-minister-frets-over-exposed-passport-data-while-preparing-to-make-teens-hand-over-their-ids/</link>
+      <guid isPermaLink="true">https://www.techdirt.com/2026/12/29/uk-prime-minister-frets-over-exposed-passport-data-while-preparing-to-make-teens-hand-over-their-ids/</guid>
+      <description>Oh. Back in October, the UK&amp;amp;#8217;s internet regulator Ofcom released a report about how age checks would have to work in order to ban kids under 16 from social media. As we pointed out, their report effectively (if reluctantly) admits that the only way for this to be effective is to force every kid to [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.techdirt.com/feed/&lt;/small&gt;</description>
+      <pubDate>Tue, 29 Dec 2026 19:06:00 +0000</pubDate>
+      <source url="https://www.techdirt.com">www.techdirt.com</source>
+    </item>
     <item>
       <title>Discord Isn’t Liable for a Suicide Encouraged by Another User–Taylor v. Discord</title>
       <link>https://blog.ericgoldman.org/archives/2026/12/discord-isnt-liable-for-a-suicide-encouraged-by-another-user-taylor-v-discord.htm</link>
@@ -4336,24 +4352,6 @@
       <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a77e/live/31ebc580-e267-11f1-900c-895604014268.jpg" medium="image" type="image/jpeg" />
       <enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a77e/live/31ebc580-e267-11f1-900c-895604014268.jpg" type="image/jpeg" length="0" />
       <source url="https://www.bbc.co.uk">www.bbc.co.uk</source>
-    </item>
-    <item>
-      <title>Democrats in Washington Move to Ban Data Centers on Public Lands</title>
-      <link>https://www.propublica.org/article/public-land-data-center-ban-burgum-congress</link>
-      <guid isPermaLink="true">https://www.propublica.org/article/public-land-data-center-ban-burgum-congress</guid>
-      <description>The post Democrats in Washington Move to Ban Data Centers on Public Lands appeared first on ProPublica.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.propublica.org/feeds/propublica/main&lt;/small&gt;</description>
-      <pubDate>Tue, 17 Nov 2026 10:30:00 +0000</pubDate>
-      <source url="https://www.propublica.org">www.propublica.org</source>
-    </item>
-    <item>
-      <title>Actors in UK to get more rights over their ‘digital replicas’ in deal on AI protections</title>
-      <link>https://www.theguardian.com/technology/2026/nov/17/actors-uk-rights-digital-replicas-ai-protections</link>
-      <guid isPermaLink="true">https://www.theguardian.com/technology/2026/nov/17/actors-uk-rights-digital-replicas-ai-protections</guid>
-      <description>Agreement secured by Equity union gives actors rights over payment and consent when digital replicas are usedActors in the UK are to be given more rights over their “digital replicas” as part of a new agreement on AI protections with TV and film producers, secured after a growing on-set backlash.Under a wide-ranging new deal secured by Equity, the actors’ union, performers will have the rights to be paid when their digital replicas are used and to consent to whether their digital replica is used or not. Continue reading...&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.theguardian.com/us/technology/rss&lt;/small&gt;</description>
-      <pubDate>Tue, 17 Nov 2026 09:00:08 +0000</pubDate>
-      <media:content url="https://i.guim.co.uk/img/media/2d31aed85ca3f201888a254162c8581486077abf/1288_0_2700_2160/master/2700.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=aa4cd56336d8d859a4863441af71d58a" medium="image" type="image/jpeg" />
-      <enclosure url="https://i.guim.co.uk/img/media/2d31aed85ca3f201888a254162c8581486077abf/1288_0_2700_2160/master/2700.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=aa4cd56336d8d859a4863441af71d58a" type="image/jpeg" length="0" />
-      <source url="https://www.theguardian.com">www.theguardian.com</source>
     </item>
   </channel>
 </rss>
