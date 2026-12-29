@@ -5,8 +5,28 @@
     <link>https://icymilaw.org/#aipapers</link>
     <description>Popular AI paper-like links shared recently on Bluesky.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 05:08:01 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 05:07:39 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/aipapers.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The unintended consequences of large language models as a labor-augmenting technology in science</title>
+      <link>https://arxiv.org/abs/2607.17397</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2607.17397</guid>
+      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:qkfeox7i5tb6ehhlr6zgzwq6/bafkreid5ef6vsscqwei75f6d6ixwxru7unutp2iqw6zabq2c7k3hykpboq" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;As a labor-augmenting technology, large language models (LLMs) have the potential to accelerate scientific activity across the research pipeline. But even if LLMs perform on par with human experts at ...&lt;br&gt;&lt;br&gt;&lt;small&gt; 🔥🔥🔥 · reposts: 10 · likes: 37&lt;/small&gt;</description>
+      <pubDate>Tue, 29 Dec 2026 05:07:39 -0500</pubDate>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:qkfeox7i5tb6ehhlr6zgzwq6/bafkreid5ef6vsscqwei75f6d6ixwxru7unutp2iqw6zabq2c7k3hykpboq" medium="image" type="image/jpeg" />
+      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:qkfeox7i5tb6ehhlr6zgzwq6/bafkreid5ef6vsscqwei75f6d6ixwxru7unutp2iqw6zabq2c7k3hykpboq" type="image/jpeg" length="0" />
+      <source url="https://arxiv.org">arxiv.org</source>
+    </item>
+    <item>
+      <title>Consciousness in Artificial Intelligence: Insights from the Science of Consciousness</title>
+      <link>https://arxiv.org/abs/2308.08708</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2308.08708</guid>
+      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vm6lywv4xuxypphy7zexzzy6/bafkreidqmqwy3yg4tl3phag6b33z4zqxmqu4b2m6eya4gutzr2weqdsdui" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;Whether current or near-term AI systems could be conscious is a topic of scientific interest and increasing public concern. This report argues for, and exemplifies, a rigorous and empirically grounded...&lt;br&gt;&lt;br&gt;&lt;small&gt;reposts: 0 · likes: 3&lt;/small&gt;</description>
+      <pubDate>Tue, 29 Dec 2026 05:07:39 -0500</pubDate>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vm6lywv4xuxypphy7zexzzy6/bafkreidqmqwy3yg4tl3phag6b33z4zqxmqu4b2m6eya4gutzr2weqdsdui" medium="image" type="image/jpeg" />
+      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vm6lywv4xuxypphy7zexzzy6/bafkreidqmqwy3yg4tl3phag6b33z4zqxmqu4b2m6eya4gutzr2weqdsdui" type="image/jpeg" length="0" />
+      <source url="https://arxiv.org">arxiv.org</source>
+    </item>
     <item>
       <title>Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites</title>
       <link>https://arxiv.org/abs/2612.41229</link>
@@ -470,26 +490,6 @@
       <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreiakc4ch6hgvhurpgzcpxdfkcrfgkiu2zlqjdng4hvg4rgwekqq4xq" medium="image" type="image/jpeg" />
       <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreiakc4ch6hgvhurpgzcpxdfkcrfgkiu2zlqjdng4hvg4rgwekqq4xq" type="image/jpeg" length="0" />
       <source url="https://arxiv.org">arxiv.org</source>
-    </item>
-    <item>
-      <title>Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans</title>
-      <link>https://arxiv.org/abs/2612.17326</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.17326</guid>
-      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreihzk7jlrofx2gzgp5vf5l62cjtp33lnam6uvhdmthklm3457l4egu" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;ArXiv link for Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans&lt;br&gt;&lt;br&gt;&lt;small&gt;reposts: 1 · likes: 5&lt;/small&gt;</description>
-      <pubDate>Mon, 14 Dec 2026 05:08:01 -0500</pubDate>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreihzk7jlrofx2gzgp5vf5l62cjtp33lnam6uvhdmthklm3457l4egu" medium="image" type="image/jpeg" />
-      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreihzk7jlrofx2gzgp5vf5l62cjtp33lnam6uvhdmthklm3457l4egu" type="image/jpeg" length="0" />
-      <source url="https://arxiv.org">arxiv.org</source>
-    </item>
-    <item>
-      <title>math/preprints/Schanuels-conjecture-December-11-2026/paper.pdf at main · openai/math</title>
-      <link>https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf</link>
-      <guid isPermaLink="true">https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf</guid>
-      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:v5mnhg4um4stba2yhsjdw7sw/bafkreihvydbj672iivdpyt73c7vs2kebd322huqcyl7khstt3h3l5lygwy" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;Contribute to openai/math development by creating an account on GitHub.&lt;br&gt;&lt;br&gt;&lt;small&gt; 🔥🔥🔥 · reposts: 2 · likes: 39&lt;/small&gt;</description>
-      <pubDate>Sun, 13 Dec 2026 05:08:18 -0500</pubDate>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:v5mnhg4um4stba2yhsjdw7sw/bafkreihvydbj672iivdpyt73c7vs2kebd322huqcyl7khstt3h3l5lygwy" medium="image" type="image/jpeg" />
-      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:v5mnhg4um4stba2yhsjdw7sw/bafkreihvydbj672iivdpyt73c7vs2kebd322huqcyl7khstt3h3l5lygwy" type="image/jpeg" length="0" />
-      <source url="https://github.com">github.com</source>
     </item>
   </channel>
 </rss>
