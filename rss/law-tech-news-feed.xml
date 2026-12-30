@@ -5,8 +5,16 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 13:55:47 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 14:56:04 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>AI And The Future Of The Small Law Firm</title>
+      <link>https://abovethelaw.com/2026/12/ai-and-the-future-of-the-small-law-firm/</link>
+      <guid isPermaLink="true">https://abovethelaw.com/2026/12/ai-and-the-future-of-the-small-law-firm/</guid>
+      <description>Client emails have grown longer, more detailed, and more formal. The post AI And The Future Of The Small Law Firm appeared first on Above the Law.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://abovethelaw.com/feed/&lt;/small&gt;</description>
+      <pubDate>Wed, 30 Dec 2026 19:03:00 +0000</pubDate>
+      <source url="https://abovethelaw.com">abovethelaw.com</source>
+    </item>
     <item>
       <title>Florida’s Agentic AI Ethics Opinion: Mostly Right. If Only It Knew When to Stop</title>
       <link>https://abovethelaw.com/2026/12/floridas-agentic-ai-ethics-opinion-mostly-right-if-only-it-knew-when-to-stop/</link>
@@ -4346,14 +4354,6 @@
       <media:content url="https://www.eff.org/files/banner_library/pd-podcast-banner.png" medium="image" type="image/png" />
       <enclosure url="https://www.eff.org/files/banner_library/pd-podcast-banner.png" type="image/png" length="0" />
       <source url="https://www.eff.org">www.eff.org</source>
-    </item>
-    <item>
-      <title>AAA Expands Its AI Arbitrator to Handle A Variety of Business-to-Business Disputes</title>
-      <link>https://www.lawnext.com/2026/11/aaa-expands-its-ai-arbitrator-to-handle-a-variety-of-business-to-business-disputes.html</link>
-      <guid isPermaLink="true">https://www.lawnext.com/2026/11/aaa-expands-its-ai-arbitrator-to-handle-a-variety-of-business-to-business-disputes.html</guid>
-      <description>A year after launching its AI Arbitrator as a tool to help resolve documents-only construction cases, the American Arbitration Association has now expanded its availability for use in a range of documents-only, business-to-business disputes across industries. See: AAA Readies November Launch of AI-Powered Arbitrator for Construction Disputes. As with the initial version, the AI Arbitrator [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.lawnext.com/feed&lt;/small&gt;</description>
-      <pubDate>Tue, 17 Nov 2026 14:08:43 +0000</pubDate>
-      <source url="https://www.lawnext.com">www.lawnext.com</source>
     </item>
   </channel>
 </rss>
