@@ -5,8 +5,24 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 08:56:58 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 09:57:17 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Google’s Gemini AI code breach is being investigated by the FBI</title>
+      <link>https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi</link>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi</guid>
+      <description>The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing &amp;quot;a person familiar with the matter,&amp;quot; the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.theverge.com/rss/index.xml&lt;/small&gt;</description>
+      <pubDate>Wed, 30 Dec 2026 14:28:47 +0000</pubDate>
+      <source url="https://www.theverge.com">www.theverge.com</source>
+    </item>
+    <item>
+      <title>Morning Docket: 12.30.26</title>
+      <link>https://abovethelaw.com/2026/12/morning-docket-12-30-26/</link>
+      <guid isPermaLink="true">https://abovethelaw.com/2026/12/morning-docket-12-30-26/</guid>
+      <description>* Charging access to the president&amp;#x27;s dementia-addled market-moving thoughts is almost certainly unconstitutional. [Bloomberg Law News] * Brad Pitt in lawsuit over penis cream. [TMZ] * J&amp;amp;#38;J talc settlement moves forward. [WSJ] * Trump administration is just violating new Epstein file law in shock to nobody. [MS Now] * Lindsay Clancy heading back to court and prosecutors hope this time isn&amp;#x27;t televised. [Reuters] * AI helped woman take down her HOA. The media wants the takeaway to be &amp;quot;AI can replace lawyers,&amp;quot; but it should be &amp;quot;don&amp;#x27;t live anywhere with an HOA.&amp;quot; [Independent] * John Eastman wants the Supreme Court to restore his law license. [Courtnews] * Trump panel hopes to greenlight all his vanity projects before the apple drops. [NPR] The post Morning Docket: 12.30.26 appeared first on Above the Law.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://abovethelaw.com/feed/&lt;/small&gt;</description>
+      <pubDate>Wed, 30 Dec 2026 13:55:00 +0000</pubDate>
+      <source url="https://abovethelaw.com">abovethelaw.com</source>
+    </item>
     <item>
       <title>Time’s a-Wastin’: Deadline is Jan. 3 for ABA TECHSHOW Startup Alley Applications</title>
       <link>https://www.lawnext.com/2026/12/times-a-wastin-deadline-is-jan-3-for-aba-techshow-startup-alley-applications.html</link>
@@ -4332,26 +4348,6 @@
       <description>By Joshua McKibben, Head of Trust, Harvey. Harvey is investing in public sector legal teams across jurisdictions. Our recent FedRAMP Class D (High) certification in ...&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.artificiallawyer.com/feed/&lt;/small&gt;</description>
       <pubDate>Tue, 17 Nov 2026 11:57:18 +0000</pubDate>
       <source url="https://www.artificiallawyer.com">www.artificiallawyer.com</source>
-    </item>
-    <item>
-      <title>European Commission Plan to Give Frontex Trusted Flagger Status Is A Threat to Free Speech</title>
-      <link>https://www.eff.org/deeplinks/2026/11/european-commission-plan-give-frontex-trusted-flagger-status-threat-free-speech</link>
-      <guid isPermaLink="true">https://www.eff.org/deeplinks/2026/11/european-commission-plan-give-frontex-trusted-flagger-status-threat-free-speech</guid>
-      <description>EFF and 27 other human rights organizations called on the European Commission today to retract a dangerous proposal granting its border agency Frontex to request that national authorities issue takedown orders for social media content and giving it “trusted flagger” status under the Digital Services Act (DSA), the EU regulation governing online platforms and content moderation in the region.The extraordinarily improper proposal not only disregards the provisions of the DSA but also places a mechanism of enforcement overreach in the hands of a law enforcement agency that has failed to safeguard people against serious human rights violations at EU borders.Under the proposal, Frontex has the power to “monitor publicly accessible social media content, detect developments relevant to external border management, and support action against illegal online content linked to border-security risks.” Granting Frontex trusted flagger privileges on top of its existing mandate risks creating a powerful mechanism for over-enforcement, stifling the free expression of migrants, asylum seekers, and other marginalized groups. We warned the Commission of these risks in a letter.The DSA is supposed to make online platforms more accountable and protect users’ fundamental rights, not give the EU power to sic its border police on people for exercising their right to free expression.EFF and other rights organizations have for years sounded alarms about potential abuse under the DSA’s trusted flagger provision, which gives “Digital Services Coordinators” the ability to award entities—including law enforcement agencies—a privileged channel to alert online platforms about illegal content. We’ve taken the firm position that law enforcement cannot be trusted to properly flag illegal content. In July, we told the Commission that giving law enforcement trusted flagger status could undermine fundamental rights and said that police agencies like Frontex should not be made trusted flaggers. The EU proposal gives Frontex decision-making power over free expression that is not envisaged under the DSA. First, content removal orders can only be issued by relevant national authorities. The DSA does not foresee a role for entities like Frontex to request such orders. Second, trusted flaggers notify platforms of suspected illegal content—platforms must prioritize these notices and they have sole responsibility to decide to remove content. It’s not flaggers’ role to request removal orders from national authorities. Combining these powers blur enforcement and flagging functions, which the Commission’s own draft guidelines on trusted flaggers explicitly caution against. “The risk of Frontex utilizing its power as both a Trusted Flagger and authority that can demand removal orders, to surveil user-generated speech, and over-flag content under the guise of ‘border security risk’ is clear. This will likely result in platforms over-censoring content and chilling the speech of already marginalized groups, particularly those from migrant and asylum-seeking communities,” the letter says. We urge the Commission to rescind the proposal. It undermines the DSA, threatens fundamental rights of citizens and non-citizens, and is enforcement overreach that does not align with international human rights standards.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.eff.org/rss/updates.xml&lt;/small&gt;</description>
-      <pubDate>Tue, 17 Nov 2026 11:33:26 +0000</pubDate>
-      <media:content url="https://www.eff.org/files/banner_library/eu-flag-11.png" medium="image" type="image/png" />
-      <enclosure url="https://www.eff.org/files/banner_library/eu-flag-11.png" type="image/png" length="0" />
-      <source url="https://www.eff.org">www.eff.org</source>
-    </item>
-    <item>
-      <title>US government confirms investigation into tech firm Megaspeed</title>
-      <link>https://www.bbc.co.uk/news/articles/cmn504nq5033o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="true">https://www.bbc.co.uk/news/articles/cmn504nq5033o?at_medium=RSS&amp;at_campaign=rss</guid>
-      <description>The Singapore-based company is suspected of helping to ship high-end AI chips from tech giant Nvidia to China, violating US export rules.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://feeds.bbci.co.uk/news/technology/rss.xml&lt;/small&gt;</description>
-      <pubDate>Tue, 17 Nov 2026 11:17:32 +0000</pubDate>
-      <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a77e/live/31ebc580-e267-11f1-900c-895604014268.jpg" medium="image" type="image/jpeg" />
-      <enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a77e/live/31ebc580-e267-11f1-900c-895604014268.jpg" type="image/jpeg" length="0" />
-      <source url="https://www.bbc.co.uk">www.bbc.co.uk</source>
     </item>
   </channel>
 </rss>
