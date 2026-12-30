@@ -5,8 +5,38 @@
     <link>https://icymilaw.org/#aipapers</link>
     <description>Popular AI paper-like links shared recently on Bluesky.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 05:07:39 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 05:07:43 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/aipapers.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Rethinking Rubric-Based Reinforcement Learning through Process Supervision</title>
+      <link>https://arxiv.org/abs/2612.41847</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.41847</guid>
+      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreidsj7fvqyoxiwvgnc3qscqz2ek45uhyqzpupskv36sq722m7yivnm" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;ArXiv link for Rethinking Rubric-Based Reinforcement Learning through Process Supervision&lt;br&gt;&lt;br&gt;&lt;small&gt;reposts: 1 · likes: 1&lt;/small&gt;</description>
+      <pubDate>Wed, 30 Dec 2026 05:07:43 -0500</pubDate>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreidsj7fvqyoxiwvgnc3qscqz2ek45uhyqzpupskv36sq722m7yivnm" medium="image" type="image/jpeg" />
+      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreidsj7fvqyoxiwvgnc3qscqz2ek45uhyqzpupskv36sq722m7yivnm" type="image/jpeg" length="0" />
+      <source url="https://arxiv.org">arxiv.org</source>
+    </item>
+    <item>
+      <title>AI Agents Are Not Agents: A Research Agenda for Fiduciary Duties and Accountability in AI Delegation</title>
+      <link>https://arxiv.org/abs/2612.11930</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.11930</guid>
+      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:rtjqws7mrwjwsz7zakzl5qim/bafkreibmwume2q2jvfyf5jvz62lbuyuyxmwh2ewnlggfcjyro263dps63m" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;From lawyers to real estate brokers, delegation from principals to agents is ubiquitous in human society. Fiduciary principles have long governed entrusted discretion in human relationships, protectin...&lt;br&gt;&lt;br&gt;&lt;small&gt;reposts: 0 · likes: 2&lt;/small&gt;</description>
+      <pubDate>Wed, 30 Dec 2026 05:07:43 -0500</pubDate>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:rtjqws7mrwjwsz7zakzl5qim/bafkreibmwume2q2jvfyf5jvz62lbuyuyxmwh2ewnlggfcjyro263dps63m" medium="image" type="image/jpeg" />
+      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:rtjqws7mrwjwsz7zakzl5qim/bafkreibmwume2q2jvfyf5jvz62lbuyuyxmwh2ewnlggfcjyro263dps63m" type="image/jpeg" length="0" />
+      <source url="https://arxiv.org">arxiv.org</source>
+    </item>
+    <item>
+      <title>AI-Generated Academic Texts: Authorship, Autonomy, and Emerging Epistemic Challenges</title>
+      <link>https://arxiv.org/abs/2612.30748</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.30748</guid>
+      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:qlnakawelorv2r4j5etqrysp/bafkreif4hu6l2i5xcghrwsvomo2f7t67hrvdpwqhtutkuhzqpzbicyaiiu" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;The increasing automation of academic writing raises ethical and epistemic questions that extend beyond conventional concerns about plagiarism and authorship. Revisiting the concept of…&lt;br&gt;&lt;br&gt;&lt;small&gt;reposts: 0 · likes: 2&lt;/small&gt;</description>
+      <pubDate>Wed, 30 Dec 2026 05:07:43 -0500</pubDate>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:qlnakawelorv2r4j5etqrysp/bafkreif4hu6l2i5xcghrwsvomo2f7t67hrvdpwqhtutkuhzqpzbicyaiiu" medium="image" type="image/jpeg" />
+      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:qlnakawelorv2r4j5etqrysp/bafkreif4hu6l2i5xcghrwsvomo2f7t67hrvdpwqhtutkuhzqpzbicyaiiu" type="image/jpeg" length="0" />
+      <source url="https://arxiv.org">arxiv.org</source>
+    </item>
     <item>
       <title>The unintended consequences of large language models as a labor-augmenting technology in science</title>
       <link>https://arxiv.org/abs/2607.17397</link>
@@ -459,36 +489,6 @@
       <pubDate>Tue, 15 Dec 2026 05:08:18 -0500</pubDate>
       <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:qbvv7sjwewfmjn4ebmimsj5k/bafkreidqmqwy3yg4tl3phag6b33z4zqxmqu4b2m6eya4gutzr2weqdsdui" medium="image" type="image/jpeg" />
       <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:qbvv7sjwewfmjn4ebmimsj5k/bafkreidqmqwy3yg4tl3phag6b33z4zqxmqu4b2m6eya4gutzr2weqdsdui" type="image/jpeg" length="0" />
-      <source url="https://arxiv.org">arxiv.org</source>
-    </item>
-    <item>
-      <title>SEISMOS: A Statistical Signal Detection Framework for Semantic Chunking</title>
-      <link>https://arxiv.org/abs/2612.17483</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.17483</guid>
-      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:iakjx7d3ypfa5ycegrylvt2m/bafkreidqmqwy3yg4tl3phag6b33z4zqxmqu4b2m6eya4gutzr2weqdsdui" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;Chunking is a hidden bottleneck in dense retrieval and retrieval-augmented generation (RAG): it determines the units that can be indexed, retrieved, and used as evidence. Yet most systems still segmen...&lt;br&gt;&lt;br&gt;&lt;small&gt;reposts: 1 · likes: 3&lt;/small&gt;</description>
-      <pubDate>Tue, 15 Dec 2026 05:08:18 -0500</pubDate>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:iakjx7d3ypfa5ycegrylvt2m/bafkreidqmqwy3yg4tl3phag6b33z4zqxmqu4b2m6eya4gutzr2weqdsdui" medium="image" type="image/jpeg" />
-      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:iakjx7d3ypfa5ycegrylvt2m/bafkreidqmqwy3yg4tl3phag6b33z4zqxmqu4b2m6eya4gutzr2weqdsdui" type="image/jpeg" length="0" />
-      <source url="https://arxiv.org">arxiv.org</source>
-    </item>
-    <item>
-      <title>The risk of an AI religion in mathematics</title>
-      <link>https://arxiv.org/abs/2612.15070</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.15070</guid>
-      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nogtf77xcyjilq52agusqrjx/bafkreigc4ofbn4qhcdzeaiy7q2h4qsynlyzvuzqcxetqfipq4bamvd2n2i" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;Some considerations on knowledge and the acquisition of knowledge in the Middle Ages and from the Renaissance onwards, and on how this relates to the use of AI in mathematics.&lt;br&gt;&lt;br&gt;&lt;small&gt;reposts: 2 · likes: 1&lt;/small&gt;</description>
-      <pubDate>Tue, 15 Dec 2026 05:08:18 -0500</pubDate>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nogtf77xcyjilq52agusqrjx/bafkreigc4ofbn4qhcdzeaiy7q2h4qsynlyzvuzqcxetqfipq4bamvd2n2i" medium="image" type="image/jpeg" />
-      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nogtf77xcyjilq52agusqrjx/bafkreigc4ofbn4qhcdzeaiy7q2h4qsynlyzvuzqcxetqfipq4bamvd2n2i" type="image/jpeg" length="0" />
-      <source url="https://arxiv.org">arxiv.org</source>
-    </item>
-    <item>
-      <title>A$\tau$A: A Benchmark for Multi-Agent Interaction in Agentic Economies</title>
-      <link>https://arxiv.org/abs/2612.19026</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.19026</guid>
-      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreiakc4ch6hgvhurpgzcpxdfkcrfgkiu2zlqjdng4hvg4rgwekqq4xq" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;ArXiv link for A$\tau$A: A Benchmark for Multi-Agent Interaction in Agentic Economies&lt;br&gt;&lt;br&gt;&lt;small&gt;reposts: 1 · likes: 1&lt;/small&gt;</description>
-      <pubDate>Tue, 15 Dec 2026 05:08:18 -0500</pubDate>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreiakc4ch6hgvhurpgzcpxdfkcrfgkiu2zlqjdng4hvg4rgwekqq4xq" medium="image" type="image/jpeg" />
-      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreiakc4ch6hgvhurpgzcpxdfkcrfgkiu2zlqjdng4hvg4rgwekqq4xq" type="image/jpeg" length="0" />
       <source url="https://arxiv.org">arxiv.org</source>
     </item>
   </channel>
