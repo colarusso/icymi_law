@@ -5,8 +5,48 @@
     <link>https://icymilaw.org/#aipapers</link>
     <description>Popular AI paper-like links shared recently on Bluesky.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 05:07:43 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 05:07:40 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/aipapers.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>StoryScope: Investigating idiosyncrasies in AI fiction</title>
+      <link>https://arxiv.org/abs/2604.03136</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2604.03136</guid>
+      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:mvzxcopxl7477vdjw6fqutgh/bafkreid5ef6vsscqwei75f6d6ixwxru7unutp2iqw6zabq2c7k3hykpboq" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;As AI-generated fiction becomes increasingly prevalent, questions of authorship and originality are becoming central to how written work is evaluated. While most existing work in this space focuses on...&lt;br&gt;&lt;br&gt;&lt;small&gt; 🔥🔥🔥🔥 · reposts: 11 · likes: 23&lt;/small&gt;</description>
+      <pubDate>Thu, 31 Dec 2026 05:07:40 -0500</pubDate>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:mvzxcopxl7477vdjw6fqutgh/bafkreid5ef6vsscqwei75f6d6ixwxru7unutp2iqw6zabq2c7k3hykpboq" medium="image" type="image/jpeg" />
+      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:mvzxcopxl7477vdjw6fqutgh/bafkreid5ef6vsscqwei75f6d6ixwxru7unutp2iqw6zabq2c7k3hykpboq" type="image/jpeg" length="0" />
+      <source url="https://arxiv.org">arxiv.org</source>
+    </item>
+    <item>
+      <title>Neo-Vitalist Intuitions About AI Consciousness</title>
+      <link>https://arxiv.org/abs/2612.45740</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.45740</guid>
+      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nyx64cl7oqkc3nqwiu3cnps5/bafkreidqmqwy3yg4tl3phag6b33z4zqxmqu4b2m6eya4gutzr2weqdsdui" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;Some authors argue that current AI is not conscious, or may never be, because consciousness requires biological substrates. But showing that the brain&amp;#x27;s substrate matters does not by itself challenge ...&lt;br&gt;&lt;br&gt;&lt;small&gt; 🔥 · reposts: 1 · likes: 9&lt;/small&gt;</description>
+      <pubDate>Thu, 31 Dec 2026 05:07:40 -0500</pubDate>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nyx64cl7oqkc3nqwiu3cnps5/bafkreidqmqwy3yg4tl3phag6b33z4zqxmqu4b2m6eya4gutzr2weqdsdui" medium="image" type="image/jpeg" />
+      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nyx64cl7oqkc3nqwiu3cnps5/bafkreidqmqwy3yg4tl3phag6b33z4zqxmqu4b2m6eya4gutzr2weqdsdui" type="image/jpeg" length="0" />
+      <source url="https://arxiv.org">arxiv.org</source>
+    </item>
+    <item>
+      <title>PBI-Attack: Prior-Guided Bimodal Interactive Black-Box Jailbreak Attack for Toxicity Maximization</title>
+      <link>https://arxiv.org/abs/2412.05892</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2412.05892</guid>
+      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreiftxepu2ju3mdqtqvfcdu67ff6vpvar3pdolzmonub5u332tij6su" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;ArXiv link for PBI-Attack: Prior-Guided Bimodal Interactive Black-Box Jailbreak Attack for Toxicity Maximization&lt;br&gt;&lt;br&gt;&lt;small&gt;reposts: 0 · likes: 4&lt;/small&gt;</description>
+      <pubDate>Thu, 31 Dec 2026 05:07:40 -0500</pubDate>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreiftxepu2ju3mdqtqvfcdu67ff6vpvar3pdolzmonub5u332tij6su" medium="image" type="image/jpeg" />
+      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreiftxepu2ju3mdqtqvfcdu67ff6vpvar3pdolzmonub5u332tij6su" type="image/jpeg" length="0" />
+      <source url="https://arxiv.org">arxiv.org</source>
+    </item>
+    <item>
+      <title>Why Silicon Sampling Fails</title>
+      <link>https://arxiv.org/abs/2612.45751</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.45751</guid>
+      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreia6m4umks67gkamesd5i6lhxmrgayocmkvog2brfkvlsysnwbolcq" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;ArXiv link for Why Silicon Sampling Fails&lt;br&gt;&lt;br&gt;&lt;small&gt;reposts: 0 · likes: 3&lt;/small&gt;</description>
+      <pubDate>Thu, 31 Dec 2026 05:07:40 -0500</pubDate>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreia6m4umks67gkamesd5i6lhxmrgayocmkvog2brfkvlsysnwbolcq" medium="image" type="image/jpeg" />
+      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreia6m4umks67gkamesd5i6lhxmrgayocmkvog2brfkvlsysnwbolcq" type="image/jpeg" length="0" />
+      <source url="https://arxiv.org">arxiv.org</source>
+    </item>
     <item>
       <title>Rethinking Rubric-Based Reinforcement Learning through Process Supervision</title>
       <link>https://arxiv.org/abs/2612.41847</link>
@@ -450,46 +490,6 @@
       <description>Health insurers in the United States now use artificial intelligence (AI) at every stage of the coverage cycle: to approve or deny requests for care before it i&lt;br&gt;&lt;br&gt;&lt;small&gt;reposts: 7 · likes: 10&lt;/small&gt;</description>
       <pubDate>Thu, 17 Dec 2026 05:09:28 -0500</pubDate>
       <source url="https://papers.ssrn.com">papers.ssrn.com</source>
-    </item>
-    <item>
-      <title>The Chiral Ring and the Mass Gap in Four-Dimensional Super Yang-Mills Theory</title>
-      <link>https://arxiv.org/abs/2612.20720</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.20720</guid>
-      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:3le7dvxqc2rhvyswiida2cgf/bafkreifa2wylk6yt7yvshmvvwedptaubw7glvquzoen5u5xnqmu7isayhm" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;In four-dimensional $\mathcal N=1$ super Yang-Mills theory, the chiral ring determines the possible values of the gluino condensate. Can this information about the vacuum exclude excitations of arbitr...&lt;br&gt;&lt;br&gt;&lt;small&gt; 🔥🔥🔥🔥🔥 · reposts: 6 · likes: 61&lt;/small&gt;</description>
-      <pubDate>Wed, 16 Dec 2026 05:08:38 -0500</pubDate>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:3le7dvxqc2rhvyswiida2cgf/bafkreifa2wylk6yt7yvshmvvwedptaubw7glvquzoen5u5xnqmu7isayhm" medium="image" type="image/jpeg" />
-      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:3le7dvxqc2rhvyswiida2cgf/bafkreifa2wylk6yt7yvshmvvwedptaubw7glvquzoen5u5xnqmu7isayhm" type="image/jpeg" length="0" />
-      <source url="https://arxiv.org">arxiv.org</source>
-    </item>
-    <item>
-      <title>Adaptive AI influence on collective beliefs: From convergence to runaway amplification</title>
-      <link>https://arxiv.org/abs/2612.22391</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.22391</guid>
-      <description>&lt;p&gt;&lt;img src="/static/browse/0.3.4/images/arxiv-logo-fb.png" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;As artificial intelligence systems increasingly participate in collective decision-making, understanding how AI influence shapes collective beliefs becomes pivotal to the healthy management of hybrid human-AI systems. While prior work has examined how AI confidence signals and human trust affect reliance on AI advice, less is known about the effect of adaptive AI influence on collective belief dynamics.&lt;br&gt;&lt;br&gt;&lt;small&gt;reposts: 1 · likes: 3&lt;/small&gt;</description>
-      <pubDate>Wed, 16 Dec 2026 05:08:38 -0500</pubDate>
-      <media:content url="/static/browse/0.3.4/images/arxiv-logo-fb.png" medium="image" type="image/png" />
-      <enclosure url="/static/browse/0.3.4/images/arxiv-logo-fb.png" type="image/png" length="0" />
-      <source url="https://arxiv.org">arxiv.org</source>
-    </item>
-    <item>
-      <title>Early career researcher responses to AI in math</title>
-      <link>https://arxiv.org/abs/2610.40584</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2610.40584</guid>
-      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nzad2n5ch2smmuy2s7qqdazz/bafkreidqmqwy3yg4tl3phag6b33z4zqxmqu4b2m6eya4gutzr2weqdsdui" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;We&amp;#x27;ve heard a lot about AI in math from Fields medalists, AI labs, and established professors. However, the personal stakes are highest for early career researchers. Hoping to provide a platform for g...&lt;br&gt;&lt;br&gt;&lt;small&gt; 🔥🔥🔥 · reposts: 7 · likes: 1&lt;/small&gt;</description>
-      <pubDate>Tue, 15 Dec 2026 05:08:18 -0500</pubDate>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nzad2n5ch2smmuy2s7qqdazz/bafkreidqmqwy3yg4tl3phag6b33z4zqxmqu4b2m6eya4gutzr2weqdsdui" medium="image" type="image/jpeg" />
-      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nzad2n5ch2smmuy2s7qqdazz/bafkreidqmqwy3yg4tl3phag6b33z4zqxmqu4b2m6eya4gutzr2weqdsdui" type="image/jpeg" length="0" />
-      <source url="https://arxiv.org">arxiv.org</source>
-    </item>
-    <item>
-      <title>Asymmetric rise in AI use during reviewer-author exchanges and shifts in peer review content and diversity</title>
-      <link>https://arxiv.org/abs/2612.16885</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.16885</guid>
-      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:qbvv7sjwewfmjn4ebmimsj5k/bafkreidqmqwy3yg4tl3phag6b33z4zqxmqu4b2m6eya4gutzr2weqdsdui" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;Peer review determines which scientific claims are accepted, shapes the pace of scientific progress and influences researchers&amp;#x27; careers. While artificial intelligence (AI) is widely perceived to be sp...&lt;br&gt;&lt;br&gt;&lt;small&gt; 🔥 · reposts: 1 · likes: 6&lt;/small&gt;</description>
-      <pubDate>Tue, 15 Dec 2026 05:08:18 -0500</pubDate>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:qbvv7sjwewfmjn4ebmimsj5k/bafkreidqmqwy3yg4tl3phag6b33z4zqxmqu4b2m6eya4gutzr2weqdsdui" medium="image" type="image/jpeg" />
-      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:qbvv7sjwewfmjn4ebmimsj5k/bafkreidqmqwy3yg4tl3phag6b33z4zqxmqu4b2m6eya4gutzr2weqdsdui" type="image/jpeg" length="0" />
-      <source url="https://arxiv.org">arxiv.org</source>
     </item>
   </channel>
 </rss>
