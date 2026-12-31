@@ -5,8 +5,26 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 10:56:38 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 11:56:36 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Judge Rejects Move by Google, Meta and TikTok to Block California Restrictions</title>
+      <link>https://www.nytimes.com/2026/12/30/technology/google-meta-tiktok-california-law-judge.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/30/technology/google-meta-tiktok-california-law-judge.html</guid>
+      <description>The companies’ arguments were “unpersuasive,” the federal judge said, clearing the way for a state law to take effect on Friday.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml&lt;/small&gt;</description>
+      <pubDate>Thu, 31 Dec 2026 16:16:54 +0000</pubDate>
+      <media:content url="https://static01.nyt.com/images/2026/12/30/multimedia/30biz-social-california-wvlf/30biz-social-california-wvlf-mediumSquareAt3X.jpg" medium="image" type="image/jpeg" />
+      <enclosure url="https://static01.nyt.com/images/2026/12/30/multimedia/30biz-social-california-wvlf/30biz-social-california-wvlf-mediumSquareAt3X.jpg" type="image/jpeg" length="0" />
+      <source url="https://www.nytimes.com">www.nytimes.com</source>
+    </item>
+    <item>
+      <title>Questions About BViral’s Video Copyright Enforcement Activities</title>
+      <link>https://blog.ericgoldman.org/archives/2026/12/questions-about-bvirals-video-copyright-enforcement-activities.htm</link>
+      <guid isPermaLink="true">https://blog.ericgoldman.org/archives/2026/12/questions-about-bvirals-video-copyright-enforcement-activities.htm</guid>
+      <description>This post relates to the copyright enforcement agency BViral, who I have covered before. In an unsolicited email, a tipster described their perspectives about BViral&amp;amp;#8217;s enforcement schemes: How it appears to work: 1. Creators are recruited to sign over exclusive... The post Questions About BViral&amp;amp;#8217;s Video Copyright Enforcement Activities appeared first on Technology &amp;amp;amp; Marketing Law Blog.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://blog.ericgoldman.org/feed&lt;/small&gt;</description>
+      <pubDate>Thu, 31 Dec 2026 15:49:43 +0000</pubDate>
+      <source url="https://blog.ericgoldman.org">blog.ericgoldman.org</source>
+    </item>
     <item>
       <title>AI And The Future Of The Small Law Firm</title>
       <link>https://abovethelaw.com/2026/12/ai-and-the-future-of-the-small-law-firm/</link>
@@ -4336,24 +4354,6 @@
       <description>The Justice and Commerce Departments said that they are investigating Megaspeed, the Singapore-based data center company intertwined with the resignation of Nvidia CEO Jensen Huang, after reporting suggested an investigation had been halted last year. &amp;quot;While we don&amp;#x27;t typically comment on ongoing investigations, it is in the public interest to provide the facts and address [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.theverge.com/rss/index.xml&lt;/small&gt;</description>
       <pubDate>Tue, 17 Nov 2026 16:19:03 +0000</pubDate>
       <source url="https://www.theverge.com">www.theverge.com</source>
-    </item>
-    <item>
-      <title>Mediation Fails to Resolve Fastcase-Alexi Lawsuit Over Alleged Data Misuse</title>
-      <link>https://www.lawnext.com/2026/11/mediation-fails-to-resolve-fastcase-alexi-lawsuit-over-alleged-data-misuse.html</link>
-      <guid isPermaLink="true">https://www.lawnext.com/2026/11/mediation-fails-to-resolve-fastcase-alexi-lawsuit-over-alleged-data-misuse.html</guid>
-      <description>As the federal court lawsuit between legal research companies Fastcase, which is now owned by Clio, and Alexi nears it first anniversary, an attempt to resolve the dispute through court-ordered mediation has failed to achieve a settlement. Fastcase sued the Toronto-based Alexi on Dec. 2, 2025, alleging breach of contract, trademark infringement and trade secret [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.lawnext.com/feed&lt;/small&gt;</description>
-      <pubDate>Tue, 17 Nov 2026 16:16:40 +0000</pubDate>
-      <source url="https://www.lawnext.com">www.lawnext.com</source>
-    </item>
-    <item>
-      <title>Privacy's Defenders Podcast: Snowden Exposes NSA’s Lies</title>
-      <link>https://www.eff.org/deeplinks/2026/11/privacys-defenders-podcast-snowden-exposes-nsas-lies</link>
-      <guid isPermaLink="true">https://www.eff.org/deeplinks/2026/11/privacys-defenders-podcast-snowden-exposes-nsas-lies</guid>
-      <description>By 2013, EFF had spent seven years arguing in court that the National Security Agency was sweeping up ordinary Americans’ communications, including through the secret room that whistleblower Mark Klein had exposed. The government would neither confirm nor deny it, and outside the courtroom the public seemed to have moved on. Then, in early June, documentary filmmaker Laura Poitras and journalist Glenn Greenwald mysteriously missed a Freedom of the Press Foundation board meeting at EFF’s offices. It turned out they were in Hong Kong, meeting an NSA contractor who had been secretly writing to Laura for months. His name was Edward Snowden, he had thousands of secret documents proving the government had in fact been spying on millions of Americans. When he subsequently revealed himself, a photo of him sitting behind his laptop – emblazoned with a big red EFF sticker – went worldwide. Welcome to the fourth episode of “Privacy’s Defenders,” a podcast about the people – lawyers, journalists, hackers, and others – who’ve fought to secure your digital liberties since before most people even knew what the internet was. %3Ciframe%20height%3D%2252px%22%20width%3D%22100%25%22%20frameborder%3D%22no%22%20scrolling%3D%22no%22%20seamless%3D%22%22%20src%3D%22https%3A%2F%2Fplayer.simplecast.com%2F21ba982d-0892-47e9-a638-36b5fae0e2d7%3Fdark%3Dtrue%26amp%3Bcolor%3D000000%22%20allow%3D%22autoplay%22%3E%3C%2Fiframe%3E Privacy info. This embed will serve content from simplecast.com (You can also find this episode on the Internet Archive and on YouTube.) In this episode, former EFF Executive Director Cindy Cohn talks with Laura Poitras about how she got to that historic moment, including her years of expertise in communicating via encrypted channels. Freedom of the Press Foundation Executive Director Trevor Timm – a former EFF activist – shares his recollection of the day the first Snowden story broke. For EFF and its clients in Jewel v. NSA, Snowden’s documents were proof of what the government had spent years refusing to confirm. As Cindy puts it, “We were struggling along in the mud, and we felt like somebody gave us wings.” It&amp;#x27;s the story of the lawyers who fought for your privacy, the government that lied about spying on you, and the whistleblower who blew it all wide open. The “Privacy’s Defenders” podcast is a follow-up to Cindy’s book, “Privacy’s Defender: My Thirty-Year Fight Against Digital Surveillance,” bringing to life pivotal moments in the voices of those who fought for your rights. Sales of “Privacy’s Defender” benefit EFF, so pick up your copy today! Joanne Elgart Jennings co-produced and created this podcast. Jarrod Sport co-produced, mixed, and mastered it. Corinne Ruff is our story editor. We had additional help from Rachel Estabrook and Alison Broverman. The original music was composed and performed by Nat Keefe of Hot Buttered Rum with Ben Andrews on the fiddle.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.eff.org/rss/updates.xml&lt;/small&gt;</description>
-      <pubDate>Tue, 17 Nov 2026 16:00:25 +0000</pubDate>
-      <media:content url="https://www.eff.org/files/banner_library/pd-podcast-banner.png" medium="image" type="image/png" />
-      <enclosure url="https://www.eff.org/files/banner_library/pd-podcast-banner.png" type="image/png" length="0" />
-      <source url="https://www.eff.org">www.eff.org</source>
     </item>
   </channel>
 </rss>
