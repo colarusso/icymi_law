@@ -5,8 +5,16 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 11:56:36 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 12:55:50 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Dutch Court Bans Meta Smart Glasses</title>
+      <link>https://www.schneier.com/blog/archives/2026/12/dutch-court-bans-meta-smart-glasses.html</link>
+      <guid isPermaLink="true">https://www.schneier.com/blog/archives/2026/12/dutch-court-bans-meta-smart-glasses.html</guid>
+      <description>A Dutch court banned Meta&amp;amp;#8217;s smart glasses in Netherlands on privacy grounds.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.schneier.com/feed/&lt;/small&gt;</description>
+      <pubDate>Thu, 31 Dec 2026 17:03:09 +0000</pubDate>
+      <source url="https://www.schneier.com">www.schneier.com</source>
+    </item>
     <item>
       <title>Judge Rejects Move by Google, Meta and TikTok to Block California Restrictions</title>
       <link>https://www.nytimes.com/2026/12/30/technology/google-meta-tiktok-california-law-judge.html</link>
@@ -4346,14 +4354,6 @@
       <description>Value-based billing could become the default, but the billable hour isn’t getting a clean break. The post Thanks To AI, Baker McKenzie Wants To Break Up With The Billable Hour appeared first on Above the Law.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://abovethelaw.com/feed/&lt;/small&gt;</description>
       <pubDate>Tue, 17 Nov 2026 16:32:00 +0000</pubDate>
       <source url="https://abovethelaw.com">abovethelaw.com</source>
-    </item>
-    <item>
-      <title>The DOJ says it’s investigating Megaspeed</title>
-      <link>https://www.theverge.com/policy/1035410/doj-megaspeed-nvidia-investigation-update</link>
-      <guid isPermaLink="true">https://www.theverge.com/policy/1035410/doj-megaspeed-nvidia-investigation-update</guid>
-      <description>The Justice and Commerce Departments said that they are investigating Megaspeed, the Singapore-based data center company intertwined with the resignation of Nvidia CEO Jensen Huang, after reporting suggested an investigation had been halted last year. &amp;quot;While we don&amp;#x27;t typically comment on ongoing investigations, it is in the public interest to provide the facts and address [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.theverge.com/rss/index.xml&lt;/small&gt;</description>
-      <pubDate>Tue, 17 Nov 2026 16:19:03 +0000</pubDate>
-      <source url="https://www.theverge.com">www.theverge.com</source>
     </item>
   </channel>
 </rss>
