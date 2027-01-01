@@ -5,8 +5,16 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 16:56:01 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 17:56:04 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The Public Domain Game Jam Starts Today!</title>
+      <link>https://www.techdirt.com/2027/01/01/the-public-domain-game-jam-starts-today/</link>
+      <guid isPermaLink="true">https://www.techdirt.com/2027/01/01/the-public-domain-game-jam-starts-today/</guid>
+      <description>It&amp;amp;#8217;s January 1st and that means two things have begun: the year 2027, and the ninth annual public domain game, Gaming Like It’s 1931! There are lots of exciting new works entering the public domain this year, and we want to see what they inspire you to create. Lots of people have already signed up [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.techdirt.com/feed/&lt;/small&gt;</description>
+      <pubDate>Fri, 01 Jan 2027 17:00:00 +0000</pubDate>
+      <source url="https://www.techdirt.com">www.techdirt.com</source>
+    </item>
     <item>
       <title>Meet the new tech laws of 2027</title>
       <link>https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027</link>
@@ -4344,16 +4352,6 @@
       <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/openai-chip-logo-1152x648.jpg" medium="image" type="image/jpeg" />
       <enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/openai-chip-logo-1152x648.jpg" type="image/jpeg" length="0" />
       <source url="https://arstechnica.com">arstechnica.com</source>
-    </item>
-    <item>
-      <title>Paul Kelly pleads for Albanese to ‘show some backbone’ over AI as creatives campaign for copyright protections</title>
-      <link>https://www.theguardian.com/technology/2026/nov/18/paul-kelly-albanese-ai-copyright-protections-creatives-campaign</link>
-      <guid isPermaLink="true">https://www.theguardian.com/technology/2026/nov/18/paul-kelly-albanese-ai-copyright-protections-creatives-campaign</guid>
-      <description>Music legend is joined by Jimmy Barnes and Peter Garrett in backing Not AI’s To Take campaign ahead of Aria awardsGet our breaking news email, free app or daily news podcastAustralia’s creative community has launched a major campaign pleading with the Albanese government not to water down copyright law amid furious lobbying from AI companies, ahead of Wednesday night’s Aria awards.Music legends Jimmy Barnes, Paul Kelly and Peter Garrett are among those backing the Not AI’s To Take campaign, supported by dozens of creative groups representing the recording, writing, publishing, film, television and media industries. Continue reading...&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.theguardian.com/us/technology/rss&lt;/small&gt;</description>
-      <pubDate>Tue, 17 Nov 2026 14:00:15 +0000</pubDate>
-      <media:content url="https://i.guim.co.uk/img/media/ddddc08ad72395f7299f5323a3c7f7e0de4c7df7/1465_349_5469_4376/master/5469.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=58e5ab3d7858ff2deb8de120c30510be" medium="image" type="image/jpeg" />
-      <enclosure url="https://i.guim.co.uk/img/media/ddddc08ad72395f7299f5323a3c7f7e0de4c7df7/1465_349_5469_4376/master/5469.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=58e5ab3d7858ff2deb8de120c30510be" type="image/jpeg" length="0" />
-      <source url="https://www.theguardian.com">www.theguardian.com</source>
     </item>
   </channel>
 </rss>
