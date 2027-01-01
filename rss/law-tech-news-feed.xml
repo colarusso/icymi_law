@@ -5,8 +5,16 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 20:56:00 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 08:56:23 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Meet the new tech laws of 2027</title>
+      <link>https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027</link>
+      <guid isPermaLink="true">https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027</guid>
+      <description>As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.theverge.com/rss/index.xml&lt;/small&gt;</description>
+      <pubDate>Fri, 01 Jan 2027 13:00:00 +0000</pubDate>
+      <source url="https://www.theverge.com">www.theverge.com</source>
+    </item>
     <item>
       <title>Dutch Court Bans Meta Smart Glasses</title>
       <link>https://www.schneier.com/blog/archives/2026/12/dutch-court-bans-meta-smart-glasses.html</link>
@@ -4346,14 +4354,6 @@
       <media:content url="https://i.guim.co.uk/img/media/ddddc08ad72395f7299f5323a3c7f7e0de4c7df7/1465_349_5469_4376/master/5469.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=58e5ab3d7858ff2deb8de120c30510be" medium="image" type="image/jpeg" />
       <enclosure url="https://i.guim.co.uk/img/media/ddddc08ad72395f7299f5323a3c7f7e0de4c7df7/1465_349_5469_4376/master/5469.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=58e5ab3d7858ff2deb8de120c30510be" type="image/jpeg" length="0" />
       <source url="https://www.theguardian.com">www.theguardian.com</source>
-    </item>
-    <item>
-      <title>Thanks To AI, Baker McKenzie Wants To Break Up With The Billable Hour</title>
-      <link>https://abovethelaw.com/2026/11/thanks-to-ai-baker-mckenzie-wants-to-break-up-with-the-billable-hour/</link>
-      <guid isPermaLink="true">https://abovethelaw.com/2026/11/thanks-to-ai-baker-mckenzie-wants-to-break-up-with-the-billable-hour/</guid>
-      <description>Value-based billing could become the default, but the billable hour isn’t getting a clean break. The post Thanks To AI, Baker McKenzie Wants To Break Up With The Billable Hour appeared first on Above the Law.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://abovethelaw.com/feed/&lt;/small&gt;</description>
-      <pubDate>Tue, 17 Nov 2026 16:32:00 +0000</pubDate>
-      <source url="https://abovethelaw.com">abovethelaw.com</source>
     </item>
   </channel>
 </rss>
