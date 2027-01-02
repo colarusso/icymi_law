@@ -5,8 +5,16 @@
     <link>https://icymilaw.org/rss</link>
     <description>The RSS Feed powering the Suffolk LIT Lab's Law + Tech News Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 02 Jan 2027 08:55:47 -0500</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 09:55:49 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/law-tech-news-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The cheap, popular cars Congress won’t let you buy</title>
+      <link>https://www.vox.com/politics/516227/chinese-car-ban-byd-ev-electric-vehicles</link>
+      <guid isPermaLink="true">https://www.vox.com/politics/516227/chinese-car-ban-byd-ev-electric-vehicles</guid>
+      <description>As voters rage against the high cost of living and global temperatures rise to record highs, Washington is finally taking action on the climate and affordability crises simultaneously. Specifically, it’s making both slightly worse. In December, the House and Senate passed the Connected Vehicle Security Act, which bans Chinese-made cars from the US market for [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.vox.com/rss/index.xml&lt;/small&gt;</description>
+      <pubDate>Sat, 02 Jan 2027 11:30:00 +0000</pubDate>
+      <source url="https://www.vox.com">www.vox.com</source>
+    </item>
     <item>
       <title>The Public Domain Game Jam Starts Today!</title>
       <link>https://www.techdirt.com/2027/01/01/the-public-domain-game-jam-starts-today/</link>
@@ -4342,16 +4350,6 @@
       <description>A study released today found ChatGPT&amp;amp;#8217;s link-tracking tag in 298 federal court cases across 71 courts, 133 filings with the U.S. Securities and Exchange Commission, and a host of peer-reviewed papers, government documents, and Wikipedia articles. When ChatGPT provides a user with a hyperlink, it adds the tag, &amp;amp;#8220;utm_source=chatgpt.com.&amp;amp;#8221; Anyone paying attention can simply delete [&amp;amp;#8230;]&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: https://www.lawnext.com/feed&lt;/small&gt;</description>
       <pubDate>Tue, 17 Nov 2026 18:25:47 +0000</pubDate>
       <source url="https://www.lawnext.com">www.lawnext.com</source>
-    </item>
-    <item>
-      <title>OpenAI sued by California after admitting to 80 loss-of-control incidents</title>
-      <link>https://arstechnica.com/tech-policy/2026/11/california-sues-openai-to-stop-public-nuisance-of-out-of-control-ai-agents/</link>
-      <guid isPermaLink="true">https://arstechnica.com/tech-policy/2026/11/california-sues-openai-to-stop-public-nuisance-of-out-of-control-ai-agents/</guid>
-      <description>AG: OpenAI tested dangerous AI without proper oversight and misled public about it.&lt;br&gt;&lt;br&gt;&lt;small&gt;Source feed: http://feeds.arstechnica.com/arstechnica/index&lt;/small&gt;</description>
-      <pubDate>Tue, 17 Nov 2026 18:13:34 +0000</pubDate>
-      <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/openai-chip-logo-1152x648.jpg" medium="image" type="image/jpeg" />
-      <enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/openai-chip-logo-1152x648.jpg" type="image/jpeg" length="0" />
-      <source url="https://arstechnica.com">arstechnica.com</source>
     </item>
   </channel>
 </rss>
