@@ -5,8 +5,18 @@
     <link>https://icymilaw.org/#aipapers</link>
     <description>Popular AI paper-like links shared recently on Bluesky.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 05:08:11 -0500</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 05:08:46 -0500</lastBuildDate>
     <atom:link href="https://icymilaw.org/rss/aipapers.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Teaching LLMs to Know What They Don't Know Before They Try</title>
+      <link>https://arxiv.org/abs/2612.50123</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.50123</guid>
+      <description>&lt;p&gt;&lt;img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreidg5tpjosp7hbseqnzhfnrabmue2myne3nivn5zc3zdcsoaaybb2e" alt="" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;ArXiv link for Teaching LLMs to Know What They Don&amp;#x27;t Know Before They Try&lt;br&gt;&lt;br&gt;&lt;small&gt;reposts: 1 · likes: 5&lt;/small&gt;</description>
+      <pubDate>Sat, 02 Jan 2027 05:08:46 -0500</pubDate>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreidg5tpjosp7hbseqnzhfnrabmue2myne3nivn5zc3zdcsoaaybb2e" medium="image" type="image/jpeg" />
+      <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreidg5tpjosp7hbseqnzhfnrabmue2myne3nivn5zc3zdcsoaaybb2e" type="image/jpeg" length="0" />
+      <source url="https://arxiv.org">arxiv.org</source>
+    </item>
     <item>
       <title>10 years ago, Elisabeth Bik published a preprint heard around the world</title>
       <link>https://retractionwatch.com/2026/04/19/elisabeth-bik-scientific-sleuth-image-duplication-mbio-biorxiv-preprint/</link>
@@ -484,14 +494,6 @@
       <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreifswrwah5r4i4ocqtcdgdgatje5gm25jmhw4hkbt6s2ky6mhmkcjq" medium="image" type="image/jpeg" />
       <enclosure url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nrfqk6t446qme4kb7aiemqig/bafkreifswrwah5r4i4ocqtcdgdgatje5gm25jmhw4hkbt6s2ky6mhmkcjq" type="image/jpeg" length="0" />
       <source url="https://arxiv.org">arxiv.org</source>
-    </item>
-    <item>
-      <title>AI and the Extended Workday: Productivity, Contracting Efficiency, and Distribution of Rents</title>
-      <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5119118</link>
-      <guid isPermaLink="true">https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5119118</guid>
-      <description>This study examines how occupational AI exposure affects employment at the intensive margin, i.e., workday length. Using individual diary data from 2004–2024, w&lt;br&gt;&lt;br&gt;&lt;small&gt; 🔥🔥🔥🔥 · reposts: 43 · likes: 107&lt;/small&gt;</description>
-      <pubDate>Fri, 18 Dec 2026 05:11:42 -0500</pubDate>
-      <source url="https://papers.ssrn.com">papers.ssrn.com</source>
     </item>
   </channel>
 </rss>
